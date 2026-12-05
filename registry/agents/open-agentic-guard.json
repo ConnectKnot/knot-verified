@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "open-agentic-guard",
+  "surface": "agentic_web",
+  "name": "Open Agentic Guard",
+  "author": "xgbtxy",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://xgbtxy.github.io/open-agentic-guard/agent-manifest.json",
+  "sourceUrl": "https://xgbtxy.github.io/open-agentic-guard/",
+  "repoUrl": "https://github.com/xgbtxy/open-agentic-guard"
+}
