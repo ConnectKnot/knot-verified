@@ -33,11 +33,14 @@ jobs:
           fi
 
       - name: Trigger live Knot Verified sync
-        if: secrets.KNOT_API_URL != '' && secrets.VERIFIED_INGEST_TOKEN != ''
         env:
           KNOT_API_URL: ${{ secrets.KNOT_API_URL }}
           VERIFIED_INGEST_TOKEN: ${{ secrets.VERIFIED_INGEST_TOKEN }}
         run: |
+          if [ -z "$KNOT_API_URL" ] || [ -z "$VERIFIED_INGEST_TOKEN" ]; then
+            echo "Skipping remote sync (KNOT_API_URL or VERIFIED_INGEST_TOKEN secret not set)."
+            exit 0
+          fi
           curl -fsS -X POST "${KNOT_API_URL%/}/api/verified/sync-registry" \
             -H "Authorization: Bearer ${VERIFIED_INGEST_TOKEN}" \
             -H "Content-Type: application/json"
