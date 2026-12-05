@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:39:08.379Z",
+  "generatedAt": "2026-12-05T19:44:01.776Z",
   "targets": [
     {
       "slug": "aegisweave",
@@ -839,6 +839,18 @@
       "category": "Trust and security",
       "kind": "remote",
       "manifestUrl": "https://connectknot.com/verified/agent-manifest.json",
+      "sourceUrl": "https://connectknot.com/verified",
+      "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+    },
+    {
+      "slug": "knot-verified-mcp",
+      "surface": "mcp",
+      "name": "Knot Verified Observatory MCP",
+      "author": "ConnectKnot",
+      "tier": "anchor",
+      "category": "Directories and search",
+      "kind": "remote",
+      "endpointUrl": "https://api.connectknot.com/api/verified/mcp",
       "sourceUrl": "https://connectknot.com/verified",
       "repoUrl": "https://github.com/ConnectKnot/knot-verified"
     },
