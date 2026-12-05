@@ -216,10 +216,12 @@ export async function runW1W2(
   const agenticWeb: AgenticWebFacts = {
     peerPolicyMode: typeof peerPolicy?.mode === "string" ? peerPolicy.mode : undefined,
     allowedPeersCount: allowedPeers.length,
+    allowedPeers: [...new Set(allowedPeers.map(String))].sort().slice(0, 25),
     routerBaseUrl: typeof llmRouter?.base_url === "string" ? llmRouter.base_url : undefined,
     byokSupported: Boolean(llmRouter?.byok_router || deployment?.direct_byok),
     actionCount: Array.isArray(actions?.agentTools) ? actions!.agentTools.length : 0,
     bridgeDeclared: nonEmpty(actions?.bridge),
+    slyDataDeclared: Boolean((manifest as { sly_data?: unknown; sly_data_schema?: unknown }).sly_data || (manifest as { sly_data_schema?: unknown }).sly_data_schema),
   };
 
   const manifestProblems: string[] = [];
@@ -321,6 +323,9 @@ export async function runW1W2(
         if (!serverVersion && typeof metaVer === "string" && metaVer) serverVersion = metaVer;
         if (!serverVersion) serverVersion = "mvp-0.3";
       }
+      if (!agenticWeb.slyDataDeclared && netRes.raw && /sly_data/i.test(netRes.raw)) {
+        agenticWeb.slyDataDeclared = true;
+      }
     }
 
     checks.push({
@@ -376,6 +381,7 @@ export async function runW1W2(
       const xfoBlocked = /deny|sameorigin/i.test(xfo);
       const cspBlocked = /frame-ancestors\s+(?:'none'|'self')(?:\s|;|$)/i.test(csp);
       const ok = res.status === 200 && !xfoBlocked && !cspBlocked;
+      agenticWeb.bridgeFrameable = ok;
       checks.push({
         id: "W2.bridge_reachable",
         status: ok ? "pass" : "fail",
@@ -386,6 +392,7 @@ export async function runW1W2(
     } catch (e) {
       const dur = Math.round(performance.now() - t0);
       const err = e instanceof ProbeNetError ? e : new ProbeNetError("network_error", (e as Error).message);
+      agenticWeb.bridgeFrameable = false;
       checks.push({
         id: "W2.bridge_reachable",
         status: "fail",

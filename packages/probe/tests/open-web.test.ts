@@ -5,6 +5,7 @@ import path from "node:path";
 import { afterEach, test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { buildAgentFacts } from "../src/agentfacts";
+import { computePolicySummary } from "../src/policy-drift";
 import { probeBrowserCors } from "../src/layers/b0";
 import { runProbe } from "../src/probe";
 import { loadRegistryDir, validateRegistryTarget } from "../src/registry";
@@ -222,4 +223,59 @@ test("buildSite emits Open Agentic Web pages, AgentFacts receipts and valid mani
   assert.equal(af.slug, "atlas");
   assert.match(af.evidenceSha256, /^[a-f0-9]{64}$/);
   assert.equal(JSON.parse(files.get("agentfacts/atlas.json")!).evidenceSha256, af.evidenceSha256);
+});
+
+test("computePolicySummary detects CORS regression, peer_policy widening, HTTP 402, bridge framing block and contract drift", () => {
+  const summary = computePolicySummary(
+    [
+      {
+        startedAt: "2026-12-01T00:00:00Z",
+        runKind: "full",
+        controlOk: true,
+        signals: { authRequired: false },
+        checks: [
+          { id: "W0.manifest_json", status: "pass", evidence: { httpStatus: 200 } },
+          { id: "W2.bridge_reachable", status: "pass" },
+          { id: "L2.bad_input", status: "pass" },
+        ],
+        facts: {
+          authModel: "none",
+          toolsHash: "aaaa1111bbbb2222",
+          browserCors: { preflightAllowed: true, allowOrigin: "*", exposesSessionId: true, httpStatus: 200 },
+          agenticWeb: { peerPolicyMode: "closed", allowedPeersCount: 1, allowedPeers: ["https://connectknot.com"], bridgeFrameable: true, slyDataDeclared: true },
+        },
+        toolsHash: "aaaa1111bbbb2222",
+      },
+      {
+        startedAt: "2026-12-04T00:00:00Z",
+        runKind: "full",
+        controlOk: true,
+        signals: { authRequired: false },
+        checks: [
+          { id: "W0.manifest_json", status: "fail", detail: "http 402", evidence: { httpStatus: 402 } },
+          { id: "W2.bridge_reachable", status: "fail", detail: "framing blocked (SAMEORIGIN)" },
+          { id: "L2.bad_input", status: "fail" },
+        ],
+        facts: {
+          authModel: "none",
+          toolsHash: "cccc3333dddd4444",
+          browserCors: { preflightAllowed: false, allowOrigin: null, exposesSessionId: false, httpStatus: 402 },
+          agenticWeb: { peerPolicyMode: "open", allowedPeersCount: 2, allowedPeers: ["https://connectknot.com", "https://newpeer.example"], bridgeFrameable: false, slyDataDeclared: true },
+        },
+        toolsHash: "cccc3333dddd4444",
+      },
+    ],
+    "agentic_web",
+  );
+  assert.ok(summary);
+  assert.match(summary.hash, /^[a-f0-9]{16}$/);
+  assert.equal(summary.runCount, 2);
+  const issueCodes = new Set(summary.activeIssues.map((i) => i.code));
+  for (const code of ["http_402_gate", "cors_blocked", "bridge_framing_blocked", "bad_input_accepted", "open_peer_policy"] as const) {
+    assert.ok(issueCodes.has(code), `missing active issue ${code}`);
+  }
+  const fields = new Set(summary.drift.map((d) => d.field));
+  for (const field of ["browser_cors", "mcp_session_header", "http_status", "peer_policy", "allowed_peers", "bridge_framing", "bad_input_guard", "tools_contract"] as const) {
+    assert.ok(fields.has(field), `missing drift field ${field}`);
+  }
 });

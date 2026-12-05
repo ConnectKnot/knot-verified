@@ -1,5 +1,6 @@
 import type { Facts } from "../l4";
 import type { L3 } from "../l3";
+import type { PolicySummary } from "../policy-drift";
 import type { CheckResult, Surface, Verdict } from "../types";
 
 export interface ServerView {
@@ -30,6 +31,7 @@ export interface ServerView {
     facts: Partial<Facts>;
   };
   l3: L3;
+  policy?: PolicySummary;
   /** Last 30 days, newest first, without raw evidence. */
   history: { startedAt: string; runKind: "full" | "l0"; l0Ok: boolean; verdict?: Verdict }[];
 }

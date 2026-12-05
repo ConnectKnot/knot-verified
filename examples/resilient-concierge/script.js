@@ -59,7 +59,8 @@ class ConciergePage {
     const check = this.checkRoutingReceipt(args);
     if (!check.ok) return check;
     this.version += 1;
-    const raw = JSON.stringify({ slug: check.slug, rationale: check.rationale, at: new Date().toISOString() });
+    const policyHash = typeof args.policyHash === "string" && args.policyHash.trim() ? args.policyHash.trim() : null;
+    const raw = JSON.stringify({ slug: check.slug, rationale: check.rationale, policyHash, at: new Date().toISOString() });
     let digest = "sha256-local";
     if (typeof crypto !== "undefined" && crypto.subtle) {
       const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw));
@@ -69,6 +70,7 @@ class ConciergePage {
       version: this.version,
       selectedSlug: check.slug,
       rationale: check.rationale,
+      ...(policyHash ? { policyHash } : {}),
       sha256: digest,
       recordedAt: new Date().toISOString(),
     };
@@ -91,15 +93,41 @@ class ConciergePage {
     const status = document.getElementById("local-preflight-status");
     if (btn && status) {
       btn.addEventListener("click", async () => {
-        status.textContent = "Querying Knot Verified public snapshot...";
+        status.textContent = "Querying Knot Verified wire and policy snapshot...";
         try {
-          const res = await fetch("https://connectknot.com/verified/servers.json", { mode: "cors" });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const snap = await res.json();
-          const match = (snap.servers || []).find((s) => s.slug === "context7");
-          status.textContent = match
-            ? `Context7 verdict from Knot Verified: ${match.current?.verdict || "listed"} (30d uptime: ${match.l3?.uptime?.["30d"] ?? "n/a"})`
-            : "Loaded Knot Verified public catalog.";
+          let preflight;
+          try {
+            const mod = await import("https://connectknot.com/verified/preflight.js");
+            preflight = await mod.preflightPeer("context7", {
+              baseUrl: "https://connectknot.com/verified/",
+              surface: "mcp",
+              requireAlive: true,
+              requireBrowserCors: true,
+            });
+          } catch {
+            const res = await fetch("https://connectknot.com/verified/servers.json", { mode: "cors" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const snap = await res.json();
+            const match = (snap.servers || []).find((s) => s.slug === "context7");
+            if (match) {
+              const corsOk = Boolean(match.current?.facts?.browserCors?.preflightAllowed);
+              const verdict = match.current?.verdict || "listed";
+              preflight = {
+                ok: verdict === "alive" && corsOk,
+                slug: match.slug,
+                verdict,
+                browserCorsOk: corsOk,
+                policyHash: match.policy?.hash || null,
+                uptime30d: match.l3?.uptime?.["30d"] ?? null,
+              };
+            }
+          }
+          if (preflight) {
+            const policyPart = preflight.policyHash ? `, policyHash: ${preflight.policyHash}` : "";
+            status.textContent = `Context7 preflight ${preflight.ok ? "PASSED" : "BLOCKED"}: verdict=${preflight.verdict}, cors=${preflight.browserCorsOk}${policyPart}`;
+          } else {
+            status.textContent = "Loaded Knot Verified public catalog.";
+          }
         } catch (err) {
           status.textContent = `Could not reach remote catalog in preview (${err.message}). Local candidates remain listed above.`;
         }

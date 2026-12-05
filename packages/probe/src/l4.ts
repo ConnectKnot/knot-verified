@@ -3,10 +3,13 @@ import type { BrowserCorsFacts } from "./layers/b0";
 export interface AgenticWebFacts {
   peerPolicyMode?: string;
   allowedPeersCount?: number;
+  allowedPeers?: string[];
   routerBaseUrl?: string;
   byokSupported?: boolean;
   actionCount?: number;
   bridgeDeclared?: boolean;
+  bridgeFrameable?: boolean;
+  slyDataDeclared?: boolean;
 }
 
 /** L4 and B0 facts. They describe a target and never enter a verdict. */
@@ -19,6 +22,7 @@ export interface Facts {
   toolAnnotations: { readOnly: number; destructive: number; unmarked: number };
   browserCors?: BrowserCorsFacts;
   agenticWeb?: AgenticWebFacts;
+  toolsHash?: string;
 }
 
 export interface FactsInput {
@@ -30,6 +34,7 @@ export interface FactsInput {
   tools: { name: string; annotations?: Record<string, unknown> }[];
   browserCors?: BrowserCorsFacts;
   agenticWeb?: AgenticWebFacts;
+  toolsHash?: string;
   now?: number;
 }
 
@@ -55,5 +60,6 @@ export function collectFacts(i: FactsInput): Facts {
     toolAnnotations: annotations,
     ...(i.browserCors ? { browserCors: i.browserCors } : {}),
     ...(i.agenticWeb ? { agenticWeb: i.agenticWeb } : {}),
+    ...(i.toolsHash ? { toolsHash: i.toolsHash } : {}),
   };
 }

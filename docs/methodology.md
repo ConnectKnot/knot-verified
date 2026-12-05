@@ -140,6 +140,14 @@ L4 states facts and is never part of the verdict. A server that needs write acce
 - What the server declares: capabilities and the count of tools marked read-only, destructive or unmarked, or agentic peer policy and allowed peer count.
 - Browser CORS preflight support (`B0`) and whether credentials are requested in the URL query.
 
+### Wire and runtime policy posture (`policyHash`) and drift
+
+Each judgeable full run also computes a canonical 16-character SHA-256 `policyHash` over deterministic wire and boundary signals: browser CORS preflight status, `Mcp-Session-Id` header exposure, HTTP status code (`200` vs `402` quota/payment walls or `401/403`), auth model, `peer_policy.mode` (`closed` vs `open`), sorted `allowed_peers`, action bridge framing headers (`X-Frame-Options` and `CSP frame-ancestors`), `sly_data` declaration, `L2.bad_input` rejection behavior and `toolsHash`. Consecutive full runs are diffed over the 30-day window into timestamped `PolicyChangeEvent` entries so callers can detect silent policy regressions or widened egress without altering deterministic verdicts.
+
+### In-browser vantage checks
+
+Target detail pages and `/verified/submit` include a client-side probe that executes `W0` to `W2` or Streamable HTTP `L0` to `L1` directly inside the visitor's browser tab and compares Browser Tab telemetry side by side against the Datacenter Probe.
+
 ## Which calls are safe
 
 The probe calls an MCP tool only when all of these are true:

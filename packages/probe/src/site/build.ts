@@ -1,10 +1,12 @@
 import { buildAgentFacts } from "../agentfacts";
+import { computePolicySummary, type PolicySummary } from "../policy-drift";
 import { CHECK_IDS, METHODOLOGY_VERSION, type CheckResult } from "../types";
 import {
   buildAgentManifestJson,
   buildBridgeActionsJs,
   buildLinksJson,
   buildNetworkHocon,
+  buildPreflightJs,
   buildSiteActionsJs,
   buildSiteJs,
   buildVerifiedPageJs,
@@ -13,7 +15,6 @@ import { badgeSvg } from "./badge";
 import { freshness } from "./freshness";
 import { markdownToHtml, publicMethodology } from "./markdown";
 import { SITE, type ServerView, type SiteData } from "./types";
-import { withUtm } from "./utm";
 
 const BASE = `${SITE}/verified`;
 const REPO_URL = "https://github.com/ConnectKnot/knot-verified";
@@ -54,9 +55,9 @@ const CSS = `:root{--bg:hsl(42 40% 96%);--fg:hsl(210 22% 17%);--muted:hsl(210 10
 a{color:var(--link)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 .wrap{max-width:1440px;margin:0 auto;padding:0 20px}@media (min-width:640px){.wrap{padding:0 40px}}@media (min-width:1024px){.wrap{padding:0 64px}}
 header{border-bottom:1px solid hsl(210 22% 17% / .1)}header .wrap{display:flex;gap:20px;align-items:center;min-height:72px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none}.brand img{mix-blend-mode:multiply;object-fit:contain}
+.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--fg)}.brand img{mix-blend-mode:multiply;object-fit:contain}.brand-name{font-weight:700;font-size:.95rem;letter-spacing:-.01em}
 header nav{display:flex;gap:18px;flex-wrap:wrap}header nav a{font-size:.75rem;font-weight:600;color:var(--muted);text-decoration:none}header nav a:hover{color:var(--fg)}
-main{max-width:920px;margin:0 auto;padding:56px 20px 80px}@media (min-width:640px){main{padding:80px 40px 80px}}
+main{max-width:960px;margin:0 auto;padding:56px 20px 80px}@media (min-width:640px){main{padding:80px 40px 80px}}
 .eyebrow{font:500 10px/1 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);margin:0}
 h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.045em;font-size:clamp(2.5rem,6vw,4rem);line-height:.98;margin:20px 0 16px}
 h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:40px 0 8px;padding-top:28px;border-top:1px solid hsl(210 22% 17% / .1)}
@@ -69,6 +70,20 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{text-align:left;
 .row-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:14px 18px;margin:20px 0}
 .tabs{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 20px}.tabs a{padding:6px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:.82rem;font-weight:600;color:var(--fg);background:var(--card)}.tabs a[aria-current="page"]{background:var(--primary);color:var(--primary-fg);border-color:var(--primary)}
+.incident-bar{display:flex;flex-direction:column;gap:10px;margin:18px 0 20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:5px 12px;font:600 .78rem 'DM Sans',sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip.ok{border-color:hsl(142 58% 26% / .35)}.chip.warn{border-color:hsl(33 90% 28% / .35)}.chip.bad{border-color:hsl(7 61% 42% / .35)}
+.filter-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.filter-input{max-width:340px;padding:7px 11px;font-size:.85rem}
+.hb{display:inline-flex;align-items:flex-end;gap:2px;height:16px;vertical-align:middle}
+.hb i{display:block;width:4px;height:8px;border-radius:2px;background:var(--na)}
+.hb i.ok{height:14px;background:var(--ok)}.hb i.deg{height:10px;background:var(--warn)}.hb i.bad{height:6px;background:var(--bad)}
+.drift-badge{display:inline-block;font:500 .72rem 'DM Mono',monospace;padding:2px 7px;border-radius:4px;border:1px solid var(--line);background:var(--soft);color:var(--fg)}
+.instant-bar{background:var(--soft);border:1px solid var(--line);border-radius:.65rem;padding:12px 14px;margin:12px 0 16px}
+.instant-head{font-size:.8rem;font-weight:600;color:var(--muted);margin:0 0 8px}
+.instant-out{margin-top:10px;font-size:.86rem}
 .tip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:50%;width:18px;height:18px;font-size:11px;line-height:16px;padding:0;margin-left:6px;cursor:help;position:relative;vertical-align:middle}
 .tip:hover::after,.tip:focus::after{content:attr(data-tip);position:absolute;left:0;top:24px;z-index:5;width:min(280px,70vw);background:var(--fg);color:var(--bg);padding:8px 10px;border-radius:6px;font-size:.82rem;line-height:1.4;text-align:left;font-weight:400}
 pre{background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:12px;overflow-x:auto;font-size:.82rem}code{font-family:'DM Mono',monospace;font-size:.85em}
@@ -82,8 +97,6 @@ dialog.assistant-review{max-width:520px;width:92vw;border:1px solid var(--line);
 dialog.assistant-review dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.86rem}dialog.assistant-review dt{font-weight:600;color:var(--muted)}dialog.assistant-review dd{margin:0;word-break:break-word}
 footer{border-top:1px solid hsl(210 22% 17% / .1)}footer .wrap{display:flex;flex-direction:column;gap:12px;padding-top:32px;padding-bottom:32px;font-size:11px;color:var(--muted)}@media (min-width:640px){footer .wrap{flex-direction:row;justify-content:space-between;align-items:center}}
 footer a{color:var(--muted)}footer nav a{text-decoration:none;margin-right:20px}footer a:hover{color:var(--fg)}footer strong{font-weight:500;color:hsl(210 22% 17% / .7)}`;
-
-const SCRIPT = `document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-cta]');if(!a)return;try{navigator.sendBeacon('/api/verified/cta',new Blob([JSON.stringify({source:a.getAttribute('data-cta'),campaign:a.getAttribute('data-campaign')||''})],{type:'application/json'}))}catch(_){}});`;
 
 const DISPUTE_SCRIPT = `(function(){var f=document.getElementById('dispute');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var d=Object.fromEntries(new FormData(f).entries());d.serverSlug=f.getAttribute('data-slug');var m=document.getElementById('dmsg');fetch('/api/verified/disputes',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(b){return{ok:r.ok,b:b}})}).then(function(x){m.textContent=x.ok?(x.b.status==='already_received'?'We already have this request.':'Received. The next probe run decides.'):(x.b&&x.b.error)||'Something went wrong.';if(x.ok)f.reset()}).catch(function(){m.textContent='Something went wrong. Try again later.'})})})();`;
 
@@ -110,10 +123,28 @@ ${noindex}${p.alternate ? `<link rel="alternate" type="application/json" href="$
 <meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.description)}"><meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${FONTS}"><meta name="theme-color" content="#f6f5f0">
 <style>${CSS}</style>${ld}</head><body>
-<header><div class="wrap"><a class="brand" href="/" aria-label="Knot home"><img src="/knot-mark.webp" alt="" width="43" height="27"><img src="/knot-wordmark.webp" alt="Knot" width="51" height="19"></a><nav aria-label="Knot Verified"><a href="/verified/">MCP servers</a><a href="/verified/agents">Agentic websites</a><a href="/verified/submit">Submit or test</a><a href="/verified/report">Report</a><a href="/verified/methodology">Methodology</a><a href="/">Back to Knot &#8599;</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="/verified/" aria-label="Knot Verified home"><img src="/knot-mark.webp" alt="" width="36" height="23"><span class="brand-name">Knot Verified</span></a><nav aria-label="Knot Verified"><a href="/verified/">MCP servers</a><a href="/verified/agents">Agentic websites</a><a href="/verified/report">Observatory report</a><a href="/verified/submit">Test or submit</a><a href="/verified/methodology">Methodology</a><a href="${REPO_URL}">GitHub</a></nav></div></header>
 <main>${p.body}</main>
-<footer><div class="wrap"><div>&copy; 2026 Knot &middot; <strong>Don't start from scratch.</strong> Knot Verified measures MCP servers and Open Agentic Websites. Rules are on the <a href="/verified/methodology">methodology</a> page, version ${esc(data.methodologyVersion)}.</div><nav aria-label="Information"><a href="/board">Board</a><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></nav></div></footer>
-<script>${SCRIPT}${p.extraScript ?? ""}</script>${mods}</body></html>`;
+<footer><div class="wrap"><div>Apache-2.0 public observatory maintained by <a href="https://connectknot.com">Knot</a> &middot; <a href="${REPO_URL}">Open-source repo &amp; PR registry</a> &middot; <a href="/verified/methodology">Methodology ${esc(data.methodologyVersion)}</a></div><nav aria-label="Machine files"><a href="/verified/servers.json">servers.json</a><a href="/verified/agents.json">agents.json</a><a href="/verified/preflight.js">preflight.js</a><a href="/verified/llms.txt">llms.txt</a></nav></div></footer>
+<script>${p.extraScript ?? ""}</script>${mods}</body></html>`;
+}
+
+function policyOf(s: ServerView): PolicySummary | undefined {
+  if (s.policy) return s.policy;
+  if (!s.current) return undefined;
+  return computePolicySummary(
+    [
+      {
+        startedAt: s.current.checkedAt,
+        runKind: "full",
+        controlOk: s.current.reason !== "control_failed",
+        signals: { authRequired: s.current.reason === "auth_required" },
+        checks: s.current.checks,
+        facts: s.current.facts as Record<string, unknown>,
+      },
+    ],
+    s.surface ?? "mcp",
+  );
 }
 
 const pill = (v: string | undefined, fresh?: string) => {
@@ -121,10 +152,6 @@ const pill = (v: string | undefined, fresh?: string) => {
   const cls = !v ? "none" : fresh === "expired" ? "expired" : v;
   return `<span class="pill ${cls}">${esc(label)}${fresh === "stale" ? ", stale" : ""}</span>`;
 };
-
-const connectUrl = (campaign: string, medium: string) => withUtm(`${SITE}/knot`, { medium, campaign, content: "connect" });
-const cta = (campaign: string, source: string) =>
-  `<a class="cta" data-cta="${esc(source)}" data-campaign="${esc(campaign)}" href="${esc(connectUrl(campaign, source))}">Connect your AIs to Knot</a>`;
 
 function counts(servers: ServerView[], now: number) {
   const c = { alive: 0, degraded: 0, dead: 0, unverifiable: 0, none: 0 };
@@ -143,18 +170,78 @@ const corsLabel = (s: ServerView) => {
   return cors.preflightAllowed ? "yes" : "no";
 };
 
+const heartbeatCell = (s: ServerView) => {
+  const recent = (s.history ?? []).slice(0, 12).reverse();
+  if (!recent.length) return `<span class="muted">none</span>`;
+  const ticks = recent
+    .map((h) => {
+      const cls = !h.l0Ok ? "bad" : h.verdict === "degraded" ? "deg" : h.verdict === "unverifiable" ? "" : "ok";
+      const label = `${day(h.startedAt)}: ${h.l0Ok ? (h.verdict ?? "up") : "down"}`;
+      return `<i class="${cls}" title="${esc(label)}"></i>`;
+    })
+    .join("");
+  const latest = recent[recent.length - 1];
+  const summary = `${recent.length} runs, latest ${latest.l0Ok ? (latest.verdict ?? "up") : "down"}`;
+  return `<span class="hb" role="img" aria-label="${esc(summary)}">${ticks}</span> <span class="muted">n=${s.history.length}</span>`;
+};
+
 const row = (s: ServerView, now: number) => {
   const f = s.current ? freshness(s.current.checkedAt, now) : undefined;
-  return `<tr data-surface="${esc(s.surface ?? "mcp")}" data-verdict="${esc(s.current?.verdict ?? "none")}"><td><a href="${detailPath(s)}">${esc(s.name)}</a><div class="muted">${esc(s.author)}</div></td><td>${esc(s.category)}</td><td>${pill(s.current?.verdict, f)}</td><td>${s.current ? `<time datetime="${esc(s.current.checkedAt)}">${esc(day(s.current.checkedAt))}</time>` : "n/a"}</td><td>${pct(s.l3.uptime["30d"])}</td><td>${ms(s.l3.latency.initialize.p95)}</td><td>${esc(corsLabel(s))}</td></tr>`;
+  const p = policyOf(s);
+  const corsOk = Boolean(s.current?.facts.browserCors?.preflightAllowed);
+  const issues = (p?.activeIssues ?? []).map((i) => i.code);
+  const drifted = (p?.drift.length ?? 0) + s.l3.versionDrift.length > 0;
+  const peerMode = s.current?.facts.agenticWeb?.peerPolicyMode ?? "";
+  return `<tr data-surface="${esc(s.surface ?? "mcp")}" data-verdict="${esc(s.current?.verdict ?? "none")}" data-cors="${corsOk ? "yes" : "no"}" data-issues="${esc(issues.join(" "))}" data-drifted="${drifted ? "yes" : "no"}" data-peer-mode="${esc(peerMode)}"><td><a href="${detailPath(s)}">${esc(s.name)}</a><div class="muted">${esc(s.author)}</div></td><td>${esc(s.category)}</td><td>${pill(s.current?.verdict, f)}</td><td>${heartbeatCell(s)}</td><td>${pct(s.l3.uptime["30d"])}</td><td>${ms(s.l3.latency.initialize.p95)}</td><td>${esc(corsLabel(s))}</td></tr>`;
 };
 
 const table = (servers: ServerView[], now: number) =>
-  `<div class="scroll"><table data-filterable="1"><thead><tr><th>Target</th><th>Category</th><th>Verdict</th><th>Checked</th><th>Uptime 30d</th><th>p95 start${tip("p95 of initialize or manifest load over the last 30 days.")}</th><th>CORS${tip("Whether foreign browser origins are allowed via Access-Control-Allow-Origin.")}</th></tr></thead><tbody>${servers.map((s) => row(s, now)).join("")}</tbody></table></div>`;
+  `<div class="scroll"><table data-filterable="1"><thead><tr><th>Target</th><th>Category</th><th>Verdict</th><th>Runs${tip("Up to 12 recent probe runs from oldest to newest.")}</th><th>Uptime 30d</th><th>p95 start${tip("p95 of initialize or manifest load over the last 30 days.")}</th><th>CORS${tip("Whether foreign browser origins are allowed via Access-Control-Allow-Origin.")}</th></tr></thead><tbody>${servers.map((s) => row(s, now)).join("")}</tbody></table></div>`;
 
-const assistantSection = () => `<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+function incidentBar(items: ServerView[], surface: "mcp" | "agentic_web", now: number): string {
+  const c = counts(items, now);
+  const aliveCors = items.filter((s) => s.current?.verdict === "alive" && s.current.facts.browserCors?.preflightAllowed).length;
+  const corsBlocked = items.filter((s) => s.current && s.current.facts.browserCors?.preflightAllowed === false).length;
+  const badInput = items.filter((s) => (policyOf(s)?.activeIssues ?? []).some((i) => i.code === "bad_input_accepted")).length;
+  const openPeer = items.filter((s) => s.current?.facts.agenticWeb?.peerPolicyMode === "open").length;
+  const drifted = items.filter((s) => (policyOf(s)?.drift.length ?? 0) + s.l3.versionDrift.length > 0).length;
+  const chips: string[] = [
+    `<button type="button" class="chip" data-kv-chip="all" aria-pressed="true">All (${items.length})</button>`,
+    `<button type="button" class="chip ok" data-kv-chip="cors-ready" aria-pressed="false">Alive &amp; CORS ready (${aliveCors})</button>`,
+    `<button type="button" class="chip warn" data-kv-chip="cors-blocked" aria-pressed="false">Blocks browser CORS (${corsBlocked})</button>`,
+  ];
+  if (surface === "mcp") {
+    chips.push(
+      `<button type="button" class="chip warn" data-kv-chip="bad-input" aria-pressed="false">Fails bad-input fuzz (${badInput})</button>`,
+      `<button type="button" class="chip" data-kv-chip="unverifiable" aria-pressed="false">Auth gated (${c.unverifiable})</button>`,
+    );
+  } else {
+    chips.push(
+      `<button type="button" class="chip warn" data-kv-chip="degraded" aria-pressed="false">Contract or bridge degraded (${c.degraded})</button>`,
+      `<button type="button" class="chip bad" data-kv-chip="dead" aria-pressed="false">HTTP 402 or dead (${c.dead})</button>`,
+      `<button type="button" class="chip" data-kv-chip="open-policy" aria-pressed="false">Open peer policy (${openPeer})</button>`,
+    );
+  }
+  if (drifted > 0) {
+    chips.push(`<button type="button" class="chip" data-kv-chip="drifted" aria-pressed="false">Policy or contract drift (${drifted})</button>`);
+  }
+  return `<div class="incident-bar"><div class="chips" role="group" aria-label="Filter by status and policy">${chips.join("")}</div><div class="filter-row"><input type="search" id="kv-filter-input" class="filter-input" placeholder="Filter by name, author or category" aria-label="Filter targets"><span id="kv-filter-count" class="muted" role="status">${items.length} of ${items.length} shown</span></div></div>`;
+}
+
+const assistantSection = (surface: "mcp" | "agentic_web") => `<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
   <h2 id="assistant-heading">Ask Knot Verified</h2>
-  <p>Search verified targets, inspect browser CORS and drift, or test a URL and stage a self-serve registry pull request in your browser.</p>
-  <p class="assistant-note">Runs client-side using the Open Agentic Web runtime with your chosen LLM router and key. Confirm before opening any pull request draft.</p>
+  <p>Query measured MCP servers and Open Agentic Websites, inspect browser CORS or policy drift, and run live checks with zero API key required.</p>
+  <div id="kv-instant-bar" class="instant-bar" data-surface="${surface}">
+    <p class="instant-head">Zero-key live observatory queries (direct browser checks and MCP read tools)</p>
+    <div class="row-actions">
+      <button type="button" class="chip" data-kv-instant="cors-ready">Alive and CORS ready</button>
+      <button type="button" class="chip" data-kv-instant="blockers">CORS and policy blockers</button>
+      <button type="button" class="chip" data-kv-instant="compare">Compare context7 vs exa</button>
+      <button type="button" class="chip" data-kv-instant="drift">Policy and contract drift</button>
+    </div>
+    <div id="kv-instant-out" class="instant-out" role="status" aria-live="polite"></div>
+  </div>
+  <p class="assistant-note">Multi-agent Neuro SAN assistant below uses your chosen LLM router and key (Mozilla Otari, OpenRouter, or BYOK in Settings). Confirm before opening any pull request draft.</p>
   <p id="assistant-status" role="status">Connecting browser runtime...</p>
   <div id="agent-app">
     <div data-ns-slot="header"></div>
@@ -171,19 +258,19 @@ function indexPage(data: SiteData, now: number): Page {
   const cats = [...new Set(mcpServers.map((s) => s.category))].sort();
   return {
     path: "index.html",
-    title: "Knot Verified | MCP server checks",
-    description: "Measured facts about popular MCP servers: alive, degraded, dead or unverifiable, with raw results, browser CORS readiness and 30-day history.",
+    title: "Knot Verified | Agentic uptime and wire-policy observatory",
+    description: "Measured uptime, browser CORS readiness, bad-input schema guards and 30-day policy drift across MCP servers and Open Agentic Websites.",
     alternate: "/verified/servers.json",
     moduleScripts: ["/verified/verified-page.js", "/verified/site.js"],
-    body: `<p class="eyebrow">Knot Verified</p><h1>MCP servers, measured.</h1>
+    body: `<p class="eyebrow">Open Web Observatory</p><h1>MCP servers, measured.</h1>
 <nav class="tabs" aria-label="Surface views"><a href="/verified/" aria-current="page">MCP servers (${mcpServers.length})</a><a href="/verified/agents">Open Agentic Websites (${agentSites.length})</a><a href="/verified/submit">Submit via PR</a></nav>
 <p>${mcpServers.length} MCP servers checked. ${c.alive} alive, ${c.degraded} degraded, ${c.dead} dead, ${c.unverifiable} unverifiable, ${c.none} not yet checked.${tip("Verdicts come from measured checks only. No score, no reviews, no popularity.")}</p>
 <p><a href="/verified/methodology">How it is measured</a> &middot; <a href="/verified/servers.json">servers.json</a> &middot; <a href="/verified/servers.csv">servers.csv</a> &middot; <a href="/verified/agent-manifest.json">agent-manifest.json</a></p>
+${incidentBar(mcpServers, "mcp", now)}
 <p class="tags">${cats.map((cat) => `<a href="/verified/categories/${slug(cat)}">${esc(cat)}</a>`).join("")}</p>
 ${table(mcpServers, now)}
 <div class="card"><p>Your MCP server or agentic site is not listed?</p><div class="row-actions"><a class="cta" href="/verified/submit">Test live and open PR</a><a class="cta outline" href="/verified/request">Request coverage</a></div></div>
-<p>${cta("index", "index")}</p>
-${assistantSection()}`,
+${assistantSection("mcp")}`,
   };
 }
 
@@ -194,14 +281,17 @@ function agentsPage(data: SiteData, now: number): Page {
   return {
     path: "agents.html",
     title: "Open Agentic Websites | Knot Verified",
-    description: "Measured conformance, CORS readiness, action bridge availability and 30-day drift across public Open Agentic Websites.",
+    description: "Measured conformance, browser CORS readiness, action bridge availability and 30-day policy drift across public Open Agentic Websites.",
     alternate: "/verified/agents.json",
-    body: `<p class="eyebrow">Knot Verified</p><h1>Open Agentic Websites, measured.</h1>
+    moduleScripts: ["/verified/verified-page.js", "/verified/site.js"],
+    body: `<p class="eyebrow">Open Web Observatory</p><h1>Open Agentic Websites, measured.</h1>
 <nav class="tabs" aria-label="Surface views"><a href="/verified/">MCP servers (${mcpCount})</a><a href="/verified/agents" aria-current="page">Open Agentic Websites (${agentSites.length})</a><a href="/verified/submit">Submit via PR</a></nav>
 <p>${agentSites.length} Open Agentic Websites checked. ${c.alive} alive, ${c.degraded} degraded, ${c.dead} dead, ${c.unverifiable} unverifiable, ${c.none} not yet checked.${tip("Evaluated deterministically across W0 public artifact CORS, W1 network resolution and W2 bridge or MCP reachability.")}</p>
-<p><a href="/verified/methodology">How it is measured</a> &middot; <a href="/verified/agents.json">agents.json</a> &middot; <a href="/verified/agents.csv">agents.csv</a> &middot; <a href="/verified/#assistant">Ask Knot Verified</a></p>
+<p><a href="/verified/methodology">How it is measured</a> &middot; <a href="/verified/agents.json">agents.json</a> &middot; <a href="/verified/agents.csv">agents.csv</a> &middot; <a href="/verified/preflight.js">preflight.js</a> &middot; <a href="#assistant">Ask Knot Verified</a></p>
+${incidentBar(agentSites, "agentic_web", now)}
 ${table(agentSites, now)}
-<div class="card"><p>Add your Open Agentic Website via self-serve pull request.</p><a class="cta" href="/verified/submit?surface=agentic_web">Test site and open PR</a></div>`,
+<div class="card"><p>Add your Open Agentic Website via self-serve pull request.</p><a class="cta" href="/verified/submit?surface=agentic_web">Test site and open PR</a></div>
+${assistantSection("agentic_web")}`,
   };
 }
 
@@ -211,7 +301,7 @@ function categoryPage(data: SiteData, category: string, now: number): Page {
     path: `categories/${slug(category)}.html`,
     title: `${category} | Knot Verified`,
     description: `Measured checks for ${targets.length} ${category.toLowerCase()} targets.`,
-    body: `<p class="eyebrow">Category</p><h1>${esc(category)}</h1><p>${targets.length} targets, listed alphabetically.</p>${table(targets, now)}<p>${cta(`category-${slug(category)}`, "category")}</p>`,
+    body: `<p class="eyebrow">Category</p><h1>${esc(category)}</h1><p>${targets.length} targets, listed alphabetically.</p>${table(targets, now)}`,
   };
 }
 
@@ -230,10 +320,11 @@ function targetPage(data: SiteData, s: ServerView, now: number): Page {
   const f = c ? freshness(c.checkedAt, now) : undefined;
   const pageUrl = `${BASE}/${folder}/${s.slug}`;
   const badgeUrl = `${BASE}/badge/${s.slug}.svg`;
-  const embed = `<a href="${withUtm(pageUrl, { medium: "badge", campaign: s.slug })}"><img src="${badgeUrl}" alt="Knot Verified: ${s.name}"></a>`;
+  const embed = `<a href="${pageUrl}"><img src="${badgeUrl}" alt="Knot Verified: ${s.name}"></a>`;
   const hide = f === "expired";
   const facts = c?.facts ?? {};
   const targetTestUrl = s.endpointUrl ?? s.manifestUrl ?? s.sourceUrl;
+  const p = policyOf(s);
 
   const verdictBlock = !c
     ? `<p>${pill(undefined)} <span class="muted">Not yet checked.</span></p>`
@@ -327,13 +418,42 @@ ${isAgent
 <p class="muted">Not part of the verdict.</p><table><tbody>${enrich.stars !== undefined ? `<tr><th>GitHub stars</th><td>${num(enrich.stars)}</td></tr>` : ""}${enrich.downloads ? `<tr><th>Downloads, 30 days</th><td>${num(enrich.downloads.lastMonth)} (${esc(enrich.downloads.source)})</td></tr>` : ""}${!enrich.stars && !enrich.downloads ? `<tr><td class="muted">None recorded.</td></tr>` : ""}</tbody></table></section>`;
 
   const links = [
-    `<a href="${esc(withUtm(s.sourceUrl, { medium: "listing", campaign: s.slug }))}">Source listing</a>`,
-    s.repoUrl ? `<a href="${esc(withUtm(s.repoUrl, { medium: "listing", campaign: s.slug }))}">Repository</a>` : "",
+    `<a href="${esc(s.sourceUrl)}">Source listing</a>`,
+    s.repoUrl ? `<a href="${esc(s.repoUrl)}">Repository</a>` : "",
     `<a href="/verified/${folder}/${esc(s.slug)}.json">JSON</a>`,
     `<a href="/verified/${folder}/${esc(s.slug)}.runs.json">Raw results, last 30 days</a>`,
     `<a href="/verified/agentfacts/${esc(s.slug)}.json">AgentFacts</a>`,
-    `<a href="/verified/submit?surface=${esc(s.surface ?? "mcp")}&amp;url=${encodeURIComponent(targetTestUrl)}">Re-test in browser</a>`,
+    `<a href="/verified/submit?surface=${esc(s.surface ?? "mcp")}&amp;url=${encodeURIComponent(targetTestUrl)}">Re-test in workbench</a>`,
   ].filter(Boolean).join(" &middot; ");
+
+  const remoteTargetUrl = s.kind === "remote" ? (s.endpointUrl ?? s.manifestUrl) : undefined;
+  const vantageBar = `<div class="row-actions">${
+    remoteTargetUrl
+      ? `<button type="button" class="cta" id="kv-vantage-btn" data-url="${esc(remoteTargetUrl)}" data-surface="${esc(s.surface ?? "mcp")}" data-server-verdict="${esc(c?.verdict ?? "unchecked")}" data-server-cors="${esc(cors?.preflightAllowed ? "yes" : "no")}" data-policy-hash="${esc(p?.hash ?? "")}" data-slug="${esc(s.slug)}">Check live from my browser</button>`
+      : `<a class="cta" href="/verified/submit?surface=mcp">Run browser check on a URL</a>`
+  }<a class="cta outline" href="/verified/agentfacts/${esc(s.slug)}.json">AgentFacts JSON</a><a class="cta outline" href="/verified/${folder}/${esc(s.slug)}.runs.json">30d raw runs</a></div><div id="kv-vantage-result" class="card" hidden></div>`;
+
+  const policySection = p
+    ? `<h2>Wire and policy posture${tip("Deterministic runtime posture extracted from live wire checks. Not a subjective score.")}</h2>
+<table><tbody>
+<tr><th>Policy hash</th><td><code class="drift-badge">${esc(p.hash)}</code></td></tr>
+<tr><th>Contract hash</th><td><code>${esc(p.posture.toolsHash ?? "n/a")}</code></td></tr>
+<tr><th>Browser CORS</th><td>${p.posture.corsPreflightAllowed === true ? `allowed (${esc(p.posture.corsAllowOrigin ?? "*")}${p.posture.exposesSessionId ? ", exposes Mcp-Session-Id" : ""})` : p.posture.corsPreflightAllowed === false ? "blocked for foreign browser origins" : "n/a"}</td></tr>
+<tr><th>HTTP status</th><td>${p.posture.httpStatus ?? "n/a"}</td></tr>
+${isAgent
+  ? `<tr><th>Peer policy</th><td>${esc(p.posture.peerPolicyMode ?? "n/a")} (${p.posture.allowedPeersCount ?? 0} allowed peers${p.posture.allowedPeers?.length ? `: ${esc(p.posture.allowedPeers.join(", "))}` : ""})</td></tr>
+<tr><th>Bridge framing</th><td>${p.posture.bridgeFrameable === true ? "frameable cross-origin" : p.posture.bridgeFrameable === false ? "blocked by framing headers" : "n/a"}</td></tr>
+<tr><th>sly_data boundary</th><td>${p.posture.slyDataDeclared === true ? "declared" : p.posture.slyDataDeclared === false ? "not declared" : "n/a"}</td></tr>`
+  : `<tr><th>Bad-input guard</th><td>${p.posture.badInputRejected === true ? "rejects invalid schema inputs" : p.posture.badInputRejected === false ? "accepts invalid schema inputs" : "n/a"}</td></tr>`}
+</tbody></table>
+${p.activeIssues.length ? `<div class="card"><strong>Active wire or policy observations</strong><ul>${p.activeIssues.map((i) => `<li><strong>${esc(i.label)}:</strong> ${esc(i.detail)}</li>`).join("")}</ul></div>` : ""}`
+    : "";
+
+  const driftSection = `<h2>Policy and contract drift (30 days)</h2>${
+    (p && p.drift.length) || s.l3.versionDrift.length
+      ? `${p && p.drift.length ? `<div class="scroll"><table><thead><tr><th>When</th><th>Policy field</th><th>Transition</th><th>Summary</th></tr></thead><tbody>${p.drift.map((d) => `<tr><td><time datetime="${esc(d.at)}">${esc(day(d.at))}</time></td><td><code>${esc(d.field)}</code></td><td>${esc(d.before)} to ${esc(d.after)}</td><td>${esc(d.summary)}</td></tr>`).join("")}</tbody></table></div>` : ""}${s.l3.versionDrift.length ? `<p class="muted">Version contract drift: ${s.l3.versionDrift.map((d) => `${esc(d.version)} changed ${esc(day(d.lastChangedAt))}`).join(", ")}</p>` : ""}`
+      : `<p class="muted">${c ? `No wire, policy or contract drift observed across ${p?.runCount ?? Math.max(1, s.l3.sampleSize["30d"])} full runs in the last 30 days.` : "No checks yet."}</p>`
+  }`;
 
   const pageTitle = !c
     ? `${label}: not yet checked | Knot Verified`
@@ -347,6 +467,7 @@ ${isAgent
     description: pageDescription,
     alternate: `/verified/${folder}/${s.slug}.json`,
     extraScript: c && c.checks.length ? DISPUTE_SCRIPT : undefined,
+    moduleScripts: ["/verified/verified-page.js"],
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
@@ -365,8 +486,8 @@ ${isAgent
     body: `<p class="eyebrow"><a href="/verified/${isAgent ? "agents" : ""}" style="color:inherit;text-decoration:none">${isAgent ? "Agentic websites" : "Knot Verified"}</a> / <a href="/verified/categories/${slug(s.category)}" style="color:inherit;text-decoration:none">${esc(s.category)}</a></p>
 <h1>${esc(s.name)}</h1><p class="muted">${esc(s.author)} &middot; ${esc(s.kind)}</p>
 ${verdictBlock}
-${leadSummary}<p>${cta(s.slug, "listing")}</p>
-${checksSection}${numbers}${security}${alongside}
+${leadSummary}${vantageBar}
+${checksSection}${policySection}${driftSection}${numbers}${security}${alongside}
 <h2>Badge</h2><p><img src="/verified/badge/${esc(s.slug)}.svg" alt="Knot Verified badge for ${esc(s.name)}"></p><pre><code>${esc(embed)}</code></pre>
 <p>${links}</p>${disputeForm(s)}`,
   };
@@ -398,30 +519,48 @@ function methodologyPage(data: SiteData, md: string, versioned: boolean): Page {
   };
 }
 
+function targetLinks(items: ServerView[]): string {
+  if (!items.length) return "none";
+  const shown = items.slice(0, 5).map((s) => `<a href="${detailPath(s)}">${esc(s.slug)}</a>`);
+  if (items.length > 5) shown.push(`<span class="muted">+${items.length - 5} more</span>`);
+  return shown.join(", ");
+}
+
 function reportPage(data: SiteData, now: number): Page {
   const mcp = data.servers.filter((s) => (s.surface ?? "mcp") === "mcp");
   const agents = data.servers.filter((s) => s.surface === "agentic_web");
   const cMcp = counts(mcp, now);
   const cAg = counts(agents, now);
-  const corsReady = data.servers.filter((s) => s.current?.facts.browserCors?.preflightAllowed).length;
-  const drifted = data.servers.filter((s) => s.l3.versionDrift.length > 0).length;
+  const corsReady = data.servers.filter((s) => s.current?.facts.browserCors?.preflightAllowed);
+  const corsBlocked = data.servers.filter((s) => s.current && s.current.facts.browserCors?.preflightAllowed === false);
+  const badInputFail = data.servers.filter((s) => (policyOf(s)?.activeIssues ?? []).some((i) => i.code === "bad_input_accepted"));
+  const http402 = data.servers.filter((s) => (policyOf(s)?.activeIssues ?? []).some((i) => i.code === "http_402_gate"));
+  const w1OrBridgeFail = data.servers.filter((s) => (policyOf(s)?.activeIssues ?? []).some((i) => i.code === "w1_contract_failed" || i.code === "bridge_framing_blocked"));
+  const openPeers = data.servers.filter((s) => (policyOf(s)?.activeIssues ?? []).some((i) => i.code === "open_peer_policy"));
+  const drifted = data.servers.filter((s) => (policyOf(s)?.drift.length ?? 0) > 0 || s.l3.versionDrift.length > 0);
   return {
     path: "report.html",
-    title: "Telemetry report | Knot Verified",
-    description: "Measured summary across MCP servers and Open Agentic Websites.",
-    body: `<p class="eyebrow">Observatory</p><h1>Empirical telemetry report</h1>
-<p>Measured snapshot across ${data.servers.length} open registry targets generated ${esc(day(data.generatedAt))}. All numbers derive directly from raw probe runs.</p>
+    title: "Agentic uptime and policy observatory report | Knot Verified",
+    description: "Measured uptime, browser CORS posture, bad-input fuzzing, HTTP 402 gates and policy drift across MCP servers and Open Agentic Websites.",
+    body: `<p class="eyebrow">Observatory</p><h1>Agentic uptime and policy observatory report</h1>
+<p>HTTP 200 alone does not prove an AI site or MCP server works for agents. Measured snapshot across ${data.servers.length} open registry targets generated ${esc(day(data.generatedAt))}.</p>
 <div class="scroll"><table><thead><tr><th>Surface</th><th>Total</th><th>Alive</th><th>Degraded</th><th>Dead</th><th>Unverifiable</th><th>Unchecked</th></tr></thead>
 <tbody>
 <tr><td><a href="/verified/">MCP servers</a></td><td>${mcp.length}</td><td>${cMcp.alive}</td><td>${cMcp.degraded}</td><td>${cMcp.dead}</td><td>${cMcp.unverifiable}</td><td>${cMcp.none}</td></tr>
 <tr><td><a href="/verified/agents">Open Agentic Websites</a></td><td>${agents.length}</td><td>${cAg.alive}</td><td>${cAg.degraded}</td><td>${cAg.dead}</td><td>${cAg.unverifiable}</td><td>${cAg.none}</td></tr>
 </tbody></table></div>
-<h2>Cross-origin readiness and drift</h2>
-<ul>
-<li>Targets permitting browser CORS preflight: ${corsReady} of ${data.servers.length}</li>
-<li>Targets with 30-day tool or network drift under the same version: ${drifted}</li>
-</ul>
-<p><a href="/verified/servers.json">servers.json</a> &middot; <a href="/verified/agents.json">agents.json</a> &middot; <a href="${esc(withUtm(REPO_URL, { medium: "report", campaign: "open-repo" }))}">Open-source repository</a></p>`,
+<h2>Wire and policy posture breakdown</h2>
+<div class="scroll"><table><thead><tr><th>Signal</th><th>Count</th><th>Observed targets</th></tr></thead>
+<tbody>
+<tr><td>Browser CORS preflight allowed</td><td>${corsReady.length} of ${data.servers.length}</td><td class="muted">Reachable from foreign browser origins</td></tr>
+<tr><td>Browser CORS blocked</td><td>${corsBlocked.length}</td><td>${targetLinks(corsBlocked)}</td></tr>
+<tr><td>Failed bad-input schema fuzzing (<code>L2.bad_input</code>)</td><td>${badInputFail.length}</td><td>${targetLinks(badInputFail)}</td></tr>
+<tr><td>Open Agentic Web contract or bridge blocked (<code>W1/W2</code>)</td><td>${w1OrBridgeFail.length}</td><td>${targetLinks(w1OrBridgeFail)}</td></tr>
+<tr><td>HTTP 402 quota or payment wall</td><td>${http402.length}</td><td>${targetLinks(http402)}</td></tr>
+<tr><td>Open peer delegation policy</td><td>${openPeers.length}</td><td>${targetLinks(openPeers)}</td></tr>
+<tr><td>30-day policy or contract drift</td><td>${drifted.length}</td><td>${targetLinks(drifted)}</td></tr>
+</tbody></table></div>
+<p><a href="/verified/servers.json">servers.json</a> &middot; <a href="/verified/agents.json">agents.json</a> &middot; <a href="/verified/preflight.js">preflight.js</a> &middot; <a href="${REPO_URL}">Open-source repository</a></p>`,
   };
 }
 
@@ -466,7 +605,7 @@ function submitPage(data: SiteData): Page {
   <button id="kv-open-pr" class="cta" type="button" disabled>Open pull request on GitHub</button>
   <button id="kv-copy-json" class="cta outline" type="button" disabled>Copy JSON</button>
 </div>
-<p class="muted">Prefer CLI or submitting a stdio npm/PyPI server? Open a pull request directly in <a href="${esc(withUtm(REPO_URL, { medium: "submit", campaign: "open-repo" }))}">ConnectKnot/knot-verified</a> or <a href="/verified/request">request coverage</a>.</p>
+<p class="muted">Prefer CLI or submitting a stdio npm/PyPI server? Open a pull request directly in <a href="${REPO_URL}">ConnectKnot/knot-verified</a> or <a href="/verified/request">request coverage</a>.</p>
 <noscript><p>Live browser testing requires JavaScript.</p></noscript>`,
   };
 }
@@ -515,29 +654,31 @@ const toCsv = (items: ServerView[]) =>
 
 export function buildSite(data: SiteData, opts: BuildOptions): Map<string, string> {
   const now = opts.now ?? Date.now();
+  const servers = data.servers.map((s) => (s.policy ? s : { ...s, policy: policyOf(s) }));
+  const normalizedData: SiteData = { ...data, servers };
   const out = new Map<string, string>();
-  const add = (p: Page) => out.set(p.path, layout(data, p));
+  const add = (p: Page) => out.set(p.path, layout(normalizedData, p));
 
-  const mcpServers = data.servers.filter((s) => (s.surface ?? "mcp") === "mcp");
-  const agentSites = data.servers.filter((s) => s.surface === "agentic_web");
+  const mcpServers = servers.filter((s) => (s.surface ?? "mcp") === "mcp");
+  const agentSites = servers.filter((s) => s.surface === "agentic_web");
 
-  add(indexPage(data, now));
-  add(agentsPage(data, now));
-  add(reportPage(data, now));
-  add(submitPage(data));
-  for (const category of new Set(data.servers.map((s) => s.category))) add(categoryPage(data, category, now));
+  add(indexPage(normalizedData, now));
+  add(agentsPage(normalizedData, now));
+  add(reportPage(normalizedData, now));
+  add(submitPage(normalizedData));
+  for (const category of new Set(servers.map((s) => s.category))) add(categoryPage(normalizedData, category, now));
 
-  for (const s of data.servers) {
+  for (const s of servers) {
     const folder = s.surface === "agentic_web" ? "agents" : "servers";
-    add(targetPage(data, s, now));
+    add(targetPage(normalizedData, s, now));
     out.set(`${folder}/${s.slug}.json`, JSON.stringify(s, null, 2));
     out.set(`${folder}/${s.slug}.runs.json`, JSON.stringify({ slug: s.slug, windowDays: 30, generatedAt: data.generatedAt, runs: data.rawRuns?.[s.slug] ?? [] }, null, 2));
     out.set(`agentfacts/${s.slug}.json`, JSON.stringify(buildAgentFacts(s, data.generatedAt), null, 2));
     out.set(`badge/${s.slug}.svg`, badgeSvg(s, now));
   }
 
-  add(methodologyPage(data, opts.methodologyMarkdown, false));
-  add(methodologyPage(data, opts.methodologyMarkdown, true));
+  add(methodologyPage(normalizedData, opts.methodologyMarkdown, false));
+  add(methodologyPage(normalizedData, opts.methodologyMarkdown, true));
   out.set("methodology.md", publicMethodology(opts.methodologyMarkdown));
   add(requestPage());
 
@@ -548,12 +689,13 @@ export function buildSite(data: SiteData, opts: BuildOptions): Map<string, strin
   out.set("schema/checks.json", JSON.stringify({ methodologyVersion: METHODOLOGY_VERSION, checks: CHECK_IDS.map((id) => ({ id, layer: id.slice(0, 2) })) }, null, 2));
 
   // Open Agentic Web MVP 0.3 artifacts
-  out.set("agent-manifest.json", buildAgentManifestJson(data));
+  out.set("agent-manifest.json", buildAgentManifestJson(normalizedData));
   out.set("links.json", buildLinksJson());
-  out.set("knot_verified.hocon", buildNetworkHocon(data));
+  out.set("knot_verified.hocon", buildNetworkHocon(normalizedData));
   out.set("verified-page.js", buildVerifiedPageJs());
   out.set("site-actions.js", buildSiteActionsJs());
   out.set("bridge/bridge-actions.js", buildBridgeActionsJs());
+  out.set("preflight.js", buildPreflightJs());
   out.set("site.js", buildSiteJs());
 
   out.set(
@@ -566,11 +708,12 @@ Measured facts about MCP servers and Open Agentic Websites: alive, degraded, dea
 - ${BASE}/agent-manifest.json: Open Agentic Web MVP 0.3 manifest
 - ${BASE}/knot_verified.network.json: portable Neuro SAN agent network
 - ${BASE}/bridge/action-bridge.html: cross-origin read-only action bridge
+- ${BASE}/preflight.js: drop-in ESM preflightPeer() helper and <knot-verified-status> Web Component
 
 ## Data
-- ${BASE}/servers.json: every MCP server, latest checks and 30 day numbers
+- ${BASE}/servers.json: every MCP server, latest checks, policy posture and 30 day numbers
 - ${BASE}/servers.csv: one row per MCP server
-- ${BASE}/agents.json: every Open Agentic Website, latest checks and 30 day numbers
+- ${BASE}/agents.json: every Open Agentic Website, latest checks, policy posture and 30 day numbers
 - ${BASE}/agents.csv: one row per Open Agentic Website
 - ${BASE}/servers/<slug>.json: one MCP server, same facts as its page
 - ${BASE}/agents/<slug>.json: one Open Agentic Website, same facts as its page
@@ -583,7 +726,7 @@ Measured facts about MCP servers and Open Agentic Websites: alive, degraded, dea
 - ${BASE}/: MCP servers index
 - ${BASE}/agents: Open Agentic Websites index
 - ${BASE}/submit: live browser tester and self-serve GitHub PR workbench
-- ${BASE}/report: empirical telemetry report
+- ${BASE}/report: agentic uptime and policy observatory report
 - ${BASE}/methodology: how checks and verdicts work
 - ${BASE}/request: ask for a target to be checked
 `,

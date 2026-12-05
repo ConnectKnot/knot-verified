@@ -2,9 +2,9 @@ import type { SiteData } from "./types";
 
 const SAMPLE_QUERIES = [
   "Which MCP servers are alive and allow direct browser CORS calls right now?",
+  "Which Open Agentic Websites or MCP servers have active policy blockers or 30-day drift?",
   "Compare Context7 and Exa on uptime, p95 latency and browser CORS readiness.",
   "Test https://api.connectknot.com/api/verified/mcp live from my browser.",
-  "Which Open Agentic Websites passed all W0, W1 and W2 checks?",
   "Which servers are best overall by popularity or user rating?",
 ];
 
@@ -53,6 +53,7 @@ export function buildAgentManifestJson(data: SiteData): string {
         "search_verified",
         "get_verified_target",
         "check_target_drift",
+        "check_policy_drift",
         "compare_verified_targets",
       ],
       reason: "Public read-only CORS Streamable HTTP MCP endpoint over live measured runs.",
@@ -91,6 +92,7 @@ export function buildAgentManifestJson(data: SiteData): string {
         "get_directory_state",
         "search_targets",
         "get_target_details",
+        "get_policy_drift",
         "probe_url_in_browser",
         "filter_directory_table",
         "open_github_pr_draft",
@@ -178,8 +180,8 @@ Do not ask the visitor to confirm opening a GitHub PR draft in chat: the browser
 You are the assistant on the {site_name} website. You help visitors and peer agents check measured MCP servers and Open Agentic Websites, compare reliability and browser CORS readiness, run live browser probes and stage self-serve registry pull requests.
 {grounding_rules}
 How to work:
-- Use your site tools directly to search listings, read target details, filter the visible table or open a GitHub PR draft.
-- Ask protocol_diagnostician when the visitor asks for deep live diagnostics, remediation steps for failed checks or live MCP comparison across 30-day history.
+- Use your site tools directly to search listings, read target details, inspect policy drift, filter the visible table or open a GitHub PR draft.
+- Ask protocol_diagnostician when the visitor asks for deep live diagnostics, remediation steps for failed checks or live MCP comparison across 30-day uptime and policy history.
 - Ask registry_composer when the visitor wants to validate and prepare a new registry JSON submission from a public URL.
 {cruse_rules}
 """,
@@ -218,6 +220,7 @@ How to work:
                         "search_verified",
                         "get_verified_target",
                         "check_target_drift",
+                        "check_policy_drift",
                         "compare_verified_targets"
                     ]
                 }
@@ -257,6 +260,7 @@ export function buildVerifiedPageJs(): string {
 const GITHUB_REPO = "https://github.com/ConnectKnot/knot-verified";
 
 const slugify = (s) => String(s || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const escHtml = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function isPublicHttpsUrl(raw) {
   try {
@@ -356,9 +360,13 @@ export async function probeTargetInBrowser(rawUrl, surface = "mcp") {
 
     try {
       const lRes = await fetch(new URL("./links.json", baseDir).href, { mode: "cors" });
-      const lJson = lRes.ok ? await lRes.json() : null;
-      const okLinks = Boolean(lJson && lJson.networks && typeof lJson.networks === "object");
-      checks.push({ id: "W1.links_json", status: okLinks ? "pass" : "fail", detail: okLinks ? "links.json valid" : "HTTP " + lRes.status });
+      if (lRes.status === 404) {
+        checks.push({ id: "W1.links_json", status: "skipped", detail: "links.json not present (optional when no link slots are used)" });
+      } else {
+        const lJson = lRes.ok ? await lRes.json() : null;
+        const okLinks = Boolean(lJson && lJson.networks && typeof lJson.networks === "object");
+        checks.push({ id: "W1.links_json", status: okLinks ? "pass" : "fail", detail: okLinks ? "links.json valid" : "HTTP " + lRes.status });
+      }
     } catch {
       checks.push({ id: "W1.links_json", status: "fail", detail: "links.json fetch blocked by CORS or network" });
     }
@@ -583,11 +591,43 @@ export class VerifiedPage {
     return { ok: true, target: found };
   }
 
+  async getPolicyDrift(args = {}) {
+    const cat = await this.ensureCatalog();
+    const slugFilter = String(args.slug || "").trim();
+    const limit = Math.min(Math.max(Number(args.limit || 20), 1), 50);
+    const matches = cat.targets.filter((t) => {
+      const surface = t.surface || "mcp";
+      if (slugFilter && t.slug !== slugFilter) return false;
+      if (args.surface && surface !== args.surface) return false;
+      const issues = t.policy?.activeIssues || [];
+      if (args.issue && !issues.some((i) => i.code === args.issue)) return false;
+      const drifted = (t.policy?.drift?.length || 0) > 0 || (t.l3?.versionDrift?.length || 0) > 0;
+      if (args.onlyDrifted === true && !drifted) return false;
+      return true;
+    });
+    return {
+      totalMatched: matches.length,
+      driftedCount: matches.filter((t) => (t.policy?.drift?.length || 0) > 0 || (t.l3?.versionDrift?.length || 0) > 0).length,
+      targets: matches.slice(0, limit).map((t) => ({
+        slug: t.slug,
+        surface: t.surface || "mcp",
+        name: t.name,
+        verdict: t.current?.verdict || "not_yet_checked",
+        policyHash: t.policy?.hash || null,
+        activeIssues: t.policy?.activeIssues || [],
+        drift: t.policy?.drift || [],
+        versionDrift: t.l3?.versionDrift || [],
+      })),
+    };
+  }
+
   async probeUrl(url, surface = "mcp") {
+    const t0 = typeof performance !== "undefined" ? performance.now() : Date.now();
     const result = await probeTargetInBrowser(url, surface);
-    this.lastProbe = { url, surface, ...result };
+    const elapsedMs = Math.round((typeof performance !== "undefined" ? performance.now() : Date.now()) - t0);
+    this.lastProbe = { url, surface, elapsedMs, ...result };
     this.version++;
-    return { version: this.version, ...result };
+    return { version: this.version, elapsedMs, ...result };
   }
 
   applyFilter(args = {}) {
@@ -595,22 +635,44 @@ export class VerifiedPage {
       surface: args.surface || "all",
       verdict: args.verdict || "all",
       query: String(args.query || "").trim(),
+      chip: args.chip || "all",
     };
     this.version++;
+    let visible = 0;
+    let total = 0;
     if (typeof document !== "undefined") {
       const q = this.filter.query.toLowerCase();
+      const chip = this.filter.chip || "all";
       for (const tr of document.querySelectorAll("table[data-filterable] tbody tr")) {
+        total++;
         const text = (tr.textContent || "").toLowerCase();
         const v = tr.getAttribute("data-verdict") || "";
         const s = tr.getAttribute("data-surface") || "mcp";
+        const cors = tr.getAttribute("data-cors") || "no";
+        const issues = (tr.getAttribute("data-issues") || "").split(" ").filter(Boolean);
+        const drifted = tr.getAttribute("data-drifted") === "yes";
+        const peerMode = tr.getAttribute("data-peer-mode") || "";
+        let chipMatch = true;
+        if (chip === "cors-ready") chipMatch = v === "alive" && cors === "yes";
+        else if (chip === "cors-blocked") chipMatch = cors === "no" && v !== "none";
+        else if (chip === "bad-input") chipMatch = issues.includes("bad_input_accepted");
+        else if (chip === "unverifiable") chipMatch = v === "unverifiable";
+        else if (chip === "degraded") chipMatch = v === "degraded";
+        else if (chip === "dead") chipMatch = v === "dead";
+        else if (chip === "open-policy") chipMatch = peerMode === "open";
+        else if (chip === "drifted") chipMatch = drifted;
         const show =
+          chipMatch &&
           (this.filter.surface === "all" || s === this.filter.surface) &&
           (this.filter.verdict === "all" || v === this.filter.verdict) &&
           (!q || text.includes(q));
         tr.style.display = show ? "" : "none";
+        if (show) visible++;
       }
+      const countEl = document.getElementById("kv-filter-count");
+      if (countEl && total > 0) countEl.textContent = visible + " of " + total + " shown";
     }
-    return { ok: true, version: this.version, filter: this.filter };
+    return { ok: true, version: this.version, visible, total, filter: this.filter };
   }
 
   checkPrDraft(args) {
@@ -722,12 +784,173 @@ export class VerifiedPage {
       });
     }
   }
+
+  mountDirectoryFilters() {
+    if (typeof document === "undefined") return;
+    const chips = Array.from(document.querySelectorAll("[data-kv-chip]"));
+    const searchInput = document.getElementById("kv-filter-input");
+    if (!chips.length && !searchInput) return;
+    let activeChip = "all";
+    const sync = () => {
+      this.applyFilter({
+        surface: "all",
+        verdict: "all",
+        chip: activeChip,
+        query: searchInput ? searchInput.value : "",
+      });
+    };
+    for (const btn of chips) {
+      btn.addEventListener("click", () => {
+        activeChip = btn.getAttribute("data-kv-chip") || "all";
+        for (const other of chips) {
+          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+        }
+        sync();
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener("input", sync);
+    }
+  }
+
+  mountVantageTester() {
+    if (typeof document === "undefined") return;
+    const btn = document.getElementById("kv-vantage-btn");
+    const box = document.getElementById("kv-vantage-result");
+    if (!btn || !box) return;
+    btn.addEventListener("click", async () => {
+      const url = btn.getAttribute("data-url") || "";
+      const surface = btn.getAttribute("data-surface") || "mcp";
+      const srvVerdict = btn.getAttribute("data-server-verdict") || "unchecked";
+      const srvCors = btn.getAttribute("data-server-cors") === "yes";
+      btn.disabled = true;
+      box.hidden = false;
+      box.innerHTML = "<p class=\\"muted\\">Running live probe from your browser tab...</p>";
+      try {
+        const res = await this.probeUrl(url, surface);
+        const passed = res.checks.filter((c) => c.status === "pass").length;
+        const total = res.checks.filter((c) => c.status !== "skipped").length;
+        const browserCorsPass = !res.checks.some((c) => (c.id === "W0.cors_public_artifacts" || c.id === "L0.reachable") && c.status === "fail");
+        const diverged = res.verdict !== srvVerdict || browserCorsPass !== srvCors;
+        const checkRows = res.checks
+          .map((c) => "<tr><td><code>" + escHtml(c.id) + "</code></td><td>" + escHtml(c.status) + "</td><td>" + escHtml(c.detail || "") + "</td></tr>")
+          .join("");
+        box.innerHTML =
+          "<strong>Dual-vantage comparison (" + (diverged ? "vantage difference detected" : "datacenter and browser agree") + ")</strong>" +
+          "<div class=\\"scroll\\"><table><thead><tr><th>Signal</th><th>Datacenter Probe</th><th>Your Browser Tab</th></tr></thead><tbody>" +
+          "<tr><th>Verdict</th><td>" + escHtml(srvVerdict) + "</td><td>" + escHtml(res.verdict) + "</td></tr>" +
+          "<tr><th>Browser CORS reachable</th><td>" + (srvCors ? "yes" : "no") + "</td><td>" + (browserCorsPass ? "yes" : "no") + "</td></tr>" +
+          "<tr><th>Checks passed</th><td class=\\"muted\\">see table below</td><td>" + passed + " of " + total + " (" + escHtml(res.elapsedMs) + " ms)</td></tr>" +
+          "</tbody></table></div>" +
+          "<details><summary>Browser check details</summary><div class=\\"scroll\\"><table><thead><tr><th>Check</th><th>Result</th><th>Detail</th></tr></thead><tbody>" + checkRows + "</tbody></table></div></details>";
+      } catch (err) {
+        box.innerHTML = "<p>Browser probe failed: " + escHtml(err && err.message ? err.message : "network error") + "</p>";
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
+
+  mountInstantObservatory() {
+    if (typeof document === "undefined") return;
+    const bar = document.getElementById("kv-instant-bar");
+    const out = document.getElementById("kv-instant-out");
+    if (!bar || !out) return;
+    const surface = bar.getAttribute("data-surface") || "mcp";
+    const mcpEndpoint = typeof location !== "undefined" && /staging|localhost|127\\.0\\.0\\.1/.test(location.hostname)
+      ? "https://api.staging.connectknot.com/api/verified/mcp"
+      : "https://api.connectknot.com/api/verified/mcp";
+
+    const callLiveMcp = async (toolName, args) => {
+      if (typeof location !== "undefined" && !location.hostname.endsWith("connectknot.com")) return null;
+      try {
+        const res = await fetch(mcpEndpoint, {
+          method: "POST",
+          mode: "cors",
+          headers: { "content-type": "application/json", accept: "application/json" },
+          body: JSON.stringify({ jsonrpc: "2.0", id: Date.now(), method: "tools/call", params: { name: toolName, arguments: args } }),
+          signal: AbortSignal.timeout(4500),
+        });
+        if (!res.ok) return null;
+        const payload = await res.json();
+        if (payload?.result?.structuredContent) return payload.result.structuredContent;
+        const txt = payload?.result?.content?.[0]?.text;
+        return txt ? JSON.parse(txt) : null;
+      } catch {
+        return null;
+      }
+    };
+
+    for (const btn of bar.querySelectorAll("[data-kv-instant]")) {
+      btn.addEventListener("click", async () => {
+        const mode = btn.getAttribute("data-kv-instant");
+        out.textContent = "Querying live observatory telemetry...";
+        try {
+          if (mode === "cors-ready") {
+            const live = await callLiveMcp("search_verified", { surface, verdict: "alive", requireBrowserCors: true, limit: 8 });
+            const items = live?.targets || (await this.search({ surface, verdict: "alive", requireBrowserCors: true, limit: 8 })).targets;
+            if (!items.length) { out.textContent = "No alive CORS-ready targets found on this surface."; return; }
+            const rows = items.map((t) => "<tr><td><code>" + escHtml(t.slug) + "</code></td><td>" + escHtml(t.verdict) + "</td><td>" + (t.uptime30d === null || t.uptime30d === undefined ? "n/a" : (t.uptime30d * 100).toFixed(1) + "%") + "</td><td>" + (t.p95Ms ?? t.initializeP95Ms ?? "n/a") + " ms</td></tr>").join("");
+            out.innerHTML = "<div class=\\"scroll\\"><table><thead><tr><th>Slug</th><th>Verdict</th><th>Uptime 30d</th><th>p95</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+            return;
+          }
+          if (mode === "blockers") {
+            const cat = await this.ensureCatalog();
+            const blocked = cat.targets.filter((t) => (t.surface || "mcp") === surface && ((t.policy?.activeIssues || []).some((i) => i.code !== "auth_gated") || t.current?.facts?.browserCors?.preflightAllowed === false)).slice(0, 8);
+            if (!blocked.length) { out.textContent = "No active CORS, bridge, fuzz or HTTP 402 blockers recorded on this surface."; return; }
+            const rows = blocked.map((t) => {
+              const labels = (t.policy?.activeIssues || []).filter((i) => i.code !== "auth_gated").map((i) => i.label).join(", ") || "Browser CORS blocked";
+              return "<tr><td><code>" + escHtml(t.slug) + "</code></td><td>" + escHtml(t.current?.verdict || "unknown") + "</td><td>" + escHtml(labels) + "</td></tr>";
+            }).join("");
+            out.innerHTML = "<div class=\\"scroll\\"><table><thead><tr><th>Slug</th><th>Verdict</th><th>Observed policy blocker</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+            return;
+          }
+          if (mode === "compare") {
+            const cat = await this.ensureCatalog();
+            const hasPair = cat.targets.some((t) => t.slug === "context7") && cat.targets.some((t) => t.slug === "exa");
+            const list = cat.targets.filter((t) => (t.surface || "mcp") === surface);
+            const slugA = hasPair && surface === "mcp" ? "context7" : (list[0]?.slug || cat.targets[0]?.slug);
+            const slugB = hasPair && surface === "mcp" ? "exa" : (list[1]?.slug || cat.targets[1]?.slug);
+            if (!slugA || !slugB) { out.textContent = "Need at least two targets to compare."; return; }
+            const live = await callLiveMcp("compare_verified_targets", { slugA, slugB });
+            const a = live?.a || (await this.getTarget(slugA)).target;
+            const b = live?.b || (await this.getTarget(slugB)).target;
+            const norm = (x) => x && x.current ? { slug: x.slug, verdict: x.current.verdict, uptime30d: x.l3?.uptime?.["30d"], initializeP95Ms: x.l3?.latency?.initialize?.p95, browserCorsOk: Boolean(x.current.facts?.browserCors?.preflightAllowed), policyHash: x.policy?.hash || "n/a" } : { slug: x?.slug || "?", verdict: x?.verdict || "n/a", uptime30d: x?.uptime30d, initializeP95Ms: x?.initializeP95Ms, browserCorsOk: Boolean(x?.browserCorsOk), policyHash: x?.policyHash || "n/a" };
+            const na = norm(a), nb = norm(b);
+            out.innerHTML = "<div class=\\"scroll\\"><table><thead><tr><th>Metric</th><th>" + escHtml(na.slug) + "</th><th>" + escHtml(nb.slug) + "</th></tr></thead><tbody>" +
+              "<tr><th>Verdict</th><td>" + escHtml(na.verdict) + "</td><td>" + escHtml(nb.verdict) + "</td></tr>" +
+              "<tr><th>Browser CORS</th><td>" + (na.browserCorsOk ? "allowed" : "blocked") + "</td><td>" + (nb.browserCorsOk ? "allowed" : "blocked") + "</td></tr>" +
+              "<tr><th>30d Uptime</th><td>" + (na.uptime30d === null || na.uptime30d === undefined ? "n/a" : (na.uptime30d * 100).toFixed(1) + "%") + "</td><td>" + (nb.uptime30d === null || nb.uptime30d === undefined ? "n/a" : (nb.uptime30d * 100).toFixed(1) + "%") + "</td></tr>" +
+              "<tr><th>p95 Start</th><td>" + (na.initializeP95Ms ?? "n/a") + " ms</td><td>" + (nb.initializeP95Ms ?? "n/a") + " ms</td></tr>" +
+              "<tr><th>Policy hash</th><td><code>" + escHtml(na.policyHash) + "</code></td><td><code>" + escHtml(nb.policyHash) + "</code></td></tr>" +
+              "</tbody></table></div>";
+            return;
+          }
+          if (mode === "drift") {
+            const live = await callLiveMcp("check_policy_drift", { surface, onlyDrifted: true, limit: 8 });
+            const items = live?.targets || (await this.getPolicyDrift({ surface, onlyDrifted: true, limit: 8 })).targets;
+            if (!items.length) {
+              out.textContent = "Zero policy or contract drift events recorded on " + surface + " in the current 30-day window.";
+              return;
+            }
+            const rows = items.map((t) => "<tr><td><code>" + escHtml(t.slug) + "</code></td><td><code>" + escHtml(t.policyHash || "n/a") + "</code></td><td>" + escHtml((t.drift?.[0]?.summary) || "Version hash drift recorded") + "</td></tr>").join("");
+            out.innerHTML = "<div class=\\"scroll\\"><table><thead><tr><th>Slug</th><th>Policy hash</th><th>Latest change</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+          }
+        } catch (err) {
+          out.textContent = "Query failed: " + (err && err.message ? err.message : "unknown error");
+        }
+      });
+    }
+  }
 }
 
 export const App = { page: new VerifiedPage() };
 
 if (typeof document !== "undefined") {
   App.page.mountSubmitWorkbench();
+  App.page.mountDirectoryFilters();
+  App.page.mountVantageTester();
+  App.page.mountInstantObservatory();
 }
 `;
 }
@@ -778,6 +1001,24 @@ class SiteActions {
         },
       },
       execute: (args) => App.page.getTarget(args.slug),
+    });
+
+    actions.register({
+      name: "get_policy_drift",
+      description: "Read wire and runtime policy posture, active blockers and 30-day policy drift events.",
+      effect: "read",
+      inputSchema: {
+        type: "object",
+        additionalProperties: false,
+        properties: {
+          slug: { type: "string", minLength: 1, maxLength: 100, description: "Optional target slug." },
+          surface: { type: "string", enum: ["mcp", "agentic_web"], description: "Surface filter." },
+          issue: { type: "string", description: "Active policy issue code." },
+          onlyDrifted: { type: "boolean", description: "Only drifted targets." },
+          limit: { type: "integer", minimum: 1, maximum: 50, description: "Max rows." },
+        },
+      },
+      execute: (args) => App.page.getPolicyDrift(args),
     });
 
     actions.register({
@@ -945,10 +1186,179 @@ class BridgeActions {
         return { ok: true, target: found };
       },
     });
+
+    actions.register({
+      name: "get_policy_drift",
+      description: "Inspect wire policy posture, active browser/contract blockers and 30-day policy drift for Open Agentic Websites or MCP servers.",
+      effect: "read",
+      availability: "bridge",
+      callerOrigins: BridgeActions.EVERY_SITE,
+      inputSchema: {
+        type: "object",
+        additionalProperties: false,
+        properties: {
+          slug: { type: "string", minLength: 1, maxLength: 100 },
+          surface: { type: "string", enum: ["mcp", "agentic_web"] },
+          onlyDrifted: { type: "boolean" },
+          limit: { type: "integer", minimum: 1, maximum: 50 },
+        },
+      },
+      execute: async (args = {}) => {
+        const cat = await fetchCatalog();
+        const slug = String(args.slug || "").trim();
+        const limit = Math.min(Math.max(Number(args.limit || 20), 1), 50);
+        const matches = cat.targets.filter((t) => {
+          const surface = t.surface || "mcp";
+          if (slug && t.slug !== slug) return false;
+          if (args.surface && surface !== args.surface) return false;
+          const drifted = (t.policy?.drift?.length || 0) > 0 || (t.l3?.versionDrift?.length || 0) > 0;
+          if (args.onlyDrifted === true && !drifted) return false;
+          return true;
+        });
+        return {
+          totalMatched: matches.length,
+          targets: matches.slice(0, limit).map((t) => ({
+            slug: t.slug,
+            surface: t.surface || "mcp",
+            verdict: t.current?.verdict || "not_yet_checked",
+            policyHash: t.policy?.hash || null,
+            activeIssues: t.policy?.activeIssues || [],
+            drift: t.policy?.drift || [],
+          })),
+        };
+      },
+    });
   }
 }
 
 export const registerActions = BridgeActions.registerActions;
+`;
+}
+
+export function buildPreflightJs(): string {
+  return `// Drop-in zero-dependency ESM circuit breaker and Web Component for the Open Agentic Web (Apache-2.0).
+const DEFAULT_BASE = typeof import.meta !== "undefined" && import.meta.url
+  ? new URL("./", import.meta.url).href
+  : "https://connectknot.com/verified/";
+
+function normalizeBase(base) {
+  const b = String(base || DEFAULT_BASE);
+  return b.endsWith("/") ? b : b + "/";
+}
+
+function normalizeUrl(raw) {
+  try {
+    const u = new URL(String(raw));
+    return (u.origin + u.pathname).replace(/\\/+$/, "").toLowerCase();
+  } catch {
+    return String(raw || "").trim().replace(/\\/+$/, "").toLowerCase();
+  }
+}
+
+async function resolveTargetRecord(slugOrUrl, opts = {}) {
+  const base = normalizeBase(opts.baseUrl);
+  const input = String(slugOrUrl || "").trim();
+  if (!input) throw new Error("preflightPeer requires a target slug or https URL.");
+  if (!/^https?:\\/\\//i.test(input)) {
+    const folder = opts.surface === "agentic_web" ? "agents" : opts.surface === "mcp" ? "servers" : null;
+    const folders = folder ? [folder] : ["agents", "servers"];
+    for (const f of folders) {
+      const res = await fetch(new URL("./" + f + "/" + encodeURIComponent(input) + ".json", base).href, { mode: "cors" });
+      if (res.ok) return await res.json();
+    }
+    return null;
+  }
+  const needle = normalizeUrl(input);
+  const [agents, servers] = await Promise.all([
+    fetch(new URL("./agents.json", base).href, { mode: "cors" }).then((r) => (r.ok ? r.json() : { servers: [] })).catch(() => ({ servers: [] })),
+    fetch(new URL("./servers.json", base).href, { mode: "cors" }).then((r) => (r.ok ? r.json() : { servers: [] })).catch(() => ({ servers: [] })),
+  ]);
+  const all = [...(agents.servers || []), ...(servers.servers || [])];
+  return all.find((t) => {
+    const candidates = [t.manifestUrl, t.endpointUrl, t.sourceUrl].filter(Boolean).map(normalizeUrl);
+    if (candidates.includes(needle)) return true;
+    try {
+      const origin = new URL(input).origin.toLowerCase();
+      return [t.manifestUrl, t.endpointUrl, t.sourceUrl].filter(Boolean).some((c) => new URL(c).origin.toLowerCase() === origin);
+    } catch {
+      return false;
+    }
+  }) || null;
+}
+
+export async function preflightPeer(slugOrUrl, opts = {}) {
+  const base = normalizeBase(opts.baseUrl);
+  const record = await resolveTargetRecord(slugOrUrl, opts);
+  if (!record) {
+    return { ok: false, reason: "not_listed", slug: null, verdict: "unknown", browserCorsOk: false, policyHash: null, toolsHash: null };
+  }
+  const verdict = record.current?.verdict || "not_yet_checked";
+  const browserCorsOk = Boolean(record.current?.facts?.browserCors?.preflightAllowed);
+  const peerPolicyMode = record.policy?.posture?.peerPolicyMode || record.current?.facts?.agenticWeb?.peerPolicyMode || null;
+  const policyHash = record.policy?.hash || null;
+  const toolsHash = record.policy?.posture?.toolsHash || record.current?.facts?.toolsHash || null;
+  const folder = record.surface === "agentic_web" ? "agents" : "servers";
+  const detailsUrl = new URL("./" + folder + "/" + encodeURIComponent(record.slug), base).href;
+
+  let ok = true;
+  let reason = "ok";
+  if ((opts.requireAlive ?? true) && verdict !== "alive") {
+    ok = false;
+    reason = "verdict_" + verdict;
+  } else if ((opts.requireBrowserCors ?? true) && !browserCorsOk) {
+    ok = false;
+    reason = "browser_cors_blocked";
+  } else if (opts.disallowOpenPeerPolicy && peerPolicyMode === "open") {
+    ok = false;
+    reason = "open_peer_policy";
+  } else if (opts.pinnedPolicyHash && policyHash !== opts.pinnedPolicyHash) {
+    ok = false;
+    reason = "policy_hash_mismatch";
+  } else if (opts.pinnedToolsHash && toolsHash !== opts.pinnedToolsHash) {
+    ok = false;
+    reason = "tools_hash_mismatch";
+  }
+
+  return {
+    ok,
+    reason,
+    slug: record.slug,
+    surface: record.surface || "mcp",
+    name: record.name,
+    verdict,
+    browserCorsOk,
+    peerPolicyMode,
+    policyHash,
+    toolsHash,
+    checkedAt: record.current?.checkedAt || null,
+    detailsUrl,
+  };
+}
+
+if (typeof HTMLElement !== "undefined" && typeof customElements !== "undefined" && !customElements.get("knot-verified-status")) {
+  class KnotVerifiedStatus extends HTMLElement {
+    async connectedCallback() {
+      const slug = this.getAttribute("slug") || "";
+      const surface = this.getAttribute("surface") || undefined;
+      const baseUrl = this.getAttribute("base-url") || DEFAULT_BASE;
+      this.textContent = "Checking Knot Verified...";
+      try {
+        const res = await preflightPeer(slug, { surface, baseUrl, requireAlive: false, requireBrowserCors: false });
+        const link = document.createElement("a");
+        link.href = res.detailsUrl || baseUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        const date = res.checkedAt ? String(res.checkedAt).slice(0, 10) : "pending";
+        link.textContent = "Knot Verified: " + res.verdict + " (" + date + ")";
+        this.textContent = "";
+        this.append(link);
+      } catch {
+        this.textContent = "Knot Verified: unavailable";
+      }
+    }
+  }
+  customElements.define("knot-verified-status", KnotVerifiedStatus);
+}
 `;
 }
 

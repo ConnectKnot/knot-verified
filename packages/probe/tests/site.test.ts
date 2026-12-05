@@ -59,7 +59,8 @@ test("markdown renders headings, tables, lists, links and code, and drops the re
   assert.match(html, /<table>/);
   assert.match(html, /<strong>2<\/strong>/);
   assert.match(html, /<li>one<\/li>/);
-  assert.match(html, /<a href="https:\/\/example\.com[^"]*utm_source=knot-verified/);
+  assert.match(html, /<a href="https:\/\/example\.com">a link<\/a>/);
+  assert.doesNotMatch(html, /utm_source=/);
   assert.match(html, /<code>code<\/code>/);
   assert.doesNotMatch(html, /Secret notes|Review notes/);
 });
@@ -69,28 +70,30 @@ const text = (m: Map<string, string>, p: string) => { const v = m.get(p); assert
 
 test("the site has every page, a JSON twin per server and machine files", () => {
   const f = files();
-  for (const p of ["index.html", "methodology.html", "methodology/1.0.0.html", "methodology.md", "request.html", "servers/alpha.html", "servers/alpha.json", "badge/alpha.svg", "categories/developer-tools.html", "categories/payments.html", "servers.json", "servers.csv", "llms.txt", "sitemap.xml", "schema/checks.json"]) {
+  for (const p of ["index.html", "agents.html", "report.html", "submit.html", "methodology.html", "methodology/1.0.0.html", "methodology.md", "request.html", "servers/alpha.html", "servers/alpha.json", "badge/alpha.svg", "categories/developer-tools.html", "categories/payments.html", "servers.json", "servers.csv", "preflight.js", "llms.txt", "sitemap.xml", "schema/checks.json"]) {
     assert.ok(f.has(p), p);
   }
   assert.equal(JSON.parse(text(f, "servers/alpha.json")).slug, "alpha");
+  assert.match(JSON.parse(text(f, "servers/alpha.json")).policy.hash, /^[a-f0-9]{16}$/);
   assert.equal(JSON.parse(text(f, "servers.json")).servers.length, 4);
   assert.match(text(f, "servers.csv"), /^slug,name,author,category,verdict,checked_at,/);
+  assert.match(text(f, "preflight.js"), /export async function preflightPeer/);
 });
 
-test("every outbound link is tagged and every Knot link carries the listing campaign", () => {
+test("public-good chrome has no product upsell CTAs or UTM tags on outbound links", () => {
   const f = files();
   for (const [path, body] of f) {
     if (!path.endsWith(".html")) continue;
-    for (const [, href] of body.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"/g)) {
-      const url = new URL(href.replace(/&amp;/g, "&"));
-      if (url.hostname === "connectknot.com" && !url.search.includes("utm_")) continue; // canonical and alternate links
-      if (/^(www\.)?w3\.org$/.test(url.hostname)) continue;
-      assert.equal(url.searchParams.get("utm_source"), "knot-verified", `${path}: ${href}`);
-    }
+    assert.doesNotMatch(body, /Connect your AIs to Knot/i, path);
+    assert.doesNotMatch(body, /Don&#39;t start from scratch|Don't start from scratch/i, path);
+    assert.doesNotMatch(body, /Back to Knot/i, path);
+    assert.doesNotMatch(body, /utm_source=knot-verified/i, path);
   }
   const page = text(f, "servers/alpha.html");
-  assert.match(page, /href="https:\/\/connectknot\.com\/knot\?[^"]*utm_campaign=alpha[^"]*utm_content=connect/);
-  assert.match(page, /data-cta="listing"/);
+  assert.match(page, /href="https:\/\/registry\.modelcontextprotocol\.io\/v0\/servers\/alpha"/);
+  assert.match(page, /id="kv-vantage-btn"/);
+  assert.match(page, /Wire and policy posture/);
+  assert.match(page, /Policy and contract drift \(30 days\)/);
 });
 
 test("a server page states the verdict, check time, version and facts, and keeps enrichment apart", () => {
@@ -172,7 +175,7 @@ test("copy has no em dashes and shows no numeric score", () => {
   }
 });
 
-test("pages use the Knot brand: light beige, brand fonts, logo header, Knot button, no dark override", () => {
+test("pages use editorial palette, observatory chrome, incident chips, zero-key query bar and run ticks", () => {
   for (const [path, body] of files()) {
     if (!path.endsWith(".html")) continue;
     assert.match(body, /--bg:hsl\(42 40% 96%\)/, path);
@@ -180,12 +183,18 @@ test("pages use the Knot brand: light beige, brand fonts, logo header, Knot butt
     assert.match(body, /fonts\.googleapis\.com\/css2\?[^"]*DM\+Sans/, path);
     assert.match(body, /Instrument\+Serif/, path);
     assert.match(body, /<img[^>]+src="\/knot-mark\.webp"/, path);
-    assert.match(body, /<img[^>]+src="\/knot-wordmark\.webp"/, path);
-    assert.match(body, /class="brand"[^>]+href="\/"/, path);
+    assert.match(body, /class="brand"[^>]+href="\/verified\/"/, path);
     assert.doesNotMatch(body, /prefers-color-scheme:\s*dark/, path);
-    assert.match(body, /Don&#39;t start from scratch|Don't start from scratch/, path);
+    assert.match(body, /Apache-2\.0 public observatory/, path);
   }
-  assert.match(text(files(), "index.html"), /class="cta"/);
+  const indexHtml = text(files(), "index.html");
+  const agentsHtml = text(files(), "agents.html");
+  assert.match(indexHtml, /class="incident-bar"/);
+  assert.match(indexHtml, /id="kv-filter-input"/);
+  assert.match(indexHtml, /id="kv-instant-bar"/);
+  assert.match(indexHtml, /class="hb"/);
+  assert.match(agentsHtml, /class="incident-bar"/);
+  assert.match(agentsHtml, /id="kv-instant-bar"/);
 });
 
 test("the pages hold at phone width: a viewport tag, scrollable tables, no fixed widths", () => {
@@ -226,4 +235,53 @@ test("the last 30 days of raw runs are published per server and linked from its 
 
 test("llms.txt and the sitemap-free data list mention the raw runs", () => {
   assert.match(text(files(), "llms.txt"), /\.runs\.json/);
+});
+
+test("server meta description and lead facts surface measured uptime, latency, transport, auth, and tool counts without scores or em-dashes", () => {
+  const f = files();
+  const alpha = text(f, "servers/alpha.html");
+  const descMatch = alpha.match(/<meta name="description" content="([^"]+)">/);
+  assert.ok(descMatch, "alpha missing meta description");
+  const desc = descMatch[1];
+  assert.ok(desc.length >= 60 && desc.length <= 165, `unexpected description length ${desc.length}: ${desc}`);
+  assert.match(desc, /alive/);
+  assert.match(desc, /97\.0%/);
+  assert.match(desc, /400 ms/);
+  assert.match(desc, /streamable-http/);
+  assert.match(desc, /auth: none/);
+  assert.match(desc, /3 read-only, 1 destructive/);
+  assert.doesNotMatch(alpha, /—/);
+
+  // Above-the-fold factual specs bar inside <main>
+  assert.match(alpha, /Streamable HTTP|streamable-http/);
+  assert.match(alpha, /97\.0% 30d uptime/);
+
+  // Unverifiable & unchecked degrade cleanly without n/a metric clutter in meta description
+  const deltaDesc = text(f, "servers/delta.html").match(/<meta name="description" content="([^"]+)">/)?.[1] ?? "";
+  assert.match(deltaDesc, /not yet checked/);
+  assert.doesNotMatch(deltaDesc, /n\/a/);
+
+  const gammaDesc = text(f, "servers/gamma.html").match(/<meta name="description" content="([^"]+)">/)?.[1] ?? "";
+  assert.match(gammaDesc, /unverifiable/);
+  assert.match(gammaDesc, /auth_required|sign-in/);
+
+  const extra = buildSite(data([
+    server({ slug: "figma-srv", name: "Figma MCP Server" }),
+    server({ slug: "expired-srv", name: "ExpiredSrv", current: { ...server().current!, checkedAt: "2026-10-20T00:00:00Z" } }),
+  ]), { methodologyMarkdown: MD, now: NOW });
+  const figmaTitle = text(extra, "servers/figma-srv.html").match(/<title>([^<]+)<\/title>/)?.[1] ?? "";
+  assert.match(figmaTitle, /^Figma MCP Server:/);
+  assert.doesNotMatch(figmaTitle, /MCP Server MCP server/i);
+
+  const expiredHtml = text(extra, "servers/expired-srv.html");
+  const expiredTitle = expiredHtml.match(/<title>([^<]+)<\/title>/)?.[1] ?? "";
+  const expiredDesc = expiredHtml.match(/<meta name="description" content="([^"]+)">/)?.[1] ?? "";
+  assert.doesNotMatch(expiredTitle, /alive/i);
+  assert.doesNotMatch(expiredTitle, /not yet checked/i);
+  assert.doesNotMatch(expiredDesc, /alive/i);
+  assert.doesNotMatch(expiredDesc, /not yet checked/i);
+  assert.match(expiredDesc, /streamable-http/);
+  assert.match(expiredDesc, /auth: none/);
+  assert.match(expiredDesc, /3 read-only, 1 destructive tools/);
+  assert.match(expiredDesc, /2026-10-20/);
 });

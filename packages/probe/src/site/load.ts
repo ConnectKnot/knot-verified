@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { computeL3, type RunSummary } from "../l3";
+import { computePolicySummary } from "../policy-drift";
 import type { ProbeRun } from "../probe";
 import { registryTargetToSeed, type RegistryTarget } from "../registry";
 import { candidateToServer, type Candidate, type VersionResolver } from "../seed";
@@ -149,6 +150,7 @@ export async function loadFromSpool(input: LoadInput): Promise<SiteData> {
             }
           : undefined,
       l3: computeL3(summaries, now),
+      policy: computePolicySummary(mine, seed.surface),
       history: mine.map((r) => ({
         startedAt: r.startedAt,
         runKind: r.runKind,

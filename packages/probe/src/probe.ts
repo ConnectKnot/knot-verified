@@ -150,6 +150,7 @@ async function runAgenticWebProbe(target: ProbeTarget, opts: ProbeOptions, start
       tools: [],
       browserCors: w0.browserCors,
       agenticWeb,
+      toolsHash,
     }),
     serverVersion,
     toolsHash,
@@ -207,7 +208,7 @@ export async function runProbe(target: ProbeTarget, opts: ProbeOptions = {}): Pr
       startedAt: startedAt.toISOString(), finishedAt: new Date().toISOString(), controlOk, l0Attempts, signals: { authRequired: l0.authRequired, needsCredentials }, checks, metrics,
       facts: collectFacts({
         url: target.url, transport: client.transport, authChallenge: l0.authChallenge, tls: client.exchanges[0]?.tls,
-        capabilities: l0.init?.capabilities, tools: (l1?.tools ?? []) as never, browserCors,
+        capabilities: l0.init?.capabilities, tools: (l1?.tools ?? []) as never, browserCors, toolsHash,
       }),
       serverVersion, toolsHash, verdict,
     };
