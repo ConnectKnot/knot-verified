@@ -1,5 +1,6 @@
 #!/usr/bin/env -S npx tsx
 import { spawnSync } from "node:child_process";
+import dns from "node:dns";
 import { cpSync, existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +12,33 @@ import { loadFromSpool } from "./load";
 import type { SiteData } from "./types";
 import { writeSite } from "./write";
 
+dns.setDefaultResultOrder("ipv4first");
+
+async function fetchWithRetry(url: string, attempts = 4, timeoutMs = 20_000): Promise<Response> {
+  let lastError: unknown;
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
+      if (res.status !== 429 && res.status < 500) {
+        return res;
+      }
+      lastError = new Error(`HTTP ${res.status} (${res.statusText || "retryable status"})`);
+    } catch (err) {
+      lastError = err;
+    }
+    if (attempt < attempts - 1) {
+      await new Promise((resolve) => setTimeout(resolve, 500 * Math.pow(2, attempt)));
+    }
+  }
+  const msg = lastError instanceof Error ? lastError.message : String(lastError);
+  const cause = lastError instanceof Error && lastError.cause !== undefined ? ` (cause: ${String(lastError.cause)})` : "";
+  throw new Error(`fetch ${url} failed after ${attempts} attempts: ${msg}${cause}`, { cause: lastError });
+}
+
+function firstExisting(paths: string[]): string | undefined {
+  return paths.find((p) => existsSync(p));
+}
+
 /**
  * Builds the static Knot Verified site.
  *
@@ -19,10 +47,6 @@ import { writeSite } from "./write";
  *
  * Default is a staging build: every page is noindex. Copy the output to dist/public/verified in the web build.
  */
-function firstExisting(paths: string[]): string | undefined {
-  return paths.find((p) => existsSync(p));
-}
-
 async function main() {
   const args = process.argv.slice(2);
   const flag = (n: string) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : undefined; };
@@ -43,14 +67,22 @@ async function main() {
   let data: SiteData;
   if (flag("api")) {
     const base = flag("api")!.replace(/\/+$/, "");
-    const res = await fetch(`${base}/api/verified/public/snapshot`);
+    const res = await fetchWithRetry(`${base}/api/verified/public/snapshot`);
     if (!res.ok) throw new Error(`snapshot returned ${res.status}`);
     data = { ...((await res.json()) as SiteData), environment };
-    data.rawRuns = {};
-    for (const sv of data.servers) {
-      const r = await fetch(`${base}/api/verified/public/servers/${sv.slug}/runs`);
-      if (r.ok) data.rawRuns[sv.slug] = ((await r.json()) as { runs: unknown[] }).runs;
-    }
+    const rawRuns: NonNullable<SiteData["rawRuns"]> = {};
+    data.rawRuns = rawRuns;
+    let nextIdx = 0;
+    const concurrency = Math.min(6, Math.max(1, data.servers.length));
+    await Promise.all(
+      Array.from({ length: concurrency }, async () => {
+        while (nextIdx < data.servers.length) {
+          const sv = data.servers[nextIdx++];
+          const r = await fetchWithRetry(`${base}/api/verified/public/servers/${sv.slug}/runs`);
+          if (r.ok) rawRuns[sv.slug] = ((await r.json()) as { runs: NonNullable<SiteData["rawRuns"]>[string] }).runs;
+        }
+      }),
+    );
   } else {
     const spoolDir = flag("spool");
     if (!spoolDir) throw new Error("--spool <dir> or --api <url> is required");
@@ -98,4 +130,9 @@ async function main() {
   console.log(`wrote ${files.size} files to ${out} (${environment}, ${data.servers.length} targets)`);
 }
 
-main().catch((e) => { console.error((e as Error).message); process.exit(1); });
+main().catch((e) => {
+  const err = e as Error;
+  const cause = err.cause !== undefined ? ` | cause: ${String(err.cause)}` : "";
+  console.error(`${err.message}${cause}`);
+  process.exit(1);
+});

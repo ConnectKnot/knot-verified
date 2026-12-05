@@ -253,8 +253,62 @@ ${c.untestedTools ? `<p>${c.untestedTools} tools had no safe call, so their beha
 <tr><th>Version drift</th><td>${s.l3.versionDrift.length ? s.l3.versionDrift.map((d) => `${esc(d.version)} changed ${esc(day(d.lastChangedAt))}`).join(", ") : "none seen"}</td></tr></tbody></table>`;
 
   const ann = (facts.toolAnnotations ?? { readOnly: 0, destructive: 0, unmarked: 0 }) as { readOnly: number; destructive: number; unmarked: number };
+  const totalTools = ann.readOnly + ann.destructive + ann.unmarked;
   const cors = facts.browserCors;
   const aw = facts.agenticWeb;
+  const trimmedName = s.name.trim();
+  const label = isAgent
+    ? /\bagent(ic)?\s*website$/i.test(trimmedName)
+      ? trimmedName
+      : `${trimmedName} Open Agentic Website`
+    : /\bmcp(\s+server)?$/i.test(trimmedName)
+      ? trimmedName
+      : `${trimmedName} MCP server`;
+
+  const specFacts: string[] = [];
+  if (c && !hide) {
+    if (s.l3.uptime["30d"] !== null && s.l3.uptime["30d"] !== undefined) specFacts.push(`${pct(s.l3.uptime["30d"])} 30d uptime`);
+    if (s.l3.latency.initialize.p95 !== null && s.l3.latency.initialize.p95 !== undefined) specFacts.push(`p95 start ${ms(s.l3.latency.initialize.p95)}`);
+  }
+  if (c) {
+    if (facts.transport) specFacts.push(facts.transport);
+    if (facts.authModel) specFacts.push(`auth: ${facts.authModel}`);
+    if (!isAgent && totalTools > 0) specFacts.push(`${ann.readOnly} read-only, ${ann.destructive} destructive tools`);
+    if (isAgent && (aw?.actionCount ?? 0) > 0) specFacts.push(`${aw?.actionCount} site actions`);
+    if (cors?.preflightAllowed) specFacts.push("browser CORS allowed");
+  }
+  const leadSummary = specFacts.length > 0 ? `<p class="muted">${esc(specFacts.join(" · "))}</p>\n` : "";
+
+  let pageDescription = `${label}: not yet checked on Knot Verified. Raw check results and probe history.`;
+  if (c && hide) {
+    const expiredParts: string[] = [];
+    if (facts.transport) expiredParts.push(facts.transport);
+    if (facts.authModel) expiredParts.push(`auth: ${facts.authModel}`);
+    if (!isAgent && totalTools > 0) expiredParts.push(`${ann.readOnly} read-only, ${ann.destructive} destructive tools`);
+    if (isAgent && (aw?.actionCount ?? 0) > 0) expiredParts.push(`${aw?.actionCount} site actions`);
+    const summaryTail = expiredParts.length ? `${expiredParts.join(", ")} (` : "(";
+    pageDescription = `${label} on Knot Verified: ${summaryTail}last probed ${day(c.checkedAt)}; re-check due).`;
+  } else if (c && !hide) {
+    if (c.verdict === "unverifiable") {
+      const unverifiableTail = [facts.transport ? `Transport: ${facts.transport}` : "", facts.authModel ? `auth: ${facts.authModel}` : ""].filter(Boolean).join(", ");
+      pageDescription = `${label} (${day(c.checkedAt)}): unverifiable (${c.reason}).${unverifiableTail ? ` ${unverifiableTail}.` : ""}`;
+    } else {
+      const prefix = `${label} (${day(c.checkedAt)}): ${c.verdict}.`;
+      const descParts: string[] = [];
+      if (s.l3.uptime["30d"] !== null && s.l3.uptime["30d"] !== undefined) descParts.push(`30d uptime ${pct(s.l3.uptime["30d"])}`);
+      if (s.l3.latency.initialize.p95 !== null && s.l3.latency.initialize.p95 !== undefined) descParts.push(`p95 start ${ms(s.l3.latency.initialize.p95)}`);
+      if (facts.transport) descParts.push(facts.transport);
+      if (facts.authModel) descParts.push(`auth: ${facts.authModel}`);
+      if (!isAgent && totalTools > 0) descParts.push(`${ann.readOnly} read-only, ${ann.destructive} destructive tools`);
+      if (isAgent && (aw?.actionCount ?? 0) > 0) descParts.push(`${aw?.actionCount} site actions`);
+      let candidate = descParts.length ? `${prefix} ${descParts.join(", ")}.` : `${prefix} Measured uptime, latency and checks.`;
+      if (candidate.length > 165 && descParts.length > 3) {
+        candidate = `${prefix} ${descParts.slice(0, 4).join(", ")}.`;
+      }
+      pageDescription = candidate;
+    }
+  }
+
   const security = c
     ? `<h2>Security facts${tip("Facts only. They are not part of the verdict and a target is not marked down for needing access.")}</h2>
 <table><tbody><tr><th>Transport</th><td>${esc(facts.transport ?? "n/a")}</td></tr><tr><th>Auth</th><td>${esc(facts.authModel ?? "n/a")}</td></tr>
@@ -281,10 +335,16 @@ ${isAgent
     `<a href="/verified/submit?surface=${esc(s.surface ?? "mcp")}&amp;url=${encodeURIComponent(targetTestUrl)}">Re-test in browser</a>`,
   ].filter(Boolean).join(" &middot; ");
 
+  const pageTitle = !c
+    ? `${label}: not yet checked | Knot Verified`
+    : hide
+      ? `${label}: protocol & tool checks | Knot Verified`
+      : `${label}: ${c.verdict} | Knot Verified`;
+
   return {
     path: `${folder}/${s.slug}.html`,
-    title: `${s.name} ${isAgent ? "Open Agentic Website" : "MCP server"}: ${hide || !c ? "not yet checked" : c.verdict} | Knot Verified`,
-    description: c && !hide ? `${s.name} was ${c.verdict} when checked on ${day(c.checkedAt)}. Raw results, uptime and latency.` : `${s.name} has not been checked recently.`,
+    title: pageTitle,
+    description: pageDescription,
     alternate: `/verified/${folder}/${s.slug}.json`,
     extraScript: c && c.checks.length ? DISPUTE_SCRIPT : undefined,
     jsonLd: {
@@ -305,7 +365,7 @@ ${isAgent
     body: `<p class="eyebrow"><a href="/verified/${isAgent ? "agents" : ""}" style="color:inherit;text-decoration:none">${isAgent ? "Agentic websites" : "Knot Verified"}</a> / <a href="/verified/categories/${slug(s.category)}" style="color:inherit;text-decoration:none">${esc(s.category)}</a></p>
 <h1>${esc(s.name)}</h1><p class="muted">${esc(s.author)} &middot; ${esc(s.kind)}</p>
 ${verdictBlock}
-<p>${cta(s.slug, "listing")}</p>
+${leadSummary}<p>${cta(s.slug, "listing")}</p>
 ${checksSection}${numbers}${security}${alongside}
 <h2>Badge</h2><p><img src="/verified/badge/${esc(s.slug)}.svg" alt="Knot Verified badge for ${esc(s.name)}"></p><pre><code>${esc(embed)}</code></pre>
 <p>${links}</p>${disputeForm(s)}`,
