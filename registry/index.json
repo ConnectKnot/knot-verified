@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T19:44:01.776Z",
+  "generatedAt": "2026-12-05T19:47:59.501Z",
   "targets": [
     {
       "slug": "aegisweave",
@@ -1143,6 +1143,18 @@
       "sourceUrl": "https://one-notice.sweet-mode-34ca.workers.dev/"
     },
     {
+      "slug": "open-agentic-guard",
+      "surface": "agentic_web",
+      "name": "Open Agentic Guard",
+      "author": "xgbtxy",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://xgbtxy.github.io/open-agentic-guard/agent-manifest.json",
+      "sourceUrl": "https://xgbtxy.github.io/open-agentic-guard/",
+      "repoUrl": "https://github.com/xgbtxy/open-agentic-guard"
+    },
+    {
       "slug": "openrfq-procurement-desk",
       "surface": "agentic_web",
       "name": "OpenRFQ Procurement Desk",
@@ -1530,6 +1542,18 @@
           "lastMonth": 2486647
         }
       }
+    },
+    {
+      "slug": "soi",
+      "surface": "agentic_web",
+      "name": "Soi",
+      "author": "duongnq2798",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://soi-light-table.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://soi-light-table.pages.dev/",
+      "repoUrl": "https://github.com/duongnq2798/soi-light-table"
     },
     {
       "slug": "spare-hours",
