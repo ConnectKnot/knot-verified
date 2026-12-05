@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - "registry/**"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-registry-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -29,6 +34,7 @@ jobs:
             git config user.email "bot@connectknot.com"
             git add registry/index.json
             git commit -m "chore(registry): rebuild index.json"
+            git pull --rebase origin main
             git push
           fi
 
