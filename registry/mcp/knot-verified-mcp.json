@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "knot-verified-mcp",
+  "surface": "mcp",
+  "name": "Knot Verified Observatory MCP",
+  "author": "ConnectKnot",
+  "tier": "anchor",
+  "category": "Directories and search",
+  "kind": "remote",
+  "endpointUrl": "https://api.connectknot.com/api/verified/mcp",
+  "sourceUrl": "https://connectknot.com/verified",
+  "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+}
