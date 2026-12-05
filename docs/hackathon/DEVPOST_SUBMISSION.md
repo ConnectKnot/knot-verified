@@ -45,7 +45,7 @@ Every MCP directory and agent manifest linter today checks **static JSON at rest
 - **Progressive Disclosure & Accessibility:** Clean static-first HTML, keyboard- and tap-accessible `ⓘ` tooltips explaining every metric, SVG badges displaying both word verdict and check date (never color alone), and a 2-click self-serve PR workbench usable without any API key or CLI.
 
 ### Potential Impact
-- **Bootstrapped Day-1 Coverage:** Seeded with 51 MCP servers (including Knot's own MCP server) and 81 Open Agentic Websites (including Knot Verified itself and Resilient Open Web Concierge). Across live full sweeps on December 5, 2026 (`132` total targets), `71` Open Agentic Websites passed all checks (`alive`), `8` degraded on runtime CORS/manifest/bridge contracts, and `2` were dead (`96` total targets across both surfaces allow browser CORS preflights), proving empirically why static manifest linting alone is insufficient.
+- **Bootstrapped Day-1 Coverage:** Seeded with 51 MCP servers (30 major vendor anchors + 20 keyless tools and official MCP reference servers curated one-per-product from `registry.modelcontextprotocol.io/v0`, plus Knot's own MCP server) and 81 Open Agentic Websites (including Knot Verified itself and Resilient Open Web Concierge). Across live full sweeps on December 5, 2026 (`132` total targets), `75` Open Agentic Websites passed all checks (`alive`), `4` degraded on runtime manifest or action-bridge contracts, and `2` returned HTTP 402 (`dead`), while `25` MCP servers passed `alive`, `24` were honestly marked `unverifiable` (OAuth/auth-gated), `2` failed negative `L2.bad_input` fuzzing (`degraded`), and `36` targets overall blocked browser CORS preflights (`96` of `132` allowed browser CORS).
 
 ---
 

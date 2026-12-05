@@ -1,31 +1,31 @@
-# Knot Verified: 1m45s Demo Video Script (< 2:00 Hard Limit)
+# Knot Verified: 1m52s Demo Video Script (< 2:00 Hard Limit)
 
-**Preparation before recording:**
-- Open 4 browser tabs:
-  1. `https://connectknot.com/verified/report` (Empirical Telemetry Report)
-  2. `https://connectknot.com/verified/submit` (Zero-Key Live Browser Tester)
-  3. GitHub `ConnectKnot/knot-verified` open PR showing the `Proof-of-Probe` bot comment
-  4. Second-origin partner demo (`https://knot-verified-concierge.pages.dev`) with Mozilla Otari / BYOK key configured in AI model settings (and `https://connectknot.com/verified/agent-manifest.json` ready to show).
+**Note on Devpost Rules:** Devpost requires entrant-narrated audio (not AI-generated voiceover). No camera or face is required. Record each of the 4 short clips casually (`10s–24s` each) and stitch onto `knot-verified-demo-1080p.mp4`.
+
+**Preparation before recording (handled by `knot-verified-demo-1080p.mp4`):**
+- `0:00–0:30`: Live `connectknot.com/verified/` (51 MCP servers) -> `/verified/agents` (81 Open Agentic Websites) -> `/verified/report` (`132` targets total)
+- `0:30–1:02`: Zero-key browser probe on `connectknot.com/verified/submit` -> live `ConnectKnot/knot-verified#2` Proof-of-Probe PR comment
+- `1:02–1:37`: Second-origin partner demo `https://knot-verified-concierge.pages.dev/` + cross-origin preflight + confirmation dialog + SHA-256 routing receipt
+- `1:37–1:52`: `connectknot.com/verified/agentfacts/context7.json` (NANDA `AgentFacts`) -> `github.com/ConnectKnot/knot-verified` Apache-2.0 repo
 
 ---
 
-### 0:00 – 0:20 | The Blind Spot (Tab 1: `/verified` & `/verified/report`)
-> **[Visual]** Show `/verified` index -> click `/verified/agents` -> click `/verified/report`.
+### Clip 1 (`0:00–0:30`, ~24s spoken) | Problem Stakes, 51 MCP Provenance, & Live Failures
+> **[Visual]** `/verified/` -> `/verified/agents` -> `/verified/report` (`51` MCP: `25 alive, 24 unverifiable, 2 degraded`; `81` Open Agentic Websites: `75 alive, 4 degraded, 2 dead`; `96/132` CORS ready).
 > **[Narration]**
-> "Today's MCP registries and agent linters only inspect static JSON files. That leaves three real failures invisible: endpoints that pass CLI checks yet block browser agents on CORS, hung `action-bridge.html` frames, and silent schema drift. Meet **Knot Verified**: an open-source, self-serve observatory measuring both MCP servers and Open Agentic Websites every day with zero LLM bias and zero sponsored rankings."
+> "Hi, I'm Justin. On the Open Agentic Web, browser agents call tools and peer websites directly. When a static manifest goes stale or misses a browser CORS header, the whole workflow stalls and wastes user tokens. So I built Knot Verified, an open-source runtime observatory. We seeded it with 51 MCP servers from the official MCP Registry (30 major vendor anchors plus 20 keyless tools and reference servers, alongside Knot's own server) and all 81 Open Agentic Websites. Today's live sweep already caught 6 broken or HTTP-402 dead agentic sites, 2 MCP servers failing negative input checks, and 36 endpoints blocking browser CORS."
 
-### 0:20 – 0:55 | Zero-Key Browser Probe & Proof-of-Probe PR (Tab 2 -> Tab 3)
-> **[Visual]** On `/verified/submit`, paste an Open Agentic Website or CORS-enabled MCP URL (`https://api.connectknot.com/api/verified/mcp`), click **Run live browser check**. Watch `L0–L1` / `W0–W2` pass in <2 seconds and `registry/.../*.json` preview appear. Click **Open pull request on GitHub** -> switch to Tab 3 showing an actual GitHub PR with the `Proof-of-Probe` bot comment (`Verdict: alive`, latency, Browser CORS, full check table).
+### Clip 2 (`0:30–1:02`, ~19s spoken) | Zero-Key Browser Probe & Proof-of-Probe PRs
+> **[Visual]** `/verified/submit` live probe on `https://api.connectknot.com/api/verified/mcp` -> `ConnectKnot/knot-verified#2` Proof-of-Probe bot comment.
 > **[Narration]**
-> "Every listing enters through a public pull request. Anyone can paste their URL right in the browser with no API key required to run a live Browser-Vantage check. Clicking **Open pull request on GitHub** pre-fills a single target JSON file. Our Proof-of-Probe GitHub Action validates SSRF rules, executes the deterministic probe live, and posts the raw check transcript on the PR. OAuth-gated endpoints are honestly marked `unverifiable`, never failed, and disputes can only trigger a fresh automated re-probe."
+> "On `/verified/submit`, anyone can test a URL right in their browser with no API key, then open a single-file GitHub pull request. Our Proof-of-Probe Action runs deterministic checks on the PR, marks OAuth-gated servers `unverifiable` instead of failing them, and bans LLM judges or paid rankings so trust stays neutral."
 
-### 0:55 – 1:30 | Second-Origin Composition + Live Failover (Tab 4: `Resilient Open Web Concierge`)
-> **[Visual]** On the second-origin `Resilient Open Web Concierge` page, show the 3 candidate targets (`legacy-cli-docs`, `stale-unpinned-peer`, `context7`). In the browser agent chat (running on Mozilla Otari / BYOK), type: *"Check Knot Verified for our candidates and record a routing receipt for the healthy CORS-ready one."*
-> **[Visual]** Pause 2 seconds on the **Consent Card** asking permission to call `connectknot.com/verified`. Click **Allow**. Show Knot Verified replying over cross-origin `action-bridge.html` with `context7`'s real 30-day uptime and browser CORS status, then confirm the `<dialog>` to record the SHA-256 routing receipt on the page.
+### Clip 3 (`1:02–1:37`, ~20s spoken) | Cross-Origin Circuit Breaker (`knot-verified-concierge.pages.dev`)
+> **[Visual]** Second-origin `knot-verified-concierge.pages.dev` cross-origin preflight check -> confirmation dialog -> SHA-256 routing receipt.
 > **[Narration]**
-> "Because Knot Verified is itself a conforming MVP 0.3 Open Agentic Website, other agentic sites can use it as a live circuit breaker. Here, a separate-origin concierge asks Knot Verified across origins after an explicit Consent Card, avoids spending user tokens on a dead or CORS-blocked peer, and locks a verified SHA-256 routing receipt."
+> "Because Knot Verified is itself a conforming Open Agentic Website, peer sites can query it before calling another origin. Here on a separate domain, Resilient Concierge checks Knot Verified across origins, skips dead or CORS-blocked peers, and asks for confirmation before sealing a SHA-256 routing receipt."
 
-### 1:30 – 1:45 | Architecture & Open Ecosystem Close
-> **[Visual]** Briefly show `/verified/agentfacts/context7.json` (NANDA `AgentFacts`) and the `ConnectKnot/knot-verified` Apache-2.0 repo.
+### Clip 4 (`1:37–1:52`, ~10s spoken) | Open Ecosystem Close
+> **[Visual]** `/verified/agentfacts/context7.json` -> `https://github.com/ConnectKnot/knot-verified`.
 > **[Narration]**
-> "Every listing exports raw 30-day runs, NANDA-compatible `AgentFacts` receipts, and a CORS Streamable HTTP MCP endpoint. Knot Verified turns empirical trust on the Open Agentic Web into a public commons. Check it out at `connectknot.com/verified`."
+> "Every listing exports 30-day raw runs, NANDA AgentFacts receipts, and a public CORS MCP endpoint, all Apache-2.0 open source at `connectknot.com/verified`."
