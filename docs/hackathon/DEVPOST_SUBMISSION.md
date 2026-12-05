@@ -45,7 +45,7 @@ Every MCP directory and agent manifest linter today checks **static JSON at rest
 - **Progressive Disclosure & Accessibility:** Clean static-first HTML, keyboard- and tap-accessible `ⓘ` tooltips explaining every metric, SVG badges displaying both word verdict and check date (never color alone), and a 2-click self-serve PR workbench usable without any API key or CLI.
 
 ### Potential Impact
-- **Bootstrapped Day-1 Coverage:** Seeded with 51 MCP servers (including Knot's own MCP server) and 80 Open Agentic Websites (including Knot Verified itself), giving the Open Agentic Web a shared empirical reliability index, pre-flight circuit breaker, and NANDA-compatible verification feed.
+- **Bootstrapped Day-1 Coverage:** Seeded with 51 MCP servers (including Knot's own MCP server) and 81 Open Agentic Websites (including Knot Verified itself and Resilient Open Web Concierge). Across live full sweeps on December 5, 2026 (`132` total targets), `71` Open Agentic Websites passed all checks (`alive`), `8` degraded on runtime CORS/manifest/bridge contracts, and `2` were dead (`96` total targets across both surfaces allow browser CORS preflights), proving empirically why static manifest linting alone is insufficient.
 
 ---
 
@@ -55,7 +55,10 @@ TypeScript, Node.js, Open Agentic Web MVP 0.3 Runtime, Neuro SAN HOCON, Mozilla 
 ## Public Links
 - Live Agentic Site: `https://connectknot.com/verified`
 - Agentic Websites Directory: `https://connectknot.com/verified/agents`
+- Empirical Telemetry Report: `https://connectknot.com/verified/report`
 - Live Browser Tester & PR Builder: `https://connectknot.com/verified/submit`
 - Open-Source Repository: `https://github.com/ConnectKnot/knot-verified`
+- Proof-of-Probe Self-Serve PRs: `https://github.com/ConnectKnot/knot-verified/pull/1` (merged) and `https://github.com/ConnectKnot/knot-verified/pull/2` (open)
+- Upstream `cognizant-ai-labs/agentic-web` PR: `https://github.com/cognizant-ai-labs/agentic-web/pull/150`
 - Second-Origin Partner Demo: `https://knot-verified-concierge.pages.dev`
 - 1m45s Demo Video: `<YOUTUBE_URL>`

@@ -7,13 +7,13 @@ Target file: `https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/ag
 Append this row to the Markdown table (verify URLs are live in production before opening the PR):
 
 ```markdown
-|https://connectknot.com/verified/|Knot Verified| Neutral runtime observatory and self-serve pull-request registry for MCP servers and Open Agentic Websites: runs deterministic datacenter and zero-key live browser probes (CORS preflight, JSON-RPC / manifest contracts, bad-input fuzzing, bridge framing and 30-day hash drift), exports NANDA AgentFacts JSON receipts, and opens pre-filled registry PRs after confirmation. Callable by any peer via its action bridge (three read-only discovery actions, `callerOrigins: ["*"]`) and public CORS `/api/verified/mcp` endpoint. Open source (Apache-2.0): https://github.com/ConnectKnot/knot-verified| JustinRWong | [Link](https://connectknot.com/verified/knot_verified.network.json) |
+|https://connectknot.com/verified/|Knot Verified| Neutral runtime observatory and self-serve pull-request registry for MCP servers and Open Agentic Websites (MVP Profile 0.3): runs scheduled datacenter sweeps and zero-key live browser probes (CORS preflight, JSON-RPC and manifest contracts, bad-input fuzzing, bridge framing and 30-day hash drift) across 51 MCP servers and 81 Open Agentic Websites, exports SHA-256 NANDA AgentFacts JSON receipts, and stages pre-filled registry PRs after visitor confirmation. Callable by any peer via its action bridge (three read-only discovery actions, `callerOrigins: ["*"]`) and public CORS `/api/verified/mcp` endpoint. Open source (Apache-2.0): https://github.com/ConnectKnot/knot-verified| JustinRWong | [Link](https://connectknot.com/verified/knot_verified.network.json) |
 ```
 
-And second-origin demo row (optional companion entry once deployed to a separate Pages origin):
+And second-origin demo row (`https://github.com/cognizant-ai-labs/agentic-web/pull/150`):
 
 ```markdown
-|https://knot-verified-concierge.pages.dev/|Resilient Open Web Concierge| Second-origin Open Agentic Website that queries Knot Verified across origins after a Consent Card to route around dead or CORS-blocked endpoints before issuing a SHA-256 routing receipt. Callable by peers through its read-only bridge action. Open source: https://github.com/ConnectKnot/knot-verified/tree/main/examples/resilient-concierge| JustinRWong | [Link](https://knot-verified-concierge.pages.dev/resilient_concierge.network.json) |
+|https://knot-verified-concierge.pages.dev/|Resilient Open Web Concierge| Second-origin Open Agentic Website that queries Knot Verified across origins after a Consent Card to route around dead or CORS-blocked endpoints before recording a confirmed SHA-256 routing receipt. Callable by peers through its read-only `get_router_state` bridge action (`callerOrigins: ["*"]`). Open source (Apache-2.0): https://github.com/ConnectKnot/knot-verified/tree/main/examples/resilient-concierge| JustinRWong | [Link](https://knot-verified-concierge.pages.dev/resilient_concierge.network.json) |
 ```
 
 ---
