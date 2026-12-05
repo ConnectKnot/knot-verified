@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "resilient_concierge",
+      "front_man": "resilient_router",
+      "aliases": [
+        "resilient_concierge",
+        "resilient_router"
+      ],
+      "url": "resilient_concierge"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "browserbase",
+  "surface": "mcp",
+  "name": "Browserbase",
+  "author": "browserbase (GitHub)",
+  "registryName": "io.github.browserbase/mcp-server-browserbase",
+  "tier": "anchor",
+  "category": "Browser automation",
+  "kind": "stdio",
+  "packageSpec": "npm:@browserbasehq/mcp-server-browserbase",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.browserbase%2Fmcp-server-browserbase/versions/latest",
+  "repoUrl": "https://github.com/browserbase/mcp-server-browserbase",
+  "enrichment": {
+    "stars": 3397,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 11295
+    }
+  }
+}

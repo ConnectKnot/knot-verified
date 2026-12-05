@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-atlas",
+  "surface": "agentic_web",
+  "name": "Agent Atlas",
+  "author": "Agent Atlas",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://agent-atlas-phi.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://agent-atlas-phi.vercel.app/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agenticfab",
+  "surface": "agentic_web",
+  "name": "AgenticFab",
+  "author": "Kiet Vo",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://kietvt3195.github.io/agentic-fab/agent-manifest.json",
+  "sourceUrl": "https://kietvt3195.github.io/agentic-fab/"
+}

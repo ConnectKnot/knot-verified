@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cloudflare",
+  "surface": "mcp",
+  "name": "Cloudflare",
+  "author": "mcp.cloudflare.com",
+  "registryName": "com.cloudflare.mcp/mcp",
+  "tier": "anchor",
+  "category": "Observability and infra",
+  "kind": "remote",
+  "endpointUrl": "https://docs.mcp.cloudflare.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.cloudflare.mcp%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "enrichment": {
+    "stars": 4430
+  }
+}

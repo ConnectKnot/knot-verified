@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mintlify",
+  "surface": "mcp",
+  "name": "Mintlify",
+  "author": "mintlify.com",
+  "registryName": "com.mintlify/searchmcp",
+  "tier": "checkable",
+  "category": "Docs and knowledge",
+  "kind": "remote",
+  "endpointUrl": "https://www.mintlify.com/docs/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.mintlify%2Fsearchmcp/versions/latest"
+}

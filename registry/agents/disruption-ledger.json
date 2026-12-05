@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "disruption-ledger",
+  "surface": "agentic_web",
+  "name": "Disruption Ledger",
+  "author": "Mevlana Yalcin",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://disruption-ledger.bedir-ai.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://disruption-ledger.bedir-ai.workers.dev/"
+}

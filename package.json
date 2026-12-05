@@ -1,0 +1,15 @@
+{
+  "name": "knot-verified-open-commons",
+  "version": "1.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "npm --prefix packages/probe test",
+    "typecheck": "npm --prefix packages/probe run typecheck",
+    "registry:build": "node scripts/build-registry-index.mjs",
+    "registry:check": "node scripts/build-registry-index.mjs --check",
+    "probe:target": "npx --prefix packages/probe tsx packages/probe/src/runner/probe-target-cli.ts",
+    "demo:check": "node vendor/agentify-website/scripts/build_network.mjs examples/resilient-concierge/resilient_concierge.hocon --manifest examples/resilient-concierge/agent-manifest.json --check"
+  }
+}

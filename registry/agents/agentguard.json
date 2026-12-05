@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agentguard",
+  "surface": "agentic_web",
+  "name": "AgentGuard",
+  "author": "Ahmed Sharaf (za5599940)",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://ahmed-za55.github.io/agentguard/agent-manifest.json",
+  "sourceUrl": "https://ahmed-za55.github.io/agentguard/"
+}

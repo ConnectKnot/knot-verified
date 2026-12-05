@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "petri",
+  "surface": "agentic_web",
+  "name": "Petri",
+  "author": "Sarcastic-Soul",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://petri-agents.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://petri-agents.vercel.app/"
+}

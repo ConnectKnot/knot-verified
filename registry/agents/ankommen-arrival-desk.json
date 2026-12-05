@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ankommen-arrival-desk",
+  "surface": "agentic_web",
+  "name": "Ankommen arrival desk",
+  "author": "ankommen-desk.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ankommen-desk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ankommen-desk.pages.dev/"
+}

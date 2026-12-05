@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "next-js-devtools",
+  "surface": "mcp",
+  "name": "Next.js DevTools",
+  "author": "vercel (GitHub)",
+  "registryName": "io.github.vercel/next-devtools-mcp",
+  "tier": "checkable",
+  "category": "Developer tools",
+  "kind": "stdio",
+  "packageSpec": "npm:next-devtools-mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.vercel%2Fnext-devtools-mcp/versions/latest",
+  "repoUrl": "https://github.com/vercel/next-devtools-mcp",
+  "enrichment": {
+    "stars": 834,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 439739
+    }
+  }
+}

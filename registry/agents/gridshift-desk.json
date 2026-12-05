@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "gridshift-desk",
+  "surface": "agentic_web",
+  "name": "GridShift Desk",
+  "author": "Otofu Dev (@oppo2357)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://gridshift-desk-262249810904.us-central1.run.app/agent-manifest.json",
+  "sourceUrl": "https://gridshift-desk-262249810904.us-central1.run.app/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "factgate",
+  "surface": "agentic_web",
+  "name": "FactGate",
+  "author": "kzmttkc",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://factgate.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://factgate.vercel.app/"
+}

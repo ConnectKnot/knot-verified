@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bacajelas",
+  "surface": "agentic_web",
+  "name": "BacaJelas",
+  "author": "arizkis",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://bacajelas-agentic.web.app/agent-manifest.json",
+  "sourceUrl": "https://bacajelas-agentic.web.app/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tripsteward-concierge",
+  "surface": "agentic_web",
+  "name": "TripSteward Concierge",
+  "author": "Elroi-thecreator",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://pnrs.is-a.dev/tripsteward/agent-manifest.json",
+  "sourceUrl": "https://pnrs.is-a.dev/tripsteward/"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "everything-reference",
+  "surface": "mcp",
+  "name": "Everything (reference)",
+  "author": "MCP steering group",
+  "tier": "checkable",
+  "category": "Reference servers",
+  "kind": "stdio",
+  "packageSpec": "npm:@modelcontextprotocol/server-everything",
+  "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+  "repoUrl": "https://github.com/modelcontextprotocol/servers",
+  "enrichment": {
+    "stars": 91652,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 918047
+    }
+  }
+}

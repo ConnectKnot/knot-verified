@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "arcadeguild",
+  "surface": "agentic_web",
+  "name": "ArcadeGuild",
+  "author": "joyy28879",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/agent-manifest.json",
+  "sourceUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pricing-beacon",
+  "surface": "agentic_web",
+  "name": "Pricing Beacon",
+  "author": "lenhihaoseo",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://pricing-beacon-hub.github.io/agent-manifest.json",
+  "sourceUrl": "https://pricing-beacon-hub.github.io/"
+}

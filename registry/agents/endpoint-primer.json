@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "endpoint-primer",
+  "surface": "agentic_web",
+  "name": "Endpoint Primer",
+  "author": "maxs2023",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://endpoint-primer.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://endpoint-primer.pages.dev/"
+}

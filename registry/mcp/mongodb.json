@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mongodb",
+  "surface": "mcp",
+  "name": "MongoDB",
+  "author": "mongodb-js (GitHub)",
+  "registryName": "io.github.mongodb-js/mongodb-mcp-server",
+  "tier": "anchor",
+  "category": "Data and databases",
+  "kind": "stdio",
+  "packageSpec": "npm:mongodb-mcp-server",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.mongodb-js%2Fmongodb-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "enrichment": {
+    "stars": 1152,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 438781
+    }
+  }
+}

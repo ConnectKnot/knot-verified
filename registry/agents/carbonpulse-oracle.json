@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "carbonpulse-oracle",
+  "surface": "agentic_web",
+  "name": "CarbonPulse Oracle",
+  "author": "Otofu Dev (@oppo2357)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/agent-manifest.json",
+  "sourceUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "extension-release-review",
+  "surface": "agentic_web",
+  "name": "Extension Release Review",
+  "author": "extension-release-review.defcronyke.workers.dev",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://extension-release-review.defcronyke.workers.dev/agent/agent-manifest.json",
+  "sourceUrl": "https://extension-release-review.defcronyke.workers.dev/agent/"
+}

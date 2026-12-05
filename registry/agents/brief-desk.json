@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "brief-desk",
+  "surface": "agentic_web",
+  "name": "Brief Desk",
+  "author": "Andrei Besleaga",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://agenticsystemcore.com/desk/agent-manifest.json",
+  "sourceUrl": "https://agenticsystemcore.com/desk/"
+}

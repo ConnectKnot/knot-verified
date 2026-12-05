@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ankommen-registration-guide",
+  "surface": "agentic_web",
+  "name": "Ankommen registration guide",
+  "author": "ankommen-registration.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ankommen-registration.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ankommen-registration.pages.dev/"
+}

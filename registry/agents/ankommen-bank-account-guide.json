@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ankommen-bank-account-guide",
+  "surface": "agentic_web",
+  "name": "Ankommen bank account guide",
+  "author": "ankommen-bank.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ankommen-bank.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ankommen-bank.pages.dev/"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harborlight-library-of-things",
+  "surface": "agentic_web",
+  "name": "Harborlight Library of Things",
+  "author": "harborlight-2nu.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://harborlight-2nu.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://harborlight-2nu.pages.dev/"
+}

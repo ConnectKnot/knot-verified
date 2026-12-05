@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rxguard-commons",
+  "surface": "agentic_web",
+  "name": "RxGuard Commons",
+  "author": "ihnpop",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ihnpop.github.io/rxguard-commons/agent-manifest.json",
+  "sourceUrl": "https://ihnpop.github.io/rxguard-commons/"
+}

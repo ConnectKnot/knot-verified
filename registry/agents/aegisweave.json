@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "aegisweave",
+  "surface": "agentic_web",
+  "name": "AegisWeave",
+  "author": "peco",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://pecopeko.github.io/aegisweave/agent-manifest.json",
+  "sourceUrl": "https://pecopeko.github.io/aegisweave/"
+}

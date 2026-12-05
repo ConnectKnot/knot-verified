@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cityglide-autonomous-fleet",
+  "surface": "agentic_web",
+  "name": "CityGlide Autonomous Fleet",
+  "author": "Elroi-thecreator",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://pnrs.is-a.dev/rides/agent-manifest.json",
+  "sourceUrl": "https://pnrs.is-a.dev/rides/"
+}

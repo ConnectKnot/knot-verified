@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "supabase",
+  "surface": "mcp",
+  "name": "Supabase",
+  "author": "supabase.com",
+  "registryName": "com.supabase/mcp",
+  "tier": "anchor",
+  "category": "Data and databases",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.supabase.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.supabase%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/supabase/mcp",
+  "enrichment": {
+    "stars": 2982,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 324874
+    }
+  }
+}

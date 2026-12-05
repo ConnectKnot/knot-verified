@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "knot-verified",
+  "surface": "agentic_web",
+  "name": "Knot Verified",
+  "author": "Knot",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://connectknot.com/verified/agent-manifest.json",
+  "sourceUrl": "https://connectknot.com/verified",
+  "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+}

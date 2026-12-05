@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "vercel",
+  "surface": "mcp",
+  "name": "Vercel",
+  "author": "vercel.com",
+  "registryName": "com.vercel/vercel-mcp",
+  "tier": "anchor",
+  "category": "Observability and infra",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.vercel.com",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.vercel%2Fvercel-mcp/versions/latest",
+  "repoUrl": "https://github.com/vercel/vercel-mcp-overview",
+  "enrichment": {
+    "stars": 17
+  }
+}

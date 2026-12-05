@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "trip-relay",
+  "surface": "agentic_web",
+  "name": "Trip Relay",
+  "author": "Phạm Cảnh",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://pham-canh.github.io/trip-relay/agent-manifest.json",
+  "sourceUrl": "https://pham-canh.github.io/trip-relay/"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "time-reference",
+  "surface": "mcp",
+  "name": "Time (reference)",
+  "author": "MCP steering group",
+  "tier": "checkable",
+  "category": "Reference servers",
+  "kind": "stdio",
+  "packageSpec": "pypi:mcp-server-time",
+  "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+  "repoUrl": "https://github.com/modelcontextprotocol/servers",
+  "enrichment": {
+    "stars": 91652,
+    "downloads": {
+      "source": "pypi",
+      "lastMonth": 589169
+    }
+  }
+}

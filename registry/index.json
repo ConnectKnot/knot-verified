@@ -1,0 +1,1771 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T04:43:15.496Z",
+  "targets": [
+    {
+      "slug": "aegisweave",
+      "surface": "agentic_web",
+      "name": "AegisWeave",
+      "author": "peco",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://pecopeko.github.io/aegisweave/agent-manifest.json",
+      "sourceUrl": "https://pecopeko.github.io/aegisweave/"
+    },
+    {
+      "slug": "agent-atlas",
+      "surface": "agentic_web",
+      "name": "Agent Atlas",
+      "author": "Agent Atlas",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://agent-atlas-phi.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://agent-atlas-phi.vercel.app/"
+    },
+    {
+      "slug": "agent-crash-test",
+      "surface": "agentic_web",
+      "name": "Agent Crash Test",
+      "author": "Mohammed Abadi",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent-manifest.json",
+      "sourceUrl": "https://d3c7h3snp0n4hj.cloudfront.net/"
+    },
+    {
+      "slug": "agent-customs",
+      "surface": "agentic_web",
+      "name": "Agent Customs",
+      "author": "Monty Bagati",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://montbaga.github.io/agent-customs/agent-manifest.json",
+      "sourceUrl": "https://montbaga.github.io/agent-customs/"
+    },
+    {
+      "slug": "agent-porter",
+      "surface": "agentic_web",
+      "name": "Agent Porter",
+      "author": "agent-porter-site.vercel.app",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://agent-porter-site.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://agent-porter-site.vercel.app/"
+    },
+    {
+      "slug": "agentguard",
+      "surface": "agentic_web",
+      "name": "AgentGuard",
+      "author": "Ahmed Sharaf (za5599940)",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://ahmed-za55.github.io/agentguard/agent-manifest.json",
+      "sourceUrl": "https://ahmed-za55.github.io/agentguard/"
+    },
+    {
+      "slug": "agenticfab",
+      "surface": "agentic_web",
+      "name": "AgenticFab",
+      "author": "Kiet Vo",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://kietvt3195.github.io/agentic-fab/agent-manifest.json",
+      "sourceUrl": "https://kietvt3195.github.io/agentic-fab/"
+    },
+    {
+      "slug": "airtable",
+      "surface": "mcp",
+      "name": "Airtable",
+      "author": "airtable.com",
+      "registryName": "com.airtable/mcp",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.airtable.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.airtable%2Fmcp/versions/latest"
+    },
+    {
+      "slug": "ankommen-arrival-desk",
+      "surface": "agentic_web",
+      "name": "Ankommen arrival desk",
+      "author": "ankommen-desk.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://ankommen-desk.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ankommen-desk.pages.dev/"
+    },
+    {
+      "slug": "ankommen-bank-account-guide",
+      "surface": "agentic_web",
+      "name": "Ankommen bank account guide",
+      "author": "ankommen-bank.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://ankommen-bank.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ankommen-bank.pages.dev/"
+    },
+    {
+      "slug": "ankommen-health-insurance-guide",
+      "surface": "agentic_web",
+      "name": "Ankommen health insurance guide",
+      "author": "ankommen-insurance.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://ankommen-insurance.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ankommen-insurance.pages.dev/"
+    },
+    {
+      "slug": "ankommen-registration-guide",
+      "surface": "agentic_web",
+      "name": "Ankommen registration guide",
+      "author": "ankommen-registration.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://ankommen-registration.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ankommen-registration.pages.dev/"
+    },
+    {
+      "slug": "ankommen-residence-permit-guide",
+      "surface": "agentic_web",
+      "name": "Ankommen residence permit guide",
+      "author": "ankommen-permit.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://ankommen-permit.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ankommen-permit.pages.dev/"
+    },
+    {
+      "slug": "apify",
+      "surface": "mcp",
+      "name": "Apify",
+      "author": "apify.com",
+      "registryName": "com.apify/apify-mcp-server",
+      "tier": "anchor",
+      "category": "Search and web",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.apify.com/",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/apify/apify-mcp-server",
+      "enrichment": {
+        "stars": 13702
+      }
+    },
+    {
+      "slug": "arcadeguild",
+      "surface": "agentic_web",
+      "name": "ArcadeGuild",
+      "author": "joyy28879",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/agent-manifest.json",
+      "sourceUrl": "https://joyy28879-netizen.github.io/indie-arcade-agentic/"
+    },
+    {
+      "slug": "atlassian",
+      "surface": "mcp",
+      "name": "Atlassian Rovo MCP Server",
+      "author": "atlassian.com",
+      "registryName": "com.atlassian/atlassian-mcp-server",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.atlassian.com/v2/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.atlassian%2Fatlassian-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/atlassian/atlassian-mcp-server",
+      "enrichment": {
+        "stars": 1132
+      }
+    },
+    {
+      "slug": "bacajelas",
+      "surface": "agentic_web",
+      "name": "BacaJelas",
+      "author": "arizkis",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://bacajelas-agentic.web.app/agent-manifest.json",
+      "sourceUrl": "https://bacajelas-agentic.web.app/"
+    },
+    {
+      "slug": "bezen-reader",
+      "surface": "agentic_web",
+      "name": "BEZEN Reader",
+      "author": "Zion Cohen",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://bezen-reader.netlify.app/agent-manifest.json",
+      "sourceUrl": "https://bezen-reader.netlify.app/"
+    },
+    {
+      "slug": "bounty-desk",
+      "surface": "agentic_web",
+      "name": "Bounty Desk",
+      "author": "jdz-green",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://jdz-green.github.io/bounty-desk/agent-manifest.json",
+      "sourceUrl": "https://jdz-green.github.io/bounty-desk/"
+    },
+    {
+      "slug": "brave-search",
+      "surface": "mcp",
+      "name": "Brave Search",
+      "author": "brave (GitHub)",
+      "registryName": "io.github.brave/brave-search-mcp-server",
+      "tier": "anchor",
+      "category": "Search and web",
+      "kind": "stdio",
+      "packageSpec": "npm:@brave/brave-search-mcp-server",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/brave/brave-search-mcp-server",
+      "enrichment": {
+        "stars": 1539,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 92582
+        }
+      }
+    },
+    {
+      "slug": "brief-desk",
+      "surface": "agentic_web",
+      "name": "Brief Desk",
+      "author": "Andrei Besleaga",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://agenticsystemcore.com/desk/agent-manifest.json",
+      "sourceUrl": "https://agenticsystemcore.com/desk/"
+    },
+    {
+      "slug": "brightcoat-finishing-lot-trace-chain",
+      "surface": "agentic_web",
+      "name": "Brightcoat Finishing (Lot Trace Chain)",
+      "author": "icebrain78",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://brightcoat-finishing.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://brightcoat-finishing.pages.dev/"
+    },
+    {
+      "slug": "browserbase",
+      "surface": "mcp",
+      "name": "Browserbase",
+      "author": "browserbase (GitHub)",
+      "registryName": "io.github.browserbase/mcp-server-browserbase",
+      "tier": "anchor",
+      "category": "Browser automation",
+      "kind": "stdio",
+      "packageSpec": "npm:@browserbasehq/mcp-server-browserbase",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.browserbase%2Fmcp-server-browserbase/versions/latest",
+      "repoUrl": "https://github.com/browserbase/mcp-server-browserbase",
+      "enrichment": {
+        "stars": 3397,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 11295
+        }
+      }
+    },
+    {
+      "slug": "canva",
+      "surface": "mcp",
+      "name": "Canva",
+      "author": "mcp.canva.com",
+      "registryName": "com.canva.mcp/mcp",
+      "tier": "anchor",
+      "category": "Design and media",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.canva.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.canva.mcp%2Fmcp/versions/latest"
+    },
+    {
+      "slug": "carbonpulse-oracle",
+      "surface": "agentic_web",
+      "name": "CarbonPulse Oracle",
+      "author": "Otofu Dev (@oppo2357)",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/agent-manifest.json",
+      "sourceUrl": "https://carbonpulse-oracle-262249810904.us-central1.run.app/"
+    },
+    {
+      "slug": "chrome-devtools",
+      "surface": "mcp",
+      "name": "Chrome DevTools",
+      "author": "ChromeDevTools (GitHub)",
+      "registryName": "io.github.ChromeDevTools/chrome-devtools-mcp",
+      "tier": "checkable",
+      "category": "Browser automation",
+      "kind": "stdio",
+      "packageSpec": "npm:chrome-devtools-mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.ChromeDevTools%2Fchrome-devtools-mcp/versions/latest",
+      "repoUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "enrichment": {
+        "stars": 54379,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 7479239
+        }
+      }
+    },
+    {
+      "slug": "citation-mirror",
+      "surface": "agentic_web",
+      "name": "Citation Mirror",
+      "author": "frostyhand",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://citation-mirror.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://citation-mirror.vercel.app/"
+    },
+    {
+      "slug": "cityglide-autonomous-fleet",
+      "surface": "agentic_web",
+      "name": "CityGlide Autonomous Fleet",
+      "author": "Elroi-thecreator",
+      "tier": "agentic-web",
+      "category": "Commerce and travel",
+      "kind": "remote",
+      "manifestUrl": "https://pnrs.is-a.dev/rides/agent-manifest.json",
+      "sourceUrl": "https://pnrs.is-a.dev/rides/"
+    },
+    {
+      "slug": "clickhouse",
+      "surface": "mcp",
+      "name": "ClickHouse",
+      "author": "ClickHouse (GitHub)",
+      "registryName": "io.github.ClickHouse/mcp-clickhouse",
+      "tier": "anchor",
+      "category": "Data and databases",
+      "kind": "stdio",
+      "packageSpec": "pypi:mcp-clickhouse",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.ClickHouse%2Fmcp-clickhouse/versions/latest",
+      "repoUrl": "https://github.com/ClickHouse/mcp-clickhouse",
+      "enrichment": {
+        "stars": 898,
+        "downloads": {
+          "source": "pypi",
+          "lastMonth": 240897
+        }
+      }
+    },
+    {
+      "slug": "cloudflare",
+      "surface": "mcp",
+      "name": "Cloudflare",
+      "author": "mcp.cloudflare.com",
+      "registryName": "com.cloudflare.mcp/mcp",
+      "tier": "anchor",
+      "category": "Observability and infra",
+      "kind": "remote",
+      "endpointUrl": "https://docs.mcp.cloudflare.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.cloudflare.mcp%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "enrichment": {
+        "stars": 4430
+      }
+    },
+    {
+      "slug": "commontable",
+      "surface": "agentic_web",
+      "name": "CommonTable",
+      "author": "shaswata tripathy",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://commontable.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://commontable.pages.dev/"
+    },
+    {
+      "slug": "commontable-bondholders-desk",
+      "surface": "agentic_web",
+      "name": "CommonTable bondholders desk",
+      "author": "shaswata tripathy",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://commontable-bondholders.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://commontable-bondholders.pages.dev/"
+    },
+    {
+      "slug": "commontable-ethiopia-desk",
+      "surface": "agentic_web",
+      "name": "CommonTable Ethiopia desk",
+      "author": "shaswata tripathy",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://commontable-ethiopia.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://commontable-ethiopia.pages.dev/"
+    },
+    {
+      "slug": "commontable-imf-desk",
+      "surface": "agentic_web",
+      "name": "CommonTable IMF desk",
+      "author": "shaswata tripathy",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://commontable-imf.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://commontable-imf.pages.dev/"
+    },
+    {
+      "slug": "commontable-official-creditors-desk",
+      "surface": "agentic_web",
+      "name": "CommonTable official creditors desk",
+      "author": "shaswata tripathy",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://commontable-occ.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://commontable-occ.pages.dev/"
+    },
+    {
+      "slug": "context7",
+      "surface": "mcp",
+      "name": "Context7",
+      "author": "upstash (GitHub)",
+      "registryName": "io.github.upstash/context7",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.context7.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
+      "repoUrl": "https://github.com/upstash/context7",
+      "enrichment": {
+        "stars": 63876,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 2585640
+        }
+      }
+    },
+    {
+      "slug": "deadline-desk",
+      "surface": "agentic_web",
+      "name": "Deadline Desk",
+      "author": "Class-now",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://deadline-desk-agent.pages.dev/"
+    },
+    {
+      "slug": "deepwiki",
+      "surface": "mcp",
+      "name": "DeepWiki",
+      "author": "Devin (Cognition)",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.deepwiki.com/mcp",
+      "sourceUrl": "https://docs.devin.ai/work-with-devin/deepwiki-mcp"
+    },
+    {
+      "slug": "desktop-commander",
+      "surface": "mcp",
+      "name": "Desktop Commander",
+      "author": "wonderwhy-er (GitHub)",
+      "registryName": "io.github.wonderwhy-er/desktop-commander",
+      "tier": "checkable",
+      "category": "Developer tools",
+      "kind": "stdio",
+      "packageSpec": "npm:@wonderwhy-er/desktop-commander",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.wonderwhy-er%2Fdesktop-commander/versions/latest",
+      "repoUrl": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "enrichment": {
+        "stars": 10200,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 1386176
+        }
+      }
+    },
+    {
+      "slug": "disruption-ledger",
+      "surface": "agentic_web",
+      "name": "Disruption Ledger",
+      "author": "Mevlana Yalcin",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://disruption-ledger.bedir-ai.workers.dev/agent-manifest.json",
+      "sourceUrl": "https://disruption-ledger.bedir-ai.workers.dev/"
+    },
+    {
+      "slug": "endpoint-primer",
+      "surface": "agentic_web",
+      "name": "Endpoint Primer",
+      "author": "maxs2023",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://endpoint-primer.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://endpoint-primer.pages.dev/"
+    },
+    {
+      "slug": "everything-reference",
+      "surface": "mcp",
+      "name": "Everything (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "npm:@modelcontextprotocol/server-everything",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 918047
+        }
+      }
+    },
+    {
+      "slug": "exa",
+      "surface": "mcp",
+      "name": "Exa",
+      "author": "exa.ai",
+      "registryName": "ai.exa/exa",
+      "tier": "checkable",
+      "category": "Search and web",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.exa.ai/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
+      "repoUrl": "https://github.com/exa-labs/exa-mcp-server",
+      "enrichment": {
+        "stars": 5200
+      }
+    },
+    {
+      "slug": "extension-release-review",
+      "surface": "agentic_web",
+      "name": "Extension Release Review",
+      "author": "extension-release-review.defcronyke.workers.dev",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://extension-release-review.defcronyke.workers.dev/agent/agent-manifest.json",
+      "sourceUrl": "https://extension-release-review.defcronyke.workers.dev/agent/"
+    },
+    {
+      "slug": "face-value",
+      "surface": "agentic_web",
+      "name": "Face Value",
+      "author": "namkg-blip.github.io",
+      "tier": "agentic-web",
+      "category": "Commerce and travel",
+      "kind": "remote",
+      "manifestUrl": "https://namkg-blip.github.io/face-value/agent-manifest.json",
+      "sourceUrl": "https://namkg-blip.github.io/face-value/"
+    },
+    {
+      "slug": "factgate",
+      "surface": "agentic_web",
+      "name": "FactGate",
+      "author": "kzmttkc",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://factgate.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://factgate.vercel.app/"
+    },
+    {
+      "slug": "fetch-reference",
+      "surface": "mcp",
+      "name": "Fetch (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "pypi:mcp-server-fetch",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "pypi",
+          "lastMonth": 506506
+        }
+      }
+    },
+    {
+      "slug": "figma",
+      "surface": "mcp",
+      "name": "Figma MCP Server",
+      "author": "mcp.figma.com",
+      "registryName": "com.figma.mcp/mcp",
+      "tier": "anchor",
+      "category": "Design and media",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.figma.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.figma.mcp%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/figma/mcp-server-guide",
+      "enrichment": {
+        "stars": 2126
+      }
+    },
+    {
+      "slug": "filesystem-reference",
+      "surface": "mcp",
+      "name": "Filesystem (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "npm:@modelcontextprotocol/server-filesystem",
+      "launch": {
+        "args": [
+          "/tmp"
+        ]
+      },
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 2385980
+        }
+      }
+    },
+    {
+      "slug": "firecrawl",
+      "surface": "mcp",
+      "name": "Firecrawl",
+      "author": "firecrawl (GitHub)",
+      "registryName": "io.github.firecrawl/firecrawl-mcp-server",
+      "tier": "anchor",
+      "category": "Search and web",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.firecrawl.dev/v2/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+      "enrichment": {
+        "stars": 7712,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 579121
+        }
+      }
+    },
+    {
+      "slug": "flightrights-desk",
+      "surface": "agentic_web",
+      "name": "FlightRights Desk",
+      "author": "Mevlana Yalcin",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://flightrights-desk.bedir-ai.workers.dev/agent-manifest.json",
+      "sourceUrl": "https://flightrights-desk.bedir-ai.workers.dev/"
+    },
+    {
+      "slug": "gatehouse",
+      "surface": "agentic_web",
+      "name": "Gatehouse",
+      "author": "Zuhair Halawa",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://zuhairhalawa.github.io/gatehouse/agent-manifest.json",
+      "sourceUrl": "https://zuhairhalawa.github.io/gatehouse/"
+    },
+    {
+      "slug": "git-reference",
+      "surface": "mcp",
+      "name": "Git (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "pypi:mcp-server-git",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652
+      }
+    },
+    {
+      "slug": "github",
+      "surface": "mcp",
+      "name": "GitHub",
+      "author": "github (GitHub)",
+      "registryName": "io.github.github/github-mcp-server",
+      "tier": "anchor",
+      "category": "Developer tools",
+      "kind": "remote",
+      "endpointUrl": "https://api.githubcopilot.com/mcp/",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.github%2Fgithub-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/github/github-mcp-server",
+      "enrichment": {
+        "stars": 34048
+      }
+    },
+    {
+      "slug": "grafana",
+      "surface": "mcp",
+      "name": "Grafana",
+      "author": "grafana (GitHub)",
+      "registryName": "io.github.grafana/mcp-grafana",
+      "tier": "anchor",
+      "category": "Observability and infra",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.grafana.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.grafana%2Fmcp-grafana/versions/latest",
+      "repoUrl": "https://github.com/grafana/mcp-grafana",
+      "enrichment": {
+        "stars": 3625
+      }
+    },
+    {
+      "slug": "gridshift-desk",
+      "surface": "agentic_web",
+      "name": "GridShift Desk",
+      "author": "Otofu Dev (@oppo2357)",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://gridshift-desk-262249810904.us-central1.run.app/agent-manifest.json",
+      "sourceUrl": "https://gridshift-desk-262249810904.us-central1.run.app/"
+    },
+    {
+      "slug": "harborlight-library-of-things",
+      "surface": "agentic_web",
+      "name": "Harborlight Library of Things",
+      "author": "harborlight-2nu.pages.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://harborlight-2nu.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://harborlight-2nu.pages.dev/"
+    },
+    {
+      "slug": "harborlight-repair-caf",
+      "surface": "agentic_web",
+      "name": "Harborlight Repair Café",
+      "author": "repaircafe.pages.dev",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://repaircafe.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://repaircafe.pages.dev/"
+    },
+    {
+      "slug": "holovessel",
+      "surface": "agentic_web",
+      "name": "Holovessel 络宇",
+      "author": "Helen AphroIcy",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://aphrogenes.com/holovessel/agent-manifest.json",
+      "sourceUrl": "https://aphrogenes.com/holovessel/"
+    },
+    {
+      "slug": "hugging-face",
+      "surface": "mcp",
+      "name": "Hugging Face",
+      "author": "huggingface.co",
+      "registryName": "co.huggingface/hf-mcp-server",
+      "tier": "anchor",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://huggingface.co/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/co.huggingface%2Fhf-mcp-server/versions/latest"
+    },
+    {
+      "slug": "kasirku-rumah-arny",
+      "surface": "agentic_web",
+      "name": "Kasirku — Rumah Arny",
+      "author": "ardianwidyo",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://kasirku.trade/toko/rumah-arny/agent-manifest.json",
+      "sourceUrl": "https://kasirku.trade/toko/rumah-arny"
+    },
+    {
+      "slug": "kestrel-powder-co-lot-trace-chain",
+      "surface": "agentic_web",
+      "name": "Kestrel Powder Co. (Lot Trace Chain)",
+      "author": "icebrain78",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://kestrel-powder.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://kestrel-powder.pages.dev/"
+    },
+    {
+      "slug": "knot",
+      "surface": "mcp",
+      "name": "Knot",
+      "author": "Knot",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.connectknot.com/mcp",
+      "sourceUrl": "https://connectknot.com/agents.md",
+      "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+    },
+    {
+      "slug": "knot-verified",
+      "surface": "agentic_web",
+      "name": "Knot Verified",
+      "author": "Knot",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://connectknot.com/verified/agent-manifest.json",
+      "sourceUrl": "https://connectknot.com/verified",
+      "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+    },
+    {
+      "slug": "kubernetes",
+      "surface": "mcp",
+      "name": "Kubernetes",
+      "author": "containers (GitHub)",
+      "registryName": "io.github.containers/kubernetes-mcp-server",
+      "tier": "checkable",
+      "category": "Observability and infra",
+      "kind": "stdio",
+      "packageSpec": "npm:kubernetes-mcp-server",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.containers%2Fkubernetes-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/containers/kubernetes-mcp-server",
+      "enrichment": {
+        "stars": 2200,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 74099
+        }
+      }
+    },
+    {
+      "slug": "lantern-lane",
+      "surface": "agentic_web",
+      "name": "Lantern Lane",
+      "author": "Zhen",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/agent-manifest.json",
+      "sourceUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/"
+    },
+    {
+      "slug": "licenseledger",
+      "surface": "agentic_web",
+      "name": "LicenseLedger",
+      "author": "kevin9327",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://kevin9327.github.io/license-ledger/agent-manifest.json",
+      "sourceUrl": "https://kevin9327.github.io/license-ledger/"
+    },
+    {
+      "slug": "linear",
+      "surface": "mcp",
+      "name": "Linear",
+      "author": "linear.app",
+      "registryName": "app.linear/linear",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.linear.app/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.linear%2Flinear/versions/latest"
+    },
+    {
+      "slug": "lingo-bridge",
+      "surface": "agentic_web",
+      "name": "Lingo Bridge",
+      "author": "lingo-bridge-271272218381.us-central1.run.app",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://lingo-bridge-271272218381.us-central1.run.app/agent-manifest.json",
+      "sourceUrl": "https://lingo-bridge-271272218381.us-central1.run.app/"
+    },
+    {
+      "slug": "lot-trace-chain-ridgeline-enclosures",
+      "surface": "agentic_web",
+      "name": "Lot Trace Chain — Ridgeline Enclosures",
+      "author": "icebrain78",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://ridgeline-enclosures.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://ridgeline-enclosures.pages.dev/"
+    },
+    {
+      "slug": "mapbox-docs",
+      "surface": "mcp",
+      "name": "Mapbox Docs",
+      "author": "mapbox (GitHub)",
+      "registryName": "io.github.mapbox/mcp-docs-server",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://mcp-docs.mapbox.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.mapbox%2Fmcp-docs-server/versions/latest",
+      "repoUrl": "https://github.com/mapbox/mcp-docs-server",
+      "enrichment": {
+        "stars": 1,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 302
+        }
+      }
+    },
+    {
+      "slug": "memory-policy-audit",
+      "surface": "agentic_web",
+      "name": "Memory Policy Audit",
+      "author": "skybleak333.github.io",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://skybleak333.github.io/memory-policy-audit/agents/agent-manifest.json",
+      "sourceUrl": "https://skybleak333.github.io/memory-policy-audit/agents/"
+    },
+    {
+      "slug": "memory-reference",
+      "surface": "mcp",
+      "name": "Memory (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "npm:@modelcontextprotocol/server-memory",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 675075
+        }
+      }
+    },
+    {
+      "slug": "meshweave-studio",
+      "surface": "agentic_web",
+      "name": "MeshWeave Studio",
+      "author": "@cocvn157",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://cocvn157.github.io/meshweave-studio/agent-manifest.json",
+      "sourceUrl": "https://cocvn157.github.io/meshweave-studio/"
+    },
+    {
+      "slug": "metropass-experiences",
+      "surface": "agentic_web",
+      "name": "MetroPass Experiences",
+      "author": "Elroi-thecreator",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://pnrs.is-a.dev/experiences/agent-manifest.json",
+      "sourceUrl": "https://pnrs.is-a.dev/experiences/"
+    },
+    {
+      "slug": "microsoft-learn",
+      "surface": "mcp",
+      "name": "Microsoft Learn",
+      "author": "microsoft.com",
+      "registryName": "com.microsoft/microsoft-learn-mcp",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://learn.microsoft.com/api/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.microsoft%2Fmicrosoft-learn-mcp/versions/latest",
+      "repoUrl": "https://github.com/MicrosoftDocs/mcp",
+      "enrichment": {
+        "stars": 1957
+      }
+    },
+    {
+      "slug": "mintlify",
+      "surface": "mcp",
+      "name": "Mintlify",
+      "author": "mintlify.com",
+      "registryName": "com.mintlify/searchmcp",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://www.mintlify.com/docs/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.mintlify%2Fsearchmcp/versions/latest"
+    },
+    {
+      "slug": "mongodb",
+      "surface": "mcp",
+      "name": "MongoDB",
+      "author": "mongodb-js (GitHub)",
+      "registryName": "io.github.mongodb-js/mongodb-mcp-server",
+      "tier": "anchor",
+      "category": "Data and databases",
+      "kind": "stdio",
+      "packageSpec": "npm:mongodb-mcp-server",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.mongodb-js%2Fmongodb-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "enrichment": {
+        "stars": 1152,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 438781
+        }
+      }
+    },
+    {
+      "slug": "nandaseal-trust-studio",
+      "surface": "agentic_web",
+      "name": "NandaSeal Trust Studio",
+      "author": "@cocvn157",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://cocvn157.github.io/nanda-seal/agent-manifest.json",
+      "sourceUrl": "https://cocvn157.github.io/nanda-seal/"
+    },
+    {
+      "slug": "neon",
+      "surface": "mcp",
+      "name": "Neon",
+      "author": "neon.com",
+      "registryName": "com.neon/mcp",
+      "tier": "anchor",
+      "category": "Data and databases",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.neon.tech/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.neon%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/neondatabase/mcp-server-neon",
+      "enrichment": {
+        "stars": 658
+      }
+    },
+    {
+      "slug": "nettriage",
+      "surface": "agentic_web",
+      "name": "NetTriage",
+      "author": "nettriage.nettriage.workers.dev",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://nettriage.nettriage.workers.dev/agent-manifest.json",
+      "sourceUrl": "https://nettriage.nettriage.workers.dev/"
+    },
+    {
+      "slug": "next-js-devtools",
+      "surface": "mcp",
+      "name": "Next.js DevTools",
+      "author": "vercel (GitHub)",
+      "registryName": "io.github.vercel/next-devtools-mcp",
+      "tier": "checkable",
+      "category": "Developer tools",
+      "kind": "stdio",
+      "packageSpec": "npm:next-devtools-mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.vercel%2Fnext-devtools-mcp/versions/latest",
+      "repoUrl": "https://github.com/vercel/next-devtools-mcp",
+      "enrichment": {
+        "stars": 834,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 439739
+        }
+      }
+    },
+    {
+      "slug": "northbar-steel-lot-trace-chain",
+      "surface": "agentic_web",
+      "name": "Northbar Steel (Lot Trace Chain)",
+      "author": "icebrain78",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://northbar-steel.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://northbar-steel.pages.dev/"
+    },
+    {
+      "slug": "notion",
+      "surface": "mcp",
+      "name": "Notion",
+      "author": "notion.com",
+      "registryName": "com.notion/mcp",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.notion.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.notion%2Fmcp/versions/latest"
+    },
+    {
+      "slug": "one-notice",
+      "surface": "agentic_web",
+      "name": "One Notice",
+      "author": "Sangnan Wu",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://one-notice.sweet-mode-34ca.workers.dev/agent-manifest.json",
+      "sourceUrl": "https://one-notice.sweet-mode-34ca.workers.dev/"
+    },
+    {
+      "slug": "openrfq-procurement-desk",
+      "surface": "agentic_web",
+      "name": "OpenRFQ Procurement Desk",
+      "author": "Komal Vardhan Lolugu",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://lab-buyer.komalvardhan.com/agent-manifest.json",
+      "sourceUrl": "https://lab-buyer.komalvardhan.com/"
+    },
+    {
+      "slug": "overlap",
+      "surface": "agentic_web",
+      "name": "Overlap",
+      "author": "waterdoog",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://overlap-ana.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://overlap-ana.vercel.app/"
+    },
+    {
+      "slug": "paypal",
+      "surface": "mcp",
+      "name": "PayPal",
+      "author": "mcp.paypal.com",
+      "registryName": "com.paypal.mcp/mcp",
+      "tier": "anchor",
+      "category": "Payments",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.paypal.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.paypal.mcp%2Fmcp/versions/latest"
+    },
+    {
+      "slug": "perplexity",
+      "surface": "mcp",
+      "name": "Perplexity",
+      "author": "perplexity.ai",
+      "registryName": "ai.perplexity/mcp-server",
+      "tier": "anchor",
+      "category": "Search and web",
+      "kind": "stdio",
+      "packageSpec": "npm:@perplexity-ai/mcp-server",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.perplexity%2Fmcp-server/versions/latest",
+      "enrichment": {
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 60606
+        }
+      }
+    },
+    {
+      "slug": "petri",
+      "surface": "agentic_web",
+      "name": "Petri",
+      "author": "Sarcastic-Soul",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://petri-agents.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://petri-agents.vercel.app/"
+    },
+    {
+      "slug": "pinned",
+      "surface": "agentic_web",
+      "name": "Pinned",
+      "author": "Kaushik Srinivasan",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://kaushik-srinivasan.github.io/pinned/agent-manifest.json",
+      "sourceUrl": "https://kaushik-srinivasan.github.io/pinned/"
+    },
+    {
+      "slug": "plainly-agentic-edition",
+      "surface": "agentic_web",
+      "name": "Plainly (agentic edition)",
+      "author": "Sainath",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://sainath998.github.io/plainly-agent/agent-manifest.json",
+      "sourceUrl": "https://sainath998.github.io/plainly-agent/"
+    },
+    {
+      "slug": "playwright",
+      "surface": "mcp",
+      "name": "Playwright",
+      "author": "microsoft (GitHub)",
+      "registryName": "io.github.microsoft/playwright-mcp",
+      "tier": "checkable",
+      "category": "Browser automation",
+      "kind": "stdio",
+      "packageSpec": "npm:@playwright/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.microsoft%2Fplaywright-mcp/versions/latest",
+      "repoUrl": "https://github.com/microsoft/playwright-mcp",
+      "enrichment": {
+        "stars": 38784,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 25885793
+        }
+      }
+    },
+    {
+      "slug": "posthog",
+      "surface": "mcp",
+      "name": "PostHog",
+      "author": "PostHog (GitHub)",
+      "registryName": "io.github.PostHog/mcp",
+      "tier": "anchor",
+      "category": "Observability and infra",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.posthog.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.PostHog%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/PostHog/posthog",
+      "enrichment": {
+        "stars": 40501
+      }
+    },
+    {
+      "slug": "postman",
+      "surface": "mcp",
+      "name": "Postman",
+      "author": "postman.com",
+      "registryName": "com.postman/postman-mcp-server",
+      "tier": "anchor",
+      "category": "Developer tools",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.postman.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.postman%2Fpostman-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/postmanlabs/postman-mcp-server",
+      "enrichment": {
+        "stars": 325,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 27370
+        }
+      }
+    },
+    {
+      "slug": "pricing-beacon",
+      "surface": "agentic_web",
+      "name": "Pricing Beacon",
+      "author": "lenhihaoseo",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://pricing-beacon-hub.github.io/agent-manifest.json",
+      "sourceUrl": "https://pricing-beacon-hub.github.io/"
+    },
+    {
+      "slug": "prisma",
+      "surface": "mcp",
+      "name": "Prisma",
+      "author": "prisma.io",
+      "registryName": "io.prisma/mcp",
+      "tier": "anchor",
+      "category": "Data and databases",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.prisma.io/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.prisma%2Fmcp/versions/latest"
+    },
+    {
+      "slug": "quakeshield-desk",
+      "surface": "agentic_web",
+      "name": "QuakeShield Desk",
+      "author": "@ngominhtam1998",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://ngominhtam1998.github.io/quakeshield-desk/agent-manifest.json",
+      "sourceUrl": "https://ngominhtam1998.github.io/quakeshield-desk/"
+    },
+    {
+      "slug": "rayo",
+      "surface": "agentic_web",
+      "name": "Rayo",
+      "author": "akshit9162",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://akshit9162.github.io/rayo/agent-manifest.json",
+      "sourceUrl": "https://akshit9162.github.io/rayo/"
+    },
+    {
+      "slug": "readout",
+      "surface": "agentic_web",
+      "name": "Readout",
+      "author": "maxs2023",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://trial-readout.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://trial-readout.pages.dev/"
+    },
+    {
+      "slug": "recalldesk",
+      "surface": "agentic_web",
+      "name": "RecallDesk",
+      "author": "Webin Studio (@webinstudio-plugins)",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json",
+      "sourceUrl": "https://webinstudio-plugins.github.io/recalldesk/"
+    },
+    {
+      "slug": "recalled",
+      "surface": "agentic_web",
+      "name": "Recalled?",
+      "author": "Chen931222",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://chen931222.github.io/recalled/agent-manifest.json",
+      "sourceUrl": "https://chen931222.github.io/recalled/"
+    },
+    {
+      "slug": "retrofit",
+      "surface": "agentic_web",
+      "name": "Retrofit",
+      "author": "juan294",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://retrofit.thecreativetoken.com/agent-manifest.json",
+      "sourceUrl": "https://retrofit.thecreativetoken.com/"
+    },
+    {
+      "slug": "runglab-trust-peer",
+      "surface": "agentic_web",
+      "name": "RungLab Trust Peer",
+      "author": "RungLab",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://agentic.runglab.dev/agent-manifest.json",
+      "sourceUrl": "https://agentic.runglab.dev/"
+    },
+    {
+      "slug": "rxguard-commons",
+      "surface": "agentic_web",
+      "name": "RxGuard Commons",
+      "author": "ihnpop",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://ihnpop.github.io/rxguard-commons/agent-manifest.json",
+      "sourceUrl": "https://ihnpop.github.io/rxguard-commons/"
+    },
+    {
+      "slug": "scopegate-studio",
+      "surface": "agentic_web",
+      "name": "ScopeGate Studio",
+      "author": "@cocvn157",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://cocvn157.github.io/scopegate-studio/agent-manifest.json",
+      "sourceUrl": "https://cocvn157.github.io/scopegate-studio/"
+    },
+    {
+      "slug": "second-helping",
+      "surface": "agentic_web",
+      "name": "Second Helping",
+      "author": "second-helping-delta.vercel.app",
+      "tier": "agentic-web",
+      "category": "Civic and safety",
+      "kind": "remote",
+      "manifestUrl": "https://second-helping-delta.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://second-helping-delta.vercel.app/"
+    },
+    {
+      "slug": "sentry",
+      "surface": "mcp",
+      "name": "Sentry",
+      "author": "getsentry (GitHub)",
+      "registryName": "io.github.getsentry/sentry-mcp",
+      "tier": "anchor",
+      "category": "Observability and infra",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.sentry.dev/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.getsentry%2Fsentry-mcp/versions/latest",
+      "repoUrl": "https://github.com/getsentry/sentry-mcp",
+      "enrichment": {
+        "stars": 949,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 446163
+        }
+      }
+    },
+    {
+      "slug": "sequential-thinking-reference",
+      "surface": "mcp",
+      "name": "Sequential Thinking (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "npm:@modelcontextprotocol/server-sequential-thinking",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 604788
+        }
+      }
+    },
+    {
+      "slug": "serena",
+      "surface": "mcp",
+      "name": "Serena",
+      "author": "oraios (GitHub)",
+      "registryName": "io.github.oraios/serena",
+      "tier": "checkable",
+      "category": "Developer tools",
+      "kind": "stdio",
+      "packageSpec": "pypi:serena-agent",
+      "launch": {
+        "bin": "serena",
+        "args": [
+          "start-mcp-server"
+        ]
+      },
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.oraios%2Fserena/versions/latest",
+      "repoUrl": "https://github.com/oraios/serena",
+      "enrichment": {
+        "stars": 30825,
+        "downloads": {
+          "source": "pypi",
+          "lastMonth": 147731
+        }
+      }
+    },
+    {
+      "slug": "shutdown-clerk",
+      "surface": "agentic_web",
+      "name": "Shutdown Clerk",
+      "author": "shutdown-clerk.pages.dev",
+      "tier": "agentic-web",
+      "category": "Developer tools",
+      "kind": "remote",
+      "manifestUrl": "https://shutdown-clerk.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://shutdown-clerk.pages.dev/"
+    },
+    {
+      "slug": "snyk",
+      "surface": "mcp",
+      "name": "Snyk",
+      "author": "snyk.io",
+      "registryName": "io.snyk/mcp",
+      "tier": "anchor",
+      "category": "Developer tools",
+      "kind": "stdio",
+      "packageSpec": "npm:snyk",
+      "launch": {
+        "args": [
+          "mcp",
+          "-t",
+          "stdio"
+        ]
+      },
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.snyk%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/snyk/studio-mcp",
+      "enrichment": {
+        "stars": 58,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 2486647
+        }
+      }
+    },
+    {
+      "slug": "spare-hours",
+      "surface": "agentic_web",
+      "name": "Spare Hours",
+      "author": "Class-now",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://spare-hours-agent.vercel.app/agent-manifest.json",
+      "sourceUrl": "https://spare-hours-agent.pages.dev/"
+    },
+    {
+      "slug": "speciate",
+      "surface": "agentic_web",
+      "name": "Speciate",
+      "author": "machmoon.github.io",
+      "tier": "agentic-web",
+      "category": "Directories and search",
+      "kind": "remote",
+      "manifestUrl": "https://machmoon.github.io/speciate/agent-manifest.json",
+      "sourceUrl": "https://machmoon.github.io/speciate/"
+    },
+    {
+      "slug": "spendlens-desk",
+      "surface": "agentic_web",
+      "name": "SpendLens Desk",
+      "author": "lenhihaoseo",
+      "tier": "agentic-web",
+      "category": "Finance and operations",
+      "kind": "remote",
+      "manifestUrl": "https://lenhihaoseo.github.io/spendlens-desk/agent-manifest.json",
+      "sourceUrl": "https://lenhihaoseo.github.io/spendlens-desk/"
+    },
+    {
+      "slug": "stripe",
+      "surface": "mcp",
+      "name": "Stripe",
+      "author": "stripe.com",
+      "registryName": "com.stripe/mcp",
+      "tier": "anchor",
+      "category": "Payments",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.stripe.com",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.stripe%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/stripe/agent-toolkit",
+      "enrichment": {
+        "stars": 1988
+      }
+    },
+    {
+      "slug": "supabase",
+      "surface": "mcp",
+      "name": "Supabase",
+      "author": "supabase.com",
+      "registryName": "com.supabase/mcp",
+      "tier": "anchor",
+      "category": "Data and databases",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.supabase.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.supabase%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/supabase/mcp",
+      "enrichment": {
+        "stars": 2982,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 324874
+        }
+      }
+    },
+    {
+      "slug": "sva-open-agentic-web-node",
+      "surface": "agentic_web",
+      "name": "SVA Open Agentic Web Node",
+      "author": "eyeoverthink",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://eyeoverthink.github.io/sva-agentic-web/agent-manifest.json",
+      "sourceUrl": "https://eyeoverthink.github.io/sva-agentic-web/"
+    },
+    {
+      "slug": "tavily",
+      "surface": "mcp",
+      "name": "Tavily",
+      "author": "tavily-ai (GitHub)",
+      "registryName": "io.github.tavily-ai/tavily-mcp",
+      "tier": "anchor",
+      "category": "Search and web",
+      "kind": "stdio",
+      "packageSpec": "npm:tavily-mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
+      "repoUrl": "https://github.com/tavily-ai/tavily-mcp",
+      "enrichment": {
+        "stars": 2462,
+        "downloads": {
+          "source": "npm",
+          "lastMonth": 78742
+        }
+      }
+    },
+    {
+      "slug": "terraform",
+      "surface": "mcp",
+      "name": "Terraform",
+      "author": "hashicorp (GitHub)",
+      "registryName": "io.github.hashicorp/terraform-mcp-server",
+      "tier": "checkable",
+      "category": "Observability and infra",
+      "kind": "stdio",
+      "packageSpec": "oci:docker.io/hashicorp/terraform-mcp-server:1.4.1",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.hashicorp%2Fterraform-mcp-server/versions/latest",
+      "repoUrl": "https://github.com/hashicorp/terraform-mcp-server",
+      "enrichment": {
+        "stars": 1554
+      }
+    },
+    {
+      "slug": "the-open-agentic-web-challenge",
+      "surface": "agentic_web",
+      "name": "The Open Agentic Web Challenge",
+      "author": "worldwideagenticweb.org",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/agent-manifest.json",
+      "sourceUrl": "https://worldwideagenticweb.org/"
+    },
+    {
+      "slug": "three-numbers",
+      "surface": "agentic_web",
+      "name": "Three Numbers",
+      "author": "matter-x-",
+      "tier": "agentic-web",
+      "category": "Knowledge and research",
+      "kind": "remote",
+      "manifestUrl": "https://ledenti.github.io/trois-nombres/agent-manifest.json",
+      "sourceUrl": "https://ledenti.github.io/trois-nombres/"
+    },
+    {
+      "slug": "time-reference",
+      "surface": "mcp",
+      "name": "Time (reference)",
+      "author": "MCP steering group",
+      "tier": "checkable",
+      "category": "Reference servers",
+      "kind": "stdio",
+      "packageSpec": "pypi:mcp-server-time",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+      "repoUrl": "https://github.com/modelcontextprotocol/servers",
+      "enrichment": {
+        "stars": 91652,
+        "downloads": {
+          "source": "pypi",
+          "lastMonth": 589169
+        }
+      }
+    },
+    {
+      "slug": "trip-relay",
+      "surface": "agentic_web",
+      "name": "Trip Relay",
+      "author": "Phạm Cảnh",
+      "tier": "agentic-web",
+      "category": "Commerce and travel",
+      "kind": "remote",
+      "manifestUrl": "https://pham-canh.github.io/trip-relay/agent-manifest.json",
+      "sourceUrl": "https://pham-canh.github.io/trip-relay/"
+    },
+    {
+      "slug": "tripsteward-concierge",
+      "surface": "agentic_web",
+      "name": "TripSteward Concierge",
+      "author": "Elroi-thecreator",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://pnrs.is-a.dev/tripsteward/agent-manifest.json",
+      "sourceUrl": "https://pnrs.is-a.dev/tripsteward/"
+    },
+    {
+      "slug": "trustdesk",
+      "surface": "agentic_web",
+      "name": "TrustDesk",
+      "author": "Indra Dwi Junianto",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://ghea12.github.io/trustdesk/agent-manifest.json",
+      "sourceUrl": "https://ghea12.github.io/trustdesk/"
+    },
+    {
+      "slug": "vektorzero-labs",
+      "surface": "agentic_web",
+      "name": "VektorZero Labs",
+      "author": "VektorZero Labs",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://labs.ecosy.pro/agent-manifest.json",
+      "sourceUrl": "https://labs.ecosy.pro/"
+    },
+    {
+      "slug": "vercel",
+      "surface": "mcp",
+      "name": "Vercel",
+      "author": "vercel.com",
+      "registryName": "com.vercel/vercel-mcp",
+      "tier": "anchor",
+      "category": "Observability and infra",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.vercel.com",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.vercel%2Fvercel-mcp/versions/latest",
+      "repoUrl": "https://github.com/vercel/vercel-mcp-overview",
+      "enrichment": {
+        "stars": 17
+      }
+    },
+    {
+      "slug": "voiceloom",
+      "surface": "agentic_web",
+      "name": "VoiceLoom",
+      "author": "linhnguyen-gt",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://linhnguyen-gt.github.io/voiceloom/agent-manifest.json",
+      "sourceUrl": "https://linhnguyen-gt.github.io/voiceloom/"
+    },
+    {
+      "slug": "webflow",
+      "surface": "mcp",
+      "name": "Webflow",
+      "author": "webflow.com",
+      "registryName": "com.webflow/mcp",
+      "tier": "anchor",
+      "category": "Design and media",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.webflow.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.webflow%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/webflow/mcp-server",
+      "enrichment": {
+        "stars": 140
+      }
+    },
+    {
+      "slug": "zapier",
+      "surface": "mcp",
+      "name": "Zapier",
+      "author": "zapier.com",
+      "registryName": "com.zapier/mcp",
+      "tier": "anchor",
+      "category": "Productivity",
+      "kind": "remote",
+      "endpointUrl": "https://mcp.zapier.com/api/v1/connect",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.zapier%2Fmcp/versions/latest",
+      "repoUrl": "https://github.com/zapier/zapier-mcp",
+      "enrichment": {
+        "stars": 450
+      }
+    }
+  ]
+}

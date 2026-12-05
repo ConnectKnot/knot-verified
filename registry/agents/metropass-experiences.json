@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "metropass-experiences",
+  "surface": "agentic_web",
+  "name": "MetroPass Experiences",
+  "author": "Elroi-thecreator",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://pnrs.is-a.dev/experiences/agent-manifest.json",
+  "sourceUrl": "https://pnrs.is-a.dev/experiences/"
+}

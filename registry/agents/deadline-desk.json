@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "deadline-desk",
+  "surface": "agentic_web",
+  "name": "Deadline Desk",
+  "author": "Class-now",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://deadline-desk-agent.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://deadline-desk-agent.pages.dev/"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "firecrawl",
+  "surface": "mcp",
+  "name": "Firecrawl",
+  "author": "firecrawl (GitHub)",
+  "registryName": "io.github.firecrawl/firecrawl-mcp-server",
+  "tier": "anchor",
+  "category": "Search and web",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.firecrawl.dev/v2/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+  "enrichment": {
+    "stars": 7712,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 579121
+    }
+  }
+}

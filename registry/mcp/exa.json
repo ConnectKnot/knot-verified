@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "exa",
+  "surface": "mcp",
+  "name": "Exa",
+  "author": "exa.ai",
+  "registryName": "ai.exa/exa",
+  "tier": "checkable",
+  "category": "Search and web",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.exa.ai/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
+  "repoUrl": "https://github.com/exa-labs/exa-mcp-server",
+  "enrichment": {
+    "stars": 5200
+  }
+}

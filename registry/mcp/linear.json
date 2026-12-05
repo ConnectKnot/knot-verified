@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "linear",
+  "surface": "mcp",
+  "name": "Linear",
+  "author": "linear.app",
+  "registryName": "app.linear/linear",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.linear.app/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.linear%2Flinear/versions/latest"
+}

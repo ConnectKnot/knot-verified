@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-crash-test",
+  "surface": "agentic_web",
+  "name": "Agent Crash Test",
+  "author": "Mohammed Abadi",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://d3c7h3snp0n4hj.cloudfront.net/agent-manifest.json",
+  "sourceUrl": "https://d3c7h3snp0n4hj.cloudfront.net/"
+}

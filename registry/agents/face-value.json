@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "face-value",
+  "surface": "agentic_web",
+  "name": "Face Value",
+  "author": "namkg-blip.github.io",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://namkg-blip.github.io/face-value/agent-manifest.json",
+  "sourceUrl": "https://namkg-blip.github.io/face-value/"
+}

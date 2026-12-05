@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lot-trace-chain-ridgeline-enclosures",
+  "surface": "agentic_web",
+  "name": "Lot Trace Chain — Ridgeline Enclosures",
+  "author": "icebrain78",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ridgeline-enclosures.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ridgeline-enclosures.pages.dev/"
+}

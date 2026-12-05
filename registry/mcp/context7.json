@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "context7",
+  "surface": "mcp",
+  "name": "Context7",
+  "author": "upstash (GitHub)",
+  "registryName": "io.github.upstash/context7",
+  "tier": "checkable",
+  "category": "Docs and knowledge",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.context7.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
+  "repoUrl": "https://github.com/upstash/context7",
+  "enrichment": {
+    "stars": 63876,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 2585640
+    }
+  }
+}

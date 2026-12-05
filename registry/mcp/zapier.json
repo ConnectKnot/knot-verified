@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "zapier",
+  "surface": "mcp",
+  "name": "Zapier",
+  "author": "zapier.com",
+  "registryName": "com.zapier/mcp",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.zapier.com/api/v1/connect",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.zapier%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/zapier/zapier-mcp",
+  "enrichment": {
+    "stars": 450
+  }
+}

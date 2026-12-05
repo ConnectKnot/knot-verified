@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "desktop-commander",
+  "surface": "mcp",
+  "name": "Desktop Commander",
+  "author": "wonderwhy-er (GitHub)",
+  "registryName": "io.github.wonderwhy-er/desktop-commander",
+  "tier": "checkable",
+  "category": "Developer tools",
+  "kind": "stdio",
+  "packageSpec": "npm:@wonderwhy-er/desktop-commander",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.wonderwhy-er%2Fdesktop-commander/versions/latest",
+  "repoUrl": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+  "enrichment": {
+    "stars": 10200,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 1386176
+    }
+  }
+}

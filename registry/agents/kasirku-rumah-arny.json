@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kasirku-rumah-arny",
+  "surface": "agentic_web",
+  "name": "Kasirku — Rumah Arny",
+  "author": "ardianwidyo",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://kasirku.trade/toko/rumah-arny/agent-manifest.json",
+  "sourceUrl": "https://kasirku.trade/toko/rumah-arny"
+}

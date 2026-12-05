@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "runglab-trust-peer",
+  "surface": "agentic_web",
+  "name": "RungLab Trust Peer",
+  "author": "RungLab",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://agentic.runglab.dev/agent-manifest.json",
+  "sourceUrl": "https://agentic.runglab.dev/"
+}

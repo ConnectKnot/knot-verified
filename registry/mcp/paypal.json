@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "paypal",
+  "surface": "mcp",
+  "name": "PayPal",
+  "author": "mcp.paypal.com",
+  "registryName": "com.paypal.mcp/mcp",
+  "tier": "anchor",
+  "category": "Payments",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.paypal.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.paypal.mcp%2Fmcp/versions/latest"
+}

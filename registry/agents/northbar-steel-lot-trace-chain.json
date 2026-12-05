@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "northbar-steel-lot-trace-chain",
+  "surface": "agentic_web",
+  "name": "Northbar Steel (Lot Trace Chain)",
+  "author": "icebrain78",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://northbar-steel.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://northbar-steel.pages.dev/"
+}

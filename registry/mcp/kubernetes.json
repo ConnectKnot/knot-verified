@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kubernetes",
+  "surface": "mcp",
+  "name": "Kubernetes",
+  "author": "containers (GitHub)",
+  "registryName": "io.github.containers/kubernetes-mcp-server",
+  "tier": "checkable",
+  "category": "Observability and infra",
+  "kind": "stdio",
+  "packageSpec": "npm:kubernetes-mcp-server",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.containers%2Fkubernetes-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/containers/kubernetes-mcp-server",
+  "enrichment": {
+    "stars": 2200,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 74099
+    }
+  }
+}

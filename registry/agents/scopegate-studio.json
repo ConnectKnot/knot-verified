@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "scopegate-studio",
+  "surface": "agentic_web",
+  "name": "ScopeGate Studio",
+  "author": "@cocvn157",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://cocvn157.github.io/scopegate-studio/agent-manifest.json",
+  "sourceUrl": "https://cocvn157.github.io/scopegate-studio/"
+}

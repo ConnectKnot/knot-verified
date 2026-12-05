@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tavily",
+  "surface": "mcp",
+  "name": "Tavily",
+  "author": "tavily-ai (GitHub)",
+  "registryName": "io.github.tavily-ai/tavily-mcp",
+  "tier": "anchor",
+  "category": "Search and web",
+  "kind": "stdio",
+  "packageSpec": "npm:tavily-mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
+  "repoUrl": "https://github.com/tavily-ai/tavily-mcp",
+  "enrichment": {
+    "stars": 2462,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 78742
+    }
+  }
+}

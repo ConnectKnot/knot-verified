@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "spendlens-desk",
+  "surface": "agentic_web",
+  "name": "SpendLens Desk",
+  "author": "lenhihaoseo",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://lenhihaoseo.github.io/spendlens-desk/agent-manifest.json",
+  "sourceUrl": "https://lenhihaoseo.github.io/spendlens-desk/"
+}

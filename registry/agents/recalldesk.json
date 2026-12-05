@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "recalldesk",
+  "surface": "agentic_web",
+  "name": "RecallDesk",
+  "author": "Webin Studio (@webinstudio-plugins)",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json",
+  "sourceUrl": "https://webinstudio-plugins.github.io/recalldesk/"
+}

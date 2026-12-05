@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "snyk",
+  "surface": "mcp",
+  "name": "Snyk",
+  "author": "snyk.io",
+  "registryName": "io.snyk/mcp",
+  "tier": "anchor",
+  "category": "Developer tools",
+  "kind": "stdio",
+  "packageSpec": "npm:snyk",
+  "launch": {
+    "args": [
+      "mcp",
+      "-t",
+      "stdio"
+    ]
+  },
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.snyk%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/snyk/studio-mcp",
+  "enrichment": {
+    "stars": 58,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 2486647
+    }
+  }
+}

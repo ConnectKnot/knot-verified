@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "atlassian",
+  "surface": "mcp",
+  "name": "Atlassian Rovo MCP Server",
+  "author": "atlassian.com",
+  "registryName": "com.atlassian/atlassian-mcp-server",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.atlassian.com/v2/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.atlassian%2Fatlassian-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/atlassian/atlassian-mcp-server",
+  "enrichment": {
+    "stars": 1132
+  }
+}

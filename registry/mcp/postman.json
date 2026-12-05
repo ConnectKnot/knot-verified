@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "postman",
+  "surface": "mcp",
+  "name": "Postman",
+  "author": "postman.com",
+  "registryName": "com.postman/postman-mcp-server",
+  "tier": "anchor",
+  "category": "Developer tools",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.postman.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.postman%2Fpostman-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/postmanlabs/postman-mcp-server",
+  "enrichment": {
+    "stars": 325,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 27370
+    }
+  }
+}

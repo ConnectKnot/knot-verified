@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "plainly-agentic-edition",
+  "surface": "agentic_web",
+  "name": "Plainly (agentic edition)",
+  "author": "Sainath",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://sainath998.github.io/plainly-agent/agent-manifest.json",
+  "sourceUrl": "https://sainath998.github.io/plainly-agent/"
+}

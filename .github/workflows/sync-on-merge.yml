@@ -1,0 +1,43 @@
+name: Sync Merged Registry to Knot Verified
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "registry/**"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Rebuild registry/index.json if needed
+        run: |
+          node scripts/build-registry-index.mjs
+          if ! git diff --quiet registry/index.json; then
+            git config user.name "knot-verified-bot"
+            git config user.email "bot@connectknot.com"
+            git add registry/index.json
+            git commit -m "chore(registry): rebuild index.json"
+            git push
+          fi
+
+      - name: Trigger live Knot Verified sync
+        if: secrets.KNOT_API_URL != '' && secrets.VERIFIED_INGEST_TOKEN != ''
+        env:
+          KNOT_API_URL: ${{ secrets.KNOT_API_URL }}
+          VERIFIED_INGEST_TOKEN: ${{ secrets.VERIFIED_INGEST_TOKEN }}
+        run: |
+          curl -fsS -X POST "${KNOT_API_URL%/}/api/verified/sync-registry" \
+            -H "Authorization: Bearer ${VERIFIED_INGEST_TOKEN}" \
+            -H "Content-Type: application/json"

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "the-open-agentic-web-challenge",
+  "surface": "agentic_web",
+  "name": "The Open Agentic Web Challenge",
+  "author": "worldwideagenticweb.org",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/agent-manifest.json",
+  "sourceUrl": "https://worldwideagenticweb.org/"
+}

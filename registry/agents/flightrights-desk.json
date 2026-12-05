@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "flightrights-desk",
+  "surface": "agentic_web",
+  "name": "FlightRights Desk",
+  "author": "Mevlana Yalcin",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://flightrights-desk.bedir-ai.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://flightrights-desk.bedir-ai.workers.dev/"
+}

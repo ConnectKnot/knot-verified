@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "grafana",
+  "surface": "mcp",
+  "name": "Grafana",
+  "author": "grafana (GitHub)",
+  "registryName": "io.github.grafana/mcp-grafana",
+  "tier": "anchor",
+  "category": "Observability and infra",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.grafana.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.grafana%2Fmcp-grafana/versions/latest",
+  "repoUrl": "https://github.com/grafana/mcp-grafana",
+  "enrichment": {
+    "stars": 3625
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "holovessel",
+  "surface": "agentic_web",
+  "name": "Holovessel 络宇",
+  "author": "Helen AphroIcy",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://aphrogenes.com/holovessel/agent-manifest.json",
+  "sourceUrl": "https://aphrogenes.com/holovessel/"
+}

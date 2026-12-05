@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lingo-bridge",
+  "surface": "agentic_web",
+  "name": "Lingo Bridge",
+  "author": "lingo-bridge-271272218381.us-central1.run.app",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://lingo-bridge-271272218381.us-central1.run.app/agent-manifest.json",
+  "sourceUrl": "https://lingo-bridge-271272218381.us-central1.run.app/"
+}

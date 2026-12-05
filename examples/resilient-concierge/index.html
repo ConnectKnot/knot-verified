@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resilient Open Web Concierge | Knot Verified Second-Origin Demo</title>
+  <meta name="description" content="Second-origin Open Agentic Website that queries Knot Verified across origins before dispatching browser agent calls.">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <strong>Resilient Open Web Concierge</strong>
+      <nav aria-label="Primary">
+        <a id="knot-verified-link" href="https://connectknot.com/verified">Knot Verified Observatory</a>
+        <a href="#assistant">Ask Assistant</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="eyebrow">Second-Origin Composition Demo</p>
+    <h1>Route around broken or CORS-blocked peers before spending tokens.</h1>
+    <p>This independent Open Agentic Website asks <a href="https://connectknot.com/verified">Knot Verified</a> across origins to check live liveness, 30-day reliability and browser CORS headers before dispatching user requests.</p>
+
+    <h2>Candidate targets in this workspace</h2>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>Slug</th><th>Surface</th><th>Endpoint</th><th>Known Risk</th></tr>
+        </thead>
+        <tbody id="candidate-rows"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Zero-key preflight check</h2>
+      <p>Inspect candidate routing state directly, or ask the browser agent below to query Knot Verified across origins after a Consent Card.</p>
+      <button id="run-local-preflight" class="cta" type="button">Compare candidates locally</button>
+      <p id="local-preflight-status" class="muted" role="status"></p>
+      <pre id="latest-receipt">No routing receipt recorded yet.</pre>
+    </div>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Resilient Concierge</h2>
+      <p>Ask which candidate endpoint is safe to call from a browser tab, or ask to lock a verified routing receipt.</p>
+      <p class="assistant-note">Messages and page state go to the LLM provider you select in settings. Cross-origin calls to Knot Verified display a Consent Card first.</p>
+      <p id="assistant-status" role="status">Connecting browser runtime...</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pinned",
+  "surface": "agentic_web",
+  "name": "Pinned",
+  "author": "Kaushik Srinivasan",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://kaushik-srinivasan.github.io/pinned/agent-manifest.json",
+  "sourceUrl": "https://kaushik-srinivasan.github.io/pinned/"
+}

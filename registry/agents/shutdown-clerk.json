@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "shutdown-clerk",
+  "surface": "agentic_web",
+  "name": "Shutdown Clerk",
+  "author": "shutdown-clerk.pages.dev",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://shutdown-clerk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://shutdown-clerk.pages.dev/"
+}

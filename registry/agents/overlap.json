@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "overlap",
+  "surface": "agentic_web",
+  "name": "Overlap",
+  "author": "waterdoog",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://overlap-ana.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://overlap-ana.vercel.app/"
+}

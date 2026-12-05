@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "chrome-devtools",
+  "surface": "mcp",
+  "name": "Chrome DevTools",
+  "author": "ChromeDevTools (GitHub)",
+  "registryName": "io.github.ChromeDevTools/chrome-devtools-mcp",
+  "tier": "checkable",
+  "category": "Browser automation",
+  "kind": "stdio",
+  "packageSpec": "npm:chrome-devtools-mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.ChromeDevTools%2Fchrome-devtools-mcp/versions/latest",
+  "repoUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "enrichment": {
+    "stars": 54379,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 7479239
+    }
+  }
+}

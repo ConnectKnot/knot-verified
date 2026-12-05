@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "git-reference",
+  "surface": "mcp",
+  "name": "Git (reference)",
+  "author": "MCP steering group",
+  "tier": "checkable",
+  "category": "Reference servers",
+  "kind": "stdio",
+  "packageSpec": "pypi:mcp-server-git",
+  "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "repoUrl": "https://github.com/modelcontextprotocol/servers",
+  "enrichment": {
+    "stars": 91652
+  }
+}

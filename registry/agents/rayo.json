@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rayo",
+  "surface": "agentic_web",
+  "name": "Rayo",
+  "author": "akshit9162",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://akshit9162.github.io/rayo/agent-manifest.json",
+  "sourceUrl": "https://akshit9162.github.io/rayo/"
+}

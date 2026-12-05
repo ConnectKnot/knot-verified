@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "commontable-bondholders-desk",
+  "surface": "agentic_web",
+  "name": "CommonTable bondholders desk",
+  "author": "shaswata tripathy",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://commontable-bondholders.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://commontable-bondholders.pages.dev/"
+}

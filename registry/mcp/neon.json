@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "neon",
+  "surface": "mcp",
+  "name": "Neon",
+  "author": "neon.com",
+  "registryName": "com.neon/mcp",
+  "tier": "anchor",
+  "category": "Data and databases",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.neon.tech/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.neon%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/neondatabase/mcp-server-neon",
+  "enrichment": {
+    "stars": 658
+  }
+}

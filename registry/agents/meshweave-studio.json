@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "meshweave-studio",
+  "surface": "agentic_web",
+  "name": "MeshWeave Studio",
+  "author": "@cocvn157",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://cocvn157.github.io/meshweave-studio/agent-manifest.json",
+  "sourceUrl": "https://cocvn157.github.io/meshweave-studio/"
+}

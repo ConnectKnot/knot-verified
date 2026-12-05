@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kestrel-powder-co-lot-trace-chain",
+  "surface": "agentic_web",
+  "name": "Kestrel Powder Co. (Lot Trace Chain)",
+  "author": "icebrain78",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://kestrel-powder.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://kestrel-powder.pages.dev/"
+}

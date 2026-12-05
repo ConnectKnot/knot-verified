@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "stripe",
+  "surface": "mcp",
+  "name": "Stripe",
+  "author": "stripe.com",
+  "registryName": "com.stripe/mcp",
+  "tier": "anchor",
+  "category": "Payments",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.stripe.com",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.stripe%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/stripe/agent-toolkit",
+  "enrichment": {
+    "stars": 1988
+  }
+}

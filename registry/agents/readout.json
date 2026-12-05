@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "readout",
+  "surface": "agentic_web",
+  "name": "Readout",
+  "author": "maxs2023",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://trial-readout.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://trial-readout.pages.dev/"
+}

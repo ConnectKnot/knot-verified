@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ankommen-health-insurance-guide",
+  "surface": "agentic_web",
+  "name": "Ankommen health insurance guide",
+  "author": "ankommen-insurance.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ankommen-insurance.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ankommen-insurance.pages.dev/"
+}

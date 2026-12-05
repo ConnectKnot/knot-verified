@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bounty-desk",
+  "surface": "agentic_web",
+  "name": "Bounty Desk",
+  "author": "jdz-green",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://jdz-green.github.io/bounty-desk/agent-manifest.json",
+  "sourceUrl": "https://jdz-green.github.io/bounty-desk/"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "figma",
+  "surface": "mcp",
+  "name": "Figma MCP Server",
+  "author": "mcp.figma.com",
+  "registryName": "com.figma.mcp/mcp",
+  "tier": "anchor",
+  "category": "Design and media",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.figma.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.figma.mcp%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/figma/mcp-server-guide",
+  "enrichment": {
+    "stars": 2126
+  }
+}

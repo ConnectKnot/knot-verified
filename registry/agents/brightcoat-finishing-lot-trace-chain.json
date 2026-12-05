@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "brightcoat-finishing-lot-trace-chain",
+  "surface": "agentic_web",
+  "name": "Brightcoat Finishing (Lot Trace Chain)",
+  "author": "icebrain78",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://brightcoat-finishing.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://brightcoat-finishing.pages.dev/"
+}

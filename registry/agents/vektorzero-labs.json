@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "vektorzero-labs",
+  "surface": "agentic_web",
+  "name": "VektorZero Labs",
+  "author": "VektorZero Labs",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://labs.ecosy.pro/agent-manifest.json",
+  "sourceUrl": "https://labs.ecosy.pro/"
+}

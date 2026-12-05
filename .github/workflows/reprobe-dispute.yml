@@ -1,0 +1,71 @@
+name: Re-probe Disputed Target
+
+on:
+  issues:
+    types: [labeled, opened]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Target slug to re-probe"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  reprobe:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'dispute')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install @connectknot/verified dependencies
+        working-directory: packages/probe
+        run: npm install --no-audit --no-fund
+
+      - name: Resolve target file and run fresh deterministic probe
+        id: run
+        shell: bash
+        run: |
+          SLUG="${{ github.event.inputs.slug }}"
+          if [ -z "$SLUG" ]; then
+            TITLE="${{ github.event.issue.title }}"
+            SLUG=$(echo "$TITLE" | grep -oE '[a-z0-9][a-z0-9-]{0,78}[a-z0-9]' | head -n 1 || true)
+          fi
+          FILE=""
+          for dir in mcp agents; do
+            if [ -f "registry/$dir/${SLUG}.json" ]; then
+              FILE="registry/$dir/${SLUG}.json"
+            fi
+          done
+          if [ -z "$FILE" ]; then
+            echo "Could not resolve target JSON for slug '$SLUG'." > /tmp/reprobe.md
+          else
+            (cd packages/probe && npx tsx src/runner/probe-target-cli.ts \
+              "$GITHUB_WORKSPACE/$FILE" \
+              --skip-stdio-docker \
+              --markdown-out /tmp/reprobe.md) || true
+          fi
+          cat /tmp/reprobe.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Post fresh append-only transcript on dispute issue
+        if: github.event_name == 'issues'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const body = fs.readFileSync("/tmp/reprobe.md", "utf8");
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });

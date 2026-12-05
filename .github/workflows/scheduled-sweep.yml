@@ -1,0 +1,86 @@
+name: Scheduled Telemetry Probe Sweep
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+    - cron: "45 4 * * *"
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "Sweep depth (full probes L0-L2/W0-W2; l0 checks reachability only)"
+        required: true
+        type: choice
+        options:
+          - full
+          - l0
+        default: full
+      only:
+        description: "Optional comma-separated target slugs"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check ingest credentials configured
+        id: creds
+        env:
+          KNOT_API_URL: ${{ secrets.KNOT_API_URL }}
+          VERIFIED_INGEST_TOKEN: ${{ secrets.VERIFIED_INGEST_TOKEN }}
+        run: |
+          if [ -z "$KNOT_API_URL" ] || [ -z "$VERIFIED_INGEST_TOKEN" ]; then
+            echo "::error::KNOT_API_URL and VERIFIED_INGEST_TOKEN secrets must be configured."
+            exit 1
+          fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install @connectknot/verified dependencies
+        working-directory: packages/probe
+        run: npm install --no-audit --no-fund
+
+      - name: Run probe sweep
+        working-directory: packages/probe
+        env:
+          KNOT_API_URL: ${{ secrets.KNOT_API_URL }}
+          VERIFIED_INGEST_TOKEN: ${{ secrets.VERIFIED_INGEST_TOKEN }}
+          VERIFIED_REGION: github-actions-us
+          VERIFIED_CONCURRENCY: "6"
+          VERIFIED_SPOOL_DIR: /tmp/verified-spool
+        run: |
+          set +e
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            KIND="${{ inputs.kind || 'full' }}"
+          elif [ "${{ github.event.schedule }}" = "45 4 * * *" ]; then
+            KIND="full"
+          else
+            KIND="l0"
+          fi
+          ARGS=(--kind "$KIND")
+          ONLY="${{ inputs.only || '' }}"
+          if [ -n "$ONLY" ]; then
+            ARGS+=(--only "$ONLY")
+          fi
+          npx tsx src/runner/cli.ts "${ARGS[@]}" | tee /tmp/sweep-output.log
+          EXIT_CODE=${PIPESTATUS[0]}
+          set -e
+          echo "### Knot Verified Sweep ($KIND)" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -n 60 /tmp/sweep-output.log >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          if [ "$EXIT_CODE" -eq 2 ]; then
+            echo "::error::Probe runner exited with fatal configuration or API error ($EXIT_CODE)."
+            exit 2
+          fi
+          echo "Sweep completed (exit=$EXIT_CODE)."

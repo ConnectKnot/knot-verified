@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clickhouse",
+  "surface": "mcp",
+  "name": "ClickHouse",
+  "author": "ClickHouse (GitHub)",
+  "registryName": "io.github.ClickHouse/mcp-clickhouse",
+  "tier": "anchor",
+  "category": "Data and databases",
+  "kind": "stdio",
+  "packageSpec": "pypi:mcp-clickhouse",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.ClickHouse%2Fmcp-clickhouse/versions/latest",
+  "repoUrl": "https://github.com/ClickHouse/mcp-clickhouse",
+  "enrichment": {
+    "stars": 898,
+    "downloads": {
+      "source": "pypi",
+      "lastMonth": 240897
+    }
+  }
+}

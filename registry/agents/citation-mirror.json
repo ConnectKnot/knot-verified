@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "citation-mirror",
+  "surface": "agentic_web",
+  "name": "Citation Mirror",
+  "author": "frostyhand",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://citation-mirror.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://citation-mirror.vercel.app/"
+}

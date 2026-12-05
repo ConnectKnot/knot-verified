@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-porter",
+  "surface": "agentic_web",
+  "name": "Agent Porter",
+  "author": "agent-porter-site.vercel.app",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://agent-porter-site.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://agent-porter-site.vercel.app/"
+}

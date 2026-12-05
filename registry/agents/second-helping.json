@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "second-helping",
+  "surface": "agentic_web",
+  "name": "Second Helping",
+  "author": "second-helping-delta.vercel.app",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://second-helping-delta.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://second-helping-delta.vercel.app/"
+}

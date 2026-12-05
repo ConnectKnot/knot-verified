@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "prisma",
+  "surface": "mcp",
+  "name": "Prisma",
+  "author": "prisma.io",
+  "registryName": "io.prisma/mcp",
+  "tier": "anchor",
+  "category": "Data and databases",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.prisma.io/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.prisma%2Fmcp/versions/latest"
+}

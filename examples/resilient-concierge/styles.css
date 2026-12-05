@@ -1,0 +1,35 @@
+:root {
+  --bg: hsl(42 40% 96%);
+  --fg: hsl(210 22% 17%);
+  --muted: hsl(210 10% 43%);
+  --line: hsl(38 18% 84%);
+  --card: hsl(42 33% 98%);
+  --primary: hsl(189 44% 31%);
+  --primary-fg: hsl(42 40% 96%);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, sans-serif; }
+a { color: var(--primary); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 64px; gap: 16px; flex-wrap: wrap; }
+header nav { display: flex; gap: 16px; }
+main { padding: 48px 24px 72px; }
+.eyebrow { font-family: monospace; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; margin: 12px 0; }
+h2 { font-size: 1.2rem; margin: 32px 0 10px; }
+.muted { color: var(--muted); }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 18px; margin: 24px 0; }
+.cta { display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 6px; border: 0; background: var(--primary); color: var(--primary-fg); font-weight: 600; cursor: pointer; }
+.cta.outline { background: transparent; color: var(--fg); border: 1px solid var(--line); margin-left: 8px; }
+pre { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px; overflow-x: auto; font-size: .85rem; }
+.assistant { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); }
+.assistant-note { font-size: .84rem; color: var(--muted); }
+#agent-app { --ns-primary: var(--primary); border: 1px solid var(--line); border-radius: .75rem; background: var(--card); padding: 16px; margin-top: 12px; }
+dialog.assistant-review { max-width: 500px; width: 92vw; border: 1px solid var(--line); border-radius: .75rem; background: var(--card); color: var(--fg); padding: 20px; }
+dialog.assistant-review dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: .88rem; }
+dialog.assistant-review dt { font-weight: 600; color: var(--muted); }
+dialog.assistant-review dd { margin: 0; }

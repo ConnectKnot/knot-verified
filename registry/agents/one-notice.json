@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "one-notice",
+  "surface": "agentic_web",
+  "name": "One Notice",
+  "author": "Sangnan Wu",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://one-notice.sweet-mode-34ca.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://one-notice.sweet-mode-34ca.workers.dev/"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "github",
+  "surface": "mcp",
+  "name": "GitHub",
+  "author": "github (GitHub)",
+  "registryName": "io.github.github/github-mcp-server",
+  "tier": "anchor",
+  "category": "Developer tools",
+  "kind": "remote",
+  "endpointUrl": "https://api.githubcopilot.com/mcp/",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.github%2Fgithub-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/github/github-mcp-server",
+  "enrichment": {
+    "stars": 34048
+  }
+}

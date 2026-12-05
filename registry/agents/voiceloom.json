@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "voiceloom",
+  "surface": "agentic_web",
+  "name": "VoiceLoom",
+  "author": "linhnguyen-gt",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://linhnguyen-gt.github.io/voiceloom/agent-manifest.json",
+  "sourceUrl": "https://linhnguyen-gt.github.io/voiceloom/"
+}

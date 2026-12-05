@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "brave-search",
+  "surface": "mcp",
+  "name": "Brave Search",
+  "author": "brave (GitHub)",
+  "registryName": "io.github.brave/brave-search-mcp-server",
+  "tier": "anchor",
+  "category": "Search and web",
+  "kind": "stdio",
+  "packageSpec": "npm:@brave/brave-search-mcp-server",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/brave/brave-search-mcp-server",
+  "enrichment": {
+    "stars": 1539,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 92582
+    }
+  }
+}

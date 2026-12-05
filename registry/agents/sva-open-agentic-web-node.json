@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sva-open-agentic-web-node",
+  "surface": "agentic_web",
+  "name": "SVA Open Agentic Web Node",
+  "author": "eyeoverthink",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://eyeoverthink.github.io/sva-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://eyeoverthink.github.io/sva-agentic-web/"
+}

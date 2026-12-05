@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "spare-hours",
+  "surface": "agentic_web",
+  "name": "Spare Hours",
+  "author": "Class-now",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://spare-hours-agent.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://spare-hours-agent.pages.dev/"
+}

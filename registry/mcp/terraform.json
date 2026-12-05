@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "terraform",
+  "surface": "mcp",
+  "name": "Terraform",
+  "author": "hashicorp (GitHub)",
+  "registryName": "io.github.hashicorp/terraform-mcp-server",
+  "tier": "checkable",
+  "category": "Observability and infra",
+  "kind": "stdio",
+  "packageSpec": "oci:docker.io/hashicorp/terraform-mcp-server:1.4.1",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.hashicorp%2Fterraform-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/hashicorp/terraform-mcp-server",
+  "enrichment": {
+    "stars": 1554
+  }
+}

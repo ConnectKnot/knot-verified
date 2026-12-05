@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "apify",
+  "surface": "mcp",
+  "name": "Apify",
+  "author": "apify.com",
+  "registryName": "com.apify/apify-mcp-server",
+  "tier": "anchor",
+  "category": "Search and web",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.apify.com/",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
+  "repoUrl": "https://github.com/apify/apify-mcp-server",
+  "enrichment": {
+    "stars": 13702
+  }
+}

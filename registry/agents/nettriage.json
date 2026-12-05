@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nettriage",
+  "surface": "agentic_web",
+  "name": "NetTriage",
+  "author": "nettriage.nettriage.workers.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://nettriage.nettriage.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://nettriage.nettriage.workers.dev/"
+}

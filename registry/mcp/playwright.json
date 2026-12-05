@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "playwright",
+  "surface": "mcp",
+  "name": "Playwright",
+  "author": "microsoft (GitHub)",
+  "registryName": "io.github.microsoft/playwright-mcp",
+  "tier": "checkable",
+  "category": "Browser automation",
+  "kind": "stdio",
+  "packageSpec": "npm:@playwright/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.microsoft%2Fplaywright-mcp/versions/latest",
+  "repoUrl": "https://github.com/microsoft/playwright-mcp",
+  "enrichment": {
+    "stars": 38784,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 25885793
+    }
+  }
+}

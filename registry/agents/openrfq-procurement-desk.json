@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "openrfq-procurement-desk",
+  "surface": "agentic_web",
+  "name": "OpenRFQ Procurement Desk",
+  "author": "Komal Vardhan Lolugu",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://lab-buyer.komalvardhan.com/agent-manifest.json",
+  "sourceUrl": "https://lab-buyer.komalvardhan.com/"
+}

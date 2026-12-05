@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "notion",
+  "surface": "mcp",
+  "name": "Notion",
+  "author": "notion.com",
+  "registryName": "com.notion/mcp",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.notion.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.notion%2Fmcp/versions/latest"
+}

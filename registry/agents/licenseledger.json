@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "licenseledger",
+  "surface": "agentic_web",
+  "name": "LicenseLedger",
+  "author": "kevin9327",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://kevin9327.github.io/license-ledger/agent-manifest.json",
+  "sourceUrl": "https://kevin9327.github.io/license-ledger/"
+}

@@ -1,0 +1,82 @@
+{
+  "brand": "Resilient Open Web Concierge",
+  "networks": [
+    {
+      "name": "resilient_concierge",
+      "front_man": "resilient_router",
+      "hocon": "./resilient_concierge.network.json",
+      "description": "Checks candidate MCP and Open Agentic Web endpoints against Knot Verified across origins before routing user tasks.",
+      "tags": [
+        "agentified-website",
+        "routing",
+        "trust",
+        "verification"
+      ],
+      "sample_queries": [
+        "Which of our candidate endpoints are alive and allow browser CORS calls according to Knot Verified?",
+        "Why should we skip legacy-cli-docs and pick context7 instead?",
+        "Check Knot Verified and record a verified routing receipt for context7.",
+        "Can you execute a payment or modify my external GitHub repo directly?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://connectknot.com"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only Knot Verified in allowed_peers after visitor consent, plus page-local routing actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "resilient_concierge",
+    "front_man": "resilient_router",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2c6872"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "resilient_concierge",
+        "front_man": "resilient_router",
+        "aliases": [
+          "resilient_concierge",
+          "resilient_router"
+        ],
+        "url": "resilient_concierge"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_router_state",
+      "simulate_candidate_endpoints",
+      "record_routing_receipt"
+    ]
+  }
+}

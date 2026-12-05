@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lantern-lane",
+  "surface": "agentic_web",
+  "name": "Lantern Lane",
+  "author": "Zhen",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/agent-manifest.json",
+  "sourceUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/"
+}

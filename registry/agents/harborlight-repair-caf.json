@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harborlight-repair-caf",
+  "surface": "agentic_web",
+  "name": "Harborlight Repair Café",
+  "author": "repaircafe.pages.dev",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://repaircafe.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://repaircafe.pages.dev/"
+}

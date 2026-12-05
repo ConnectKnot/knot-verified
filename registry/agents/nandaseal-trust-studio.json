@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nandaseal-trust-studio",
+  "surface": "agentic_web",
+  "name": "NandaSeal Trust Studio",
+  "author": "@cocvn157",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://cocvn157.github.io/nanda-seal/agent-manifest.json",
+  "sourceUrl": "https://cocvn157.github.io/nanda-seal/"
+}

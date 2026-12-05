@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "knot",
+  "surface": "mcp",
+  "name": "Knot",
+  "author": "Knot",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.connectknot.com/mcp",
+  "sourceUrl": "https://connectknot.com/agents.md",
+  "repoUrl": "https://github.com/ConnectKnot/knot-verified"
+}

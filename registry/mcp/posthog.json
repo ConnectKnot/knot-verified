@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "posthog",
+  "surface": "mcp",
+  "name": "PostHog",
+  "author": "PostHog (GitHub)",
+  "registryName": "io.github.PostHog/mcp",
+  "tier": "anchor",
+  "category": "Observability and infra",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.posthog.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.PostHog%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/PostHog/posthog",
+  "enrichment": {
+    "stars": 40501
+  }
+}

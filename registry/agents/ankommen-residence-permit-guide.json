@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ankommen-residence-permit-guide",
+  "surface": "agentic_web",
+  "name": "Ankommen residence permit guide",
+  "author": "ankommen-permit.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ankommen-permit.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ankommen-permit.pages.dev/"
+}

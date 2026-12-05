@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hugging-face",
+  "surface": "mcp",
+  "name": "Hugging Face",
+  "author": "huggingface.co",
+  "registryName": "co.huggingface/hf-mcp-server",
+  "tier": "anchor",
+  "category": "Docs and knowledge",
+  "kind": "remote",
+  "endpointUrl": "https://huggingface.co/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/co.huggingface%2Fhf-mcp-server/versions/latest"
+}

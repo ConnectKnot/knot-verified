@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://connectknot.com/verified/schema/target.schema.json",
+  "title": "Knot Verified Registry Target",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "surface", "name", "author", "category", "kind", "sourceUrl"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$|^[a-z0-9]$"
+    },
+    "surface": {
+      "type": "string",
+      "enum": ["mcp", "agentic_web"]
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "author": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "category": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "kind": { "type": "string", "enum": ["remote", "stdio"] },
+    "tier": { "type": "string", "maxLength": 40 },
+    "registryName": { "type": "string", "maxLength": 200 },
+    "endpointUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "manifestUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "packageSpec": { "type": "string", "pattern": "^(?:npm:(?:@[^/\\s]+/[^@\\s]+|[^@/\\s][^@\\s]*)(?:@[^\\s]+)?|pypi:[^@\\s]+(?:@[^\\s]+)?|oci:[^\\s]+)$" },
+    "launch": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bin": { "type": "string" },
+        "args": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "sourceUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "repoUrl": { "type": ["string", "null"], "format": "uri", "pattern": "^https://" },
+    "safeCallAllowlist": { "type": "array", "items": { "type": "string" } },
+    "enrichment": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "stars": { "type": "number" },
+        "downloads": {
+          "type": "object",
+          "properties": {
+            "source": { "type": "string" },
+            "lastMonth": { "type": "number" }
+          }
+        }
+      }
+    }
+  }
+}

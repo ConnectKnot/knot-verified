@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sentry",
+  "surface": "mcp",
+  "name": "Sentry",
+  "author": "getsentry (GitHub)",
+  "registryName": "io.github.getsentry/sentry-mcp",
+  "tier": "anchor",
+  "category": "Observability and infra",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.sentry.dev/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.getsentry%2Fsentry-mcp/versions/latest",
+  "repoUrl": "https://github.com/getsentry/sentry-mcp",
+  "enrichment": {
+    "stars": 949,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 446163
+    }
+  }
+}

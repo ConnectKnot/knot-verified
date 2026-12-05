@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bezen-reader",
+  "surface": "agentic_web",
+  "name": "BEZEN Reader",
+  "author": "Zion Cohen",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://bezen-reader.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://bezen-reader.netlify.app/"
+}

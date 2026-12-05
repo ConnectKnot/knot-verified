@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "speciate",
+  "surface": "agentic_web",
+  "name": "Speciate",
+  "author": "machmoon.github.io",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://machmoon.github.io/speciate/agent-manifest.json",
+  "sourceUrl": "https://machmoon.github.io/speciate/"
+}

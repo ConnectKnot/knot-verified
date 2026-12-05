@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "perplexity",
+  "surface": "mcp",
+  "name": "Perplexity",
+  "author": "perplexity.ai",
+  "registryName": "ai.perplexity/mcp-server",
+  "tier": "anchor",
+  "category": "Search and web",
+  "kind": "stdio",
+  "packageSpec": "npm:@perplexity-ai/mcp-server",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.perplexity%2Fmcp-server/versions/latest",
+  "enrichment": {
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 60606
+    }
+  }
+}

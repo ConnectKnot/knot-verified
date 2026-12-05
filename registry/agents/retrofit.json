@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "retrofit",
+  "surface": "agentic_web",
+  "name": "Retrofit",
+  "author": "juan294",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://retrofit.thecreativetoken.com/agent-manifest.json",
+  "sourceUrl": "https://retrofit.thecreativetoken.com/"
+}

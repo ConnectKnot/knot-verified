@@ -1,0 +1,27 @@
+{
+  "name": "@connectknot/verified",
+  "version": "1.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "knot-verified-probe": "./src/runner/cli.ts",
+    "knot-verified-probe-target": "./src/runner/probe-target-cli.ts"
+  },
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:site": "tsx src/site/cli.ts",
+    "probe-target": "tsx src/runner/probe-target-cli.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

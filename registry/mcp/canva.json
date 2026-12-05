@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "canva",
+  "surface": "mcp",
+  "name": "Canva",
+  "author": "mcp.canva.com",
+  "registryName": "com.canva.mcp/mcp",
+  "tier": "anchor",
+  "category": "Design and media",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.canva.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.canva.mcp%2Fmcp/versions/latest"
+}

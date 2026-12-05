@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "deepwiki",
+  "surface": "mcp",
+  "name": "DeepWiki",
+  "author": "Devin (Cognition)",
+  "tier": "checkable",
+  "category": "Docs and knowledge",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.deepwiki.com/mcp",
+  "sourceUrl": "https://docs.devin.ai/work-with-devin/deepwiki-mcp"
+}

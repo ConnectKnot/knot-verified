@@ -1,0 +1,116 @@
+name: Proof-of-Probe PR Verification
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "registry/**"
+      - "packages/probe/**"
+      - "schema/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  verify-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install @connectknot/verified dependencies
+        working-directory: packages/probe
+        run: npm install --no-audit --no-fund
+
+      - name: Run @connectknot/verified typecheck and unit suite
+        run: |
+          npm run typecheck
+          npm test
+
+      - name: Inspect PR files and validate registry schema
+        id: inspect
+        shell: bash
+        run: |
+          BASE_REF="origin/${GITHUB_BASE_REF:-main}"
+          CHANGED=$(git diff --name-only "$BASE_REF"...HEAD)
+          REG_FILES=$(echo "$CHANGED" | grep -E '^registry/(mcp|agents)/[^/]+\.json$' || true)
+          NON_REG=$(echo "$CHANGED" | grep -vE '^registry/' || true)
+          COUNT=$(echo "$REG_FILES" | sed '/^$/d' | wc -l | tr -d ' ')
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
+          if [ "$COUNT" -gt 1 ] && [ "${GITHUB_ACTOR:-}" != "JustinRWong" ]; then
+            echo "Each self-serve submission PR may add or update only 1 registry target file (found $COUNT)." >&2
+            exit 1
+          fi
+
+          if [ "$COUNT" -ge 1 ] && [ -n "$NON_REG" ] && [ "${GITHUB_ACTOR:-}" != "JustinRWong" ]; then
+            echo "Registry submission PRs may only modify files inside registry/." >&2
+            exit 1
+          fi
+
+          if [ "$COUNT" -ge 1 ]; then
+            TARGET=$(echo "$REG_FILES" | head -n 1)
+            echo "target=$TARGET" >> "$GITHUB_OUTPUT"
+          fi
+
+          node scripts/build-registry-index.mjs
+
+      - name: Run live deterministic probe on submitted target
+        if: steps.inspect.outputs.target != ''
+        id: probe
+        working-directory: packages/probe
+        run: |
+          npx tsx src/runner/probe-target-cli.ts \
+            "$GITHUB_WORKSPACE/${{ steps.inspect.outputs.target }}" \
+            --fail-on-dead \
+            --skip-stdio-docker \
+            --markdown-out /tmp/probe-report.md
+          cat /tmp/probe-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment Proof-of-Probe transcript on PR
+        if: always() && steps.inspect.outputs.target != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const marker = "<!-- knot-verified-proof-of-probe -->";
+            let body = marker + "\n";
+            if (fs.existsSync("/tmp/probe-report.md")) {
+              body += fs.readFileSync("/tmp/probe-report.md", "utf8");
+            } else {
+              body += "Proof-of-Probe check failed before generating a report. Check workflow logs for schema or reachability details.";
+            }
+            try {
+              const { data: comments } = await github.rest.issues.listComments({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+              });
+              const existing = comments.find((c) => c.body && c.body.includes(marker));
+              if (existing) {
+                await github.rest.issues.updateComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: existing.id,
+                  body,
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: context.issue.number,
+                  body,
+                });
+              }
+            } catch (err) {
+              core.warning("Skipping PR comment (fork PR token may be read-only; see Step Summary): " + err.message);
+            }

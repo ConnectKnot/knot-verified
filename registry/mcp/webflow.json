@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "webflow",
+  "surface": "mcp",
+  "name": "Webflow",
+  "author": "webflow.com",
+  "registryName": "com.webflow/mcp",
+  "tier": "anchor",
+  "category": "Design and media",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.webflow.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.webflow%2Fmcp/versions/latest",
+  "repoUrl": "https://github.com/webflow/mcp-server",
+  "enrichment": {
+    "stars": 140
+  }
+}

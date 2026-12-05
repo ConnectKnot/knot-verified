@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "trustdesk",
+  "surface": "agentic_web",
+  "name": "TrustDesk",
+  "author": "Indra Dwi Junianto",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ghea12.github.io/trustdesk/agent-manifest.json",
+  "sourceUrl": "https://ghea12.github.io/trustdesk/"
+}

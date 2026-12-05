@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "three-numbers",
+  "surface": "agentic_web",
+  "name": "Three Numbers",
+  "author": "matter-x-",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ledenti.github.io/trois-nombres/agent-manifest.json",
+  "sourceUrl": "https://ledenti.github.io/trois-nombres/"
+}

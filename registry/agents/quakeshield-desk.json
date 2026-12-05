@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "quakeshield-desk",
+  "surface": "agentic_web",
+  "name": "QuakeShield Desk",
+  "author": "@ngominhtam1998",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ngominhtam1998.github.io/quakeshield-desk/agent-manifest.json",
+  "sourceUrl": "https://ngominhtam1998.github.io/quakeshield-desk/"
+}

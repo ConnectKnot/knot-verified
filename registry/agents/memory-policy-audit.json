@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "memory-policy-audit",
+  "surface": "agentic_web",
+  "name": "Memory Policy Audit",
+  "author": "skybleak333.github.io",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://skybleak333.github.io/memory-policy-audit/agents/agent-manifest.json",
+  "sourceUrl": "https://skybleak333.github.io/memory-policy-audit/agents/"
+}

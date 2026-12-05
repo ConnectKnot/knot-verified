@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "airtable",
+  "surface": "mcp",
+  "name": "Airtable",
+  "author": "airtable.com",
+  "registryName": "com.airtable/mcp",
+  "tier": "anchor",
+  "category": "Productivity",
+  "kind": "remote",
+  "endpointUrl": "https://mcp.airtable.com/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.airtable%2Fmcp/versions/latest"
+}

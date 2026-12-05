@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "filesystem-reference",
+  "surface": "mcp",
+  "name": "Filesystem (reference)",
+  "author": "MCP steering group",
+  "tier": "checkable",
+  "category": "Reference servers",
+  "kind": "stdio",
+  "packageSpec": "npm:@modelcontextprotocol/server-filesystem",
+  "launch": {
+    "args": [
+      "/tmp"
+    ]
+  },
+  "sourceUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "repoUrl": "https://github.com/modelcontextprotocol/servers",
+  "enrichment": {
+    "stars": 91652,
+    "downloads": {
+      "source": "npm",
+      "lastMonth": 2385980
+    }
+  }
+}

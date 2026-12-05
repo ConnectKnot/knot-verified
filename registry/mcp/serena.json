@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "serena",
+  "surface": "mcp",
+  "name": "Serena",
+  "author": "oraios (GitHub)",
+  "registryName": "io.github.oraios/serena",
+  "tier": "checkable",
+  "category": "Developer tools",
+  "kind": "stdio",
+  "packageSpec": "pypi:serena-agent",
+  "launch": {
+    "bin": "serena",
+    "args": [
+      "start-mcp-server"
+    ]
+  },
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.oraios%2Fserena/versions/latest",
+  "repoUrl": "https://github.com/oraios/serena",
+  "enrichment": {
+    "stars": 30825,
+    "downloads": {
+      "source": "pypi",
+      "lastMonth": 147731
+    }
+  }
+}

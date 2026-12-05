@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-customs",
+  "surface": "agentic_web",
+  "name": "Agent Customs",
+  "author": "Monty Bagati",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://montbaga.github.io/agent-customs/agent-manifest.json",
+  "sourceUrl": "https://montbaga.github.io/agent-customs/"
+}

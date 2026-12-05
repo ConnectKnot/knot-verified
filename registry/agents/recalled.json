@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "recalled",
+  "surface": "agentic_web",
+  "name": "Recalled?",
+  "author": "Chen931222",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://chen931222.github.io/recalled/agent-manifest.json",
+  "sourceUrl": "https://chen931222.github.io/recalled/"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "microsoft-learn",
+  "surface": "mcp",
+  "name": "Microsoft Learn",
+  "author": "microsoft.com",
+  "registryName": "com.microsoft/microsoft-learn-mcp",
+  "tier": "checkable",
+  "category": "Docs and knowledge",
+  "kind": "remote",
+  "endpointUrl": "https://learn.microsoft.com/api/mcp",
+  "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/com.microsoft%2Fmicrosoft-learn-mcp/versions/latest",
+  "repoUrl": "https://github.com/MicrosoftDocs/mcp",
+  "enrichment": {
+    "stars": 1957
+  }
+}

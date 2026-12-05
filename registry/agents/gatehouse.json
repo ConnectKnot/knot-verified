@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "gatehouse",
+  "surface": "agentic_web",
+  "name": "Gatehouse",
+  "author": "Zuhair Halawa",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://zuhairhalawa.github.io/gatehouse/agent-manifest.json",
+  "sourceUrl": "https://zuhairhalawa.github.io/gatehouse/"
+}
