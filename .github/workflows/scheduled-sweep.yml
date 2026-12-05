@@ -58,17 +58,21 @@ jobs:
           VERIFIED_REGION: github-actions-us
           VERIFIED_CONCURRENCY: "6"
           VERIFIED_SPOOL_DIR: /tmp/verified-spool
+          INPUT_KIND: ${{ inputs.kind }}
+          INPUT_ONLY: ${{ inputs.only }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
           set +e
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            KIND="${{ inputs.kind || 'full' }}"
-          elif [ "${{ github.event.schedule }}" = "45 4 * * *" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            KIND="${INPUT_KIND:-full}"
+          elif [ "$EVENT_SCHEDULE" = "45 4 * * *" ]; then
             KIND="full"
           else
             KIND="l0"
           fi
           ARGS=(--kind "$KIND")
-          ONLY="${{ inputs.only || '' }}"
+          ONLY="${INPUT_ONLY:-}"
           if [ -n "$ONLY" ]; then
             ARGS+=(--only "$ONLY")
           fi

@@ -1,0 +1,122 @@
+name: Sync Upstream Agentic Web Directory
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  discover-upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install @connectknot/verified dependencies
+        working-directory: packages/probe
+        run: npm install --no-audit --no-fund
+
+      - name: Discover missing sites from cognizant-ai-labs/agentic-web
+        id: discover
+        run: |
+          rm -rf /tmp/discovered-agents
+          mkdir -p /tmp/discovered-agents
+          node scripts/sync-upstream-agentic-web.mjs --write-dir /tmp/discovered-agents
+          COUNT=$(find /tmp/discovered-agents -maxdepth 1 -name '*.json' | wc -l | tr -d ' ')
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$COUNT" = "0" ]; then
+            echo "### Upstream Sync: 0 new sites" >> "$GITHUB_STEP_SUMMARY"
+            echo "All sites in \`cognizant-ai-labs/agentic-web/docs/agentic_websites.md\` are already tracked in \`registry/agents/\`." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### Upstream Sync: discovered $COUNT new site(s)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Probe discovered sites and open Proof-of-Probe PRs
+        if: steps.discover.outputs.count != '0'
+        env:
+          UPSTREAM_SYNC_TOKEN: ${{ secrets.UPSTREAM_SYNC_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set +e
+          TOKEN="${UPSTREAM_SYNC_TOKEN:-$GITHUB_TOKEN}"
+          export GH_TOKEN="$TOKEN"
+          git config user.name "knot-verified-bot"
+          git config user.email "bot@connectknot.com"
+
+          OPEN_PRS=$(gh pr list --repo "$REPO" --state open --json number,headRefName,title || echo "[]")
+
+          for FILE in /tmp/discovered-agents/*.json; do
+            [ -f "$FILE" ] || continue
+            SLUG=$(basename "$FILE" .json)
+            NAME=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).name)' "$FILE")
+            SOURCE_URL=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).sourceUrl)' "$FILE")
+            MANIFEST_URL=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).manifestUrl)' "$FILE")
+            CATEGORY=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).category)' "$FILE")
+
+            BRANCH="upstream/$SLUG"
+            git checkout -B "$BRANCH" origin/main
+            cp "$FILE" "registry/agents/$SLUG.json"
+            node scripts/build-registry-index.mjs
+            git checkout -- registry/index.json
+            git add "registry/agents/$SLUG.json"
+            git commit -m "feat(registry): add $NAME from upstream agentic_websites.md"
+            git push -f origin "$BRANCH"
+
+            REPORT="/tmp/probe-${SLUG}.md"
+            (cd packages/probe && npx tsx src/runner/probe-target-cli.ts "$GITHUB_WORKSPACE/registry/agents/${SLUG}.json" --markdown-out "$REPORT")
+            PROBE_EXIT=$?
+            if [ -f "$REPORT" ]; then
+              cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+            fi
+
+            EXISTING_PR=$(printf '%s' "$OPEN_PRS" | node -e 'const fs=require("fs");const prs=JSON.parse(fs.readFileSync(0,"utf8"));const s=process.argv[1];const hit=prs.find(p=>p.headRefName==="upstream/"+s||p.headRefName==="submit/"+s||String(p.title||"").includes("("+s+")"));console.log(hit?hit.number:"");' "$SLUG")
+            PR_NUM="$EXISTING_PR"
+            if [ -z "$PR_NUM" ]; then
+              BODY=$(node -e 'const [name,slug,sourceUrl,manifestUrl,category,probeExit]=process.argv.slice(1);console.log([
+                `Adds **${name}** (\`${slug}\`) to the Knot Verified Open Agentic Web observatory via upstream directory discovery.`,
+                "",
+                "- Upstream source: https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
+                `- Site URL: ${sourceUrl}`,
+                `- Manifest URL: ${manifestUrl}`,
+                `- Category: ${category}`,
+                "",
+                `Automated \`Proof-of-Probe\` CI verifies live \`W0\` to \`W2\` conformance and browser CORS headers before merge (exit=${probeExit}).`,
+              ].join("\n"));' "$NAME" "$SLUG" "$SOURCE_URL" "$MANIFEST_URL" "$CATEGORY" "$PROBE_EXIT")
+              PR_OUT=$(gh pr create --repo "$REPO" --head "$BRANCH" --base main --title "Add ${NAME} (${SLUG}) from upstream agentic_websites.md" --body "$BODY" 2>&1)
+              CREATE_EXIT=$?
+              if [ "$CREATE_EXIT" -eq 0 ]; then
+                PR_NUM=$(printf '%s' "$PR_OUT" | grep -oE '[0-9]+$' | head -n 1)
+                echo "Opened PR #${PR_NUM} for ${SLUG}" >> "$GITHUB_STEP_SUMMARY"
+              else
+                COMPARE_URL="https://github.com/${REPO}/compare/main...${BRANCH}?expand=1"
+                echo "::warning::Could not auto-create PR for ${SLUG} (org Actions PR permission restricted or policy block): ${PR_OUT}. Branch pushed: ${COMPARE_URL}"
+                echo "- Pushed branch \`${BRANCH}\` for **${NAME}**: [Open PR manually](${COMPARE_URL})" >> "$GITHUB_STEP_SUMMARY"
+              fi
+            fi
+
+            if [ -n "$PR_NUM" ] && [ -f "$REPORT" ]; then
+              MARKER="<!-- knot-verified-proof-of-probe -->"
+              COMMENT_BODY=$(printf '%s\n%s' "$MARKER" "$(cat "$REPORT")")
+              COMMENT_ID=$(gh api "repos/${REPO}/issues/${PR_NUM}/comments" --jq ".[] | select(.body | contains(\"${MARKER}\")) | .id" 2>/dev/null | head -n 1)
+              if [ -n "$COMMENT_ID" ]; then
+                gh api -X PATCH "repos/${REPO}/issues/comments/${COMMENT_ID}" -f body="$COMMENT_BODY" >/dev/null || true
+              else
+                gh pr comment "$PR_NUM" --repo "$REPO" --body "$COMMENT_BODY" >/dev/null || true
+              fi
+            fi
+
+            git checkout main
+          done

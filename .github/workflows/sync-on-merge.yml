@@ -41,6 +41,19 @@ jobs:
             echo "Skipping remote sync (KNOT_API_URL or VERIFIED_INGEST_TOKEN secret not set)."
             exit 0
           fi
+          EXPECTED_COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("registry/index.json","utf8")).targets.length)')
+          RAW_URL="https://raw.githubusercontent.com/ConnectKnot/knot-verified/main/registry/index.json"
+          echo "Waiting for raw.githubusercontent.com CDN to serve $EXPECTED_COUNT targets..."
+          for i in $(seq 1 22); do
+            REMOTE_COUNT=$(curl -fsS "$RAW_URL" | node -e 'const fs=require("fs");try{const d=JSON.parse(fs.readFileSync(0,"utf8"));console.log(Array.isArray(d.targets)?d.targets.length:0)}catch{console.log(0)}' || echo 0)
+            echo "Poll $i/22: remote=$REMOTE_COUNT expected=$EXPECTED_COUNT"
+            if [ "$REMOTE_COUNT" = "$EXPECTED_COUNT" ]; then
+              break
+            fi
+            if [ "$i" -lt 22 ]; then
+              sleep 15
+            fi
+          done
           curl -fsS -X POST "${KNOT_API_URL%/}/api/verified/sync-registry" \
             -H "Authorization: Bearer ${VERIFIED_INGEST_TOKEN}" \
             -H "Content-Type: application/json"
