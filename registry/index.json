@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T04:43:15.496Z",
+  "generatedAt": "2026-12-05T07:38:58.460Z",
   "targets": [
     {
       "slug": "aegisweave",
@@ -1348,6 +1348,18 @@
       "kind": "remote",
       "manifestUrl": "https://chen931222.github.io/recalled/agent-manifest.json",
       "sourceUrl": "https://chen931222.github.io/recalled/"
+    },
+    {
+      "slug": "resilient-open-web-concierge",
+      "surface": "agentic_web",
+      "name": "Resilient Open Web Concierge",
+      "author": "ConnectKnot",
+      "tier": "agentic-web",
+      "category": "Trust and security",
+      "kind": "remote",
+      "manifestUrl": "https://knot-verified-concierge.pages.dev/agent-manifest.json",
+      "sourceUrl": "https://knot-verified-concierge.pages.dev/",
+      "repoUrl": "https://github.com/ConnectKnot/knot-verified/tree/main/examples/resilient-concierge"
     },
     {
       "slug": "retrofit",
