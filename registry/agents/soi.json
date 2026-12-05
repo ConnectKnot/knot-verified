@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "soi",
+  "surface": "agentic_web",
+  "name": "Soi",
+  "author": "duongnq2798",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://soi-light-table.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://soi-light-table.pages.dev/",
+  "repoUrl": "https://github.com/duongnq2798/soi-light-table"
+}
