@@ -27,7 +27,7 @@ Great tools in the Open Agentic Web ecosystem such as [Pinned](https://kaushik-s
 | Hidden-frame bridge reachability (`X-Frame-Options` / `CSP` headers) | Not covered | Probed live (`W2.bridge_reachable`) |
 | Wire & runtime policy posture hash + 30-day drift timeline | Static files only | Continuous `policyHash` & `check_policy_drift` MCP tool |
 | Dual-vantage diff (Datacenter probe vs. visitor's own browser tab) | Not covered | One click on every target page + `/verified/submit` |
-| Unified coverage across MCP servers & Open Agentic Websites | Open Agentic Web only | Both surfaces (`51` MCP + `81` Agentic Web = `132` targets) |
+| Unified coverage across MCP servers & Open Agentic Websites | Open Agentic Web only | Both surfaces (`52` MCP + `83` Agentic Web = `135` targets, auto-synced daily) |
 
 ---
 
@@ -69,7 +69,7 @@ Import our zero-dependency CORS-enabled ES module or drop in the Web Component b
 | `registry/index.json` | Validated deterministic index consumed by `connectknot.com/verified` |
 | `packages/probe/` | Standalone Apache-2.0 `@connectknot/verified` probe, `W0-W2` / `L0-L2` / `B0` checks, `policy-drift`, `AgentFacts` emitter and static site generator |
 | `examples/resilient-concierge/` | Second-origin Open Agentic Website (`knot-verified-concierge.pages.dev`) using `preflight.js` and cross-origin agent composition |
-| `.github/workflows/` | Automated Proof-of-Probe CI (`verify-pr.yml`), post-merge sync (`sync-on-merge.yml`) and self-serve dispute re-probes (`reprobe-dispute.yml`) |
+| `.github/workflows/` | Automated Proof-of-Probe CI (`verify-pr.yml`), daily upstream directory discovery (`sync-upstream-directory.yml`), post-merge sync (`sync-on-merge.yml`) and dispute re-probes (`reprobe-dispute.yml`) |
 
 ---
 

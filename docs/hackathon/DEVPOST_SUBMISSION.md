@@ -4,7 +4,7 @@
 **Knot Verified: Agentic Uptime & Wire-Policy Observatory for the Open Agentic Web**
 
 ## Elevator Pitch (<= 200 chars)
-Downdetector meets SSL Labs for agentic traffic: continuous wire probing, browser CORS and policy-drift tracking across 132+ MCP servers and Open Agentic Websites via self-serve PRs.
+Downdetector meets SSL Labs for agentic traffic: continuous wire probing, browser CORS and policy-drift tracking across 135 MCP servers and Open Agentic Websites via self-serve PRs.
 
 ---
 
@@ -30,8 +30,9 @@ On the human web, monitoring only asks whether a server returns `HTTP 200`. On t
   - Any visitor or judge can run instant CORS, blocker, comparison, and drift queries directly on `/verified/` and `/verified/agents` with zero API key, or connect Mozilla Otari / OpenRouter / BYOK to drive the 3-agent HOCON network (`verified_concierge`, `protocol_diagnostician`, `registry_composer`) backed by our CORS-open `/api/verified/mcp` server (`search_verified`, `get_verified_target`, `check_target_drift`, `check_policy_drift`, `compare_verified_targets`).
 - **Drop-In Community Circuit Breaker (`/verified/preflight.js`):**
   - A 1-import CORS-enabled ESM module (`preflightPeer()`) and `<knot-verified-status>` Web Component that any Open Agentic Website can embed to gate peer calls on live verdict, CORS readiness, `closed` peer policy, and pinned `policyHash`.
-- **Self-Serve PR Commons (`Proof-of-Probe` CI) & Strict Neutrality:**
+- **Self-Serve PR Commons (`Proof-of-Probe` CI), Automated Upstream Sync, & Strict Neutrality:**
   - Zero product upsells, zero numeric composite scores, zero LLM judges, and zero popularity ranking; Knot's own MCP server (`knot`) is marked `unverifiable (auth_required)` by the exact same rules.
+  - A daily GitHub Actions sync engine (`sync-upstream-directory.yml`) also parses Cognizant's `docs/agentic_websites.md` so newly added sites are probed automatically via Proof-of-Probe PRs.
 
 ---
 
@@ -52,8 +53,8 @@ We built Knot Verified to complement static manifest pinners and directory crawl
 - Clean editorial paper-and-ink UI with zero product upsell CTAs, clickable Downdetector incident chips, honest run-history heartbeat ticks (`n=runs`), keyboard-accessible `ⓘ` tooltips, accessible SVG badges with date and word verdict, zero-key instant queries alongside Otari/BYOK chat, and a 2-click self-serve PR workbench.
 
 ### Potential Impact
-- **Bootstrapped Coverage + Real Ecosystem Findings:** Seeded with 51 MCP servers (30 major vendor anchors + 20 keyless tools and official reference servers from `registry.modelcontextprotocol.io/v0` + Knot's own server) and 81 Open Agentic Websites (`132` total). Live sweeps immediately surfaced 6 degraded or HTTP-402 dead Open Agentic Websites, 2 MCP servers failing negative schema fuzzing (`L2.bad_input`), and 36 of 132 targets blocking browser CORS preflights.
-- **Shared Community Building Blocks:** Apache-2.0 probe CLI, GitHub Actions `Proof-of-Probe` workflow, CORS-open MCP server, NANDA `AgentFacts` receipts, and zero-dependency `/verified/preflight.js` circuit breaker.
+- **Bootstrapped Coverage + Real Ecosystem Findings:** Seeded with 52 MCP servers (30 major vendor anchors + 20 keyless tools and official reference servers from `registry.modelcontextprotocol.io/v0`, Knot's own server, and `knot-verified-mcp`) and all 83 Open Agentic Websites (`135` total). Live sweeps immediately surfaced 4 degraded Open Agentic Websites (`W1/W2`), 2 HTTP-402 dead sites, 2 MCP servers failing negative schema fuzzing (`L2.bad_input`), 3 open peer delegation policies, and 15 remote targets explicitly blocking browser CORS preflights (`99` of `135` allow browser CORS; `21` are `stdio`).
+- **Shared Community Building Blocks:** Apache-2.0 probe CLI, GitHub Actions `Proof-of-Probe` & upstream auto-sync workflows, CORS-open MCP server, NANDA `AgentFacts` receipts, and zero-dependency `/verified/preflight.js` circuit breaker.
 
 ---
 
@@ -67,7 +68,7 @@ TypeScript, Node.js, Open Agentic Web MVP 0.3 Runtime, Neuro SAN HOCON, Mozilla 
 - Live Browser Tester & PR Builder: `https://connectknot.com/verified/submit`
 - Drop-in Preflight ESM Helper: `https://connectknot.com/verified/preflight.js`
 - Open-Source Repository: `https://github.com/ConnectKnot/knot-verified`
-- Proof-of-Probe Self-Serve PRs: `https://github.com/ConnectKnot/knot-verified/pull/1` (merged) and `https://github.com/ConnectKnot/knot-verified/pull/2` (open)
-- Upstream `cognizant-ai-labs/agentic-web` PR: `https://github.com/cognizant-ai-labs/agentic-web/pull/150`
+- Proof-of-Probe Self-Serve PRs (all verified & merged): `#1` (`https://github.com/ConnectKnot/knot-verified/pull/1`), `#2` (`https://github.com/ConnectKnot/knot-verified/pull/2`), `#3` (`https://github.com/ConnectKnot/knot-verified/pull/3`), and `#4` (`https://github.com/ConnectKnot/knot-verified/pull/4`)
+- Upstream `cognizant-ai-labs/agentic-web` PR (merged `d1a93f3`): `https://github.com/cognizant-ai-labs/agentic-web/pull/150`
 - Second-Origin Partner Demo: `https://knot-verified-concierge.pages.dev`
 - Demo Video: `<YOUTUBE_URL>`
