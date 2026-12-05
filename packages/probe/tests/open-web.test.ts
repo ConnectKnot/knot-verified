@@ -30,6 +30,7 @@ function makeAgenticHandler(opts: {
   blockBridgeFrame?: boolean;
   badFrontMan?: boolean;
   dropLinksJson?: boolean;
+  withLinkSlot?: boolean;
 } = {}) {
   return (req: http.IncomingMessage, res: http.ServerResponse) => {
     const u = req.url ?? "/";
@@ -51,7 +52,8 @@ function makeAgenticHandler(opts: {
         ...(opts.dropNetworkCors ? {} : { "access-control-allow-origin": "*" }),
       });
       res.end(JSON.stringify({
-        tools: [{ name: opts.badFrontMan ? "other_agent" : "front", instructions: "Greet", tools: [] }],
+        ...(opts.withLinkSlot ? { link_slots: { chosen_agent: {} } } : {}),
+        tools: [{ name: opts.badFrontMan ? "other_agent" : "front", instructions: "Greet", tools: opts.withLinkSlot ? ["chosen_agent"] : [] }],
       }));
       return;
     }
@@ -97,6 +99,18 @@ test("agentic_web probe treats 404 links.json as optional skipped check when no 
   assert.equal(run.verdict?.reason, "all_passed");
   const linksCheck = run.checks.find((c) => c.id === "W1.links_json");
   assert.equal(linksCheck?.status, "skipped");
+});
+
+test("agentic_web probe recognizes top-level link_slots references in .network.json", async () => {
+  const base = await startFixture(makeAgenticHandler({ withLinkSlot: true }));
+  const run = await runProbe(
+    { slug: "slot-agent", surface: "agentic_web", kind: "remote", manifestUrl: `${base}/agent-manifest.json` },
+    { control: async () => true, net: { allowHttp: true, allowAddress: () => true } },
+  );
+  assert.equal(run.verdict?.verdict, "alive", JSON.stringify(run.checks));
+  assert.equal(run.verdict?.reason, "all_passed");
+  const netCheck = run.checks.find((c) => c.id === "W1.network_resolved");
+  assert.equal(netCheck?.status, "pass");
 });
 
 test("agentic_web probe catches missing CORS on .network.json as w0_failed", async () => {

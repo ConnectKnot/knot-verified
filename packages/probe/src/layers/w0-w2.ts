@@ -277,6 +277,13 @@ export async function runW1W2(
       const names = new Set(tools.filter((t): t is Record<string, unknown> => !!t && typeof t === "object" && nonEmpty(t.name)).map((t) => String(t.name)));
       if (nonEmpty(net0.front_man) && !names.has(String(net0.front_man))) netProblems.push(`front_man ${String(net0.front_man)} not found in tools`);
       const slotMap = nonEmpty(net0.name) && linksNetworks && typeof linksNetworks[String(net0.name)] === "object" ? linksNetworks[String(net0.name)] : {};
+      const rawLinkSlots = netRes.json.link_slots;
+      const rawLinks = netRes.json.links;
+      const declaredSlots = new Set<string>([
+        ...Object.keys(slotMap ?? {}),
+        ...(rawLinkSlots && typeof rawLinkSlots === "object" && !Array.isArray(rawLinkSlots) ? Object.keys(rawLinkSlots as Record<string, unknown>) : []),
+        ...(rawLinks && typeof rawLinks === "object" && !Array.isArray(rawLinks) ? Object.keys(rawLinks as Record<string, unknown>) : []),
+      ]);
       const peerSet = new Set(allowedPeers.map((p) => String(p)));
       for (const t of tools as Record<string, unknown>[]) {
         if (!t || typeof t !== "object") continue;
@@ -293,7 +300,7 @@ export async function runW1W2(
               } catch {
                 netProblems.push(`${String(t.name)}: invalid peer URL ${dep}`);
               }
-            } else if (!names.has(dep) && !(dep in (slotMap ?? {}))) {
+            } else if (!names.has(dep) && !declaredSlots.has(dep)) {
               netProblems.push(`${String(t.name)}: unresolved tool reference ${dep}`);
             }
           } else if (dep && typeof dep === "object" && typeof (dep as { url?: unknown }).url === "string") {
