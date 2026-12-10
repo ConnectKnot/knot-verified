@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-phonebook",
+  "surface": "mcp",
+  "name": "Agent Phonebook",
+  "author": "banksyai.com",
+  "registryName": "io.github.banksythequantLab/agent-phonebook",
+  "tier": "checkable",
+  "category": "Directories and search",
+  "kind": "remote",
+  "endpointUrl": "https://directory.banksyai.com/mcp",
+  "sourceUrl": "https://directory.banksyai.com/",
+  "repoUrl": "https://github.com/banksythequantLab/agent-phonebook"
+}
