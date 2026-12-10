@@ -1100,15 +1100,14 @@ async function fetchCatalog() {
 }
 
 class BridgeActions {
-  static EVERY_SITE = ["*"];
-
   static registerActions(actions) {
     actions.register({
       name: "get_directory_state",
       description: "Read summary counts and methodology version of the Knot Verified open registry.",
       effect: "read",
       availability: "bridge",
-      callerOrigins: BridgeActions.EVERY_SITE,
+      // Inline literal so static Open Agentic Web crawlers (for example Rayo) detect public callers without running JS.
+      callerOrigins: ["*"],
       inputSchema: { type: "object", properties: {}, additionalProperties: false },
       execute: async () => {
         const cat = await fetchCatalog();
@@ -1126,7 +1125,7 @@ class BridgeActions {
       description: "Search Knot Verified measured MCP servers and Open Agentic Websites by surface, verdict, browser CORS readiness or query.",
       effect: "read",
       availability: "bridge",
-      callerOrigins: BridgeActions.EVERY_SITE,
+      callerOrigins: ["*"],
       inputSchema: {
         type: "object",
         additionalProperties: false,
@@ -1172,7 +1171,7 @@ class BridgeActions {
       description: "Read the latest measured checks, uptime, p95 latency and browser CORS facts for one target slug.",
       effect: "read",
       availability: "bridge",
-      callerOrigins: BridgeActions.EVERY_SITE,
+      callerOrigins: ["*"],
       inputSchema: {
         type: "object",
         additionalProperties: false,
@@ -1192,7 +1191,7 @@ class BridgeActions {
       description: "Inspect wire policy posture, active browser/contract blockers and 30-day policy drift for Open Agentic Websites or MCP servers.",
       effect: "read",
       availability: "bridge",
-      callerOrigins: BridgeActions.EVERY_SITE,
+      callerOrigins: ["*"],
       inputSchema: {
         type: "object",
         additionalProperties: false,

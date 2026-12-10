@@ -219,6 +219,9 @@ test("buildSite emits Open Agentic Web pages, AgentFacts receipts and valid mani
   for (const key of ["agents.html", "agents/atlas.html", "agents/atlas.json", "agents.json", "agents.csv", "submit.html", "report.html", "agentfacts/ctx.json", "agentfacts/atlas.json", "agent-manifest.json", "links.json", "knot_verified.hocon", "verified-page.js", "site-actions.js", "bridge/bridge-actions.js", "site.js"]) {
     assert.ok(files.has(key), `missing ${key}`);
   }
+  const bridgeJs = files.get("bridge/bridge-actions.js")!;
+  assert.match(bridgeJs, /callerOrigins:\s*\[\s*"\*"\s*\]/);
+  assert.equal((bridgeJs.match(/callerOrigins:\s*\[\s*"\*"\s*\]/g) ?? []).length, 4);
   const af = buildAgentFacts(agent, data.generatedAt);
   assert.equal(af.slug, "atlas");
   assert.match(af.evidenceSha256, /^[a-f0-9]{64}$/);
