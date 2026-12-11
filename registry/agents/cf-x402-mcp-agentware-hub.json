@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cf-x402-mcp-agentware-hub",
+  "surface": "agentic_web",
+  "name": "cf-x402-mcp Agentware Hub",
+  "author": "xgbtxy",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://cf-x402-mcp.yan8925298.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://cf-x402-mcp.yan8925298.workers.dev/agentic-web",
+  "repoUrl": "https://github.com/xgbtxy/cf-x402-mcp"
+}
