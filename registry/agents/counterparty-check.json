@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "counterparty-check",
+  "surface": "agentic_web",
+  "name": "Counterparty Check",
+  "author": "foxapis.com",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://foxapis.com/agentic/agent-manifest.json",
+  "sourceUrl": "https://foxapis.com/agentic/"
+}
