@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "eurostudy-mobility-agentic-navigator",
+  "surface": "agentic_web",
+  "name": "EuroStudy & Mobility Agentic Navigator",
+  "author": "luj704209-coder",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/agent-manifest.json",
+  "sourceUrl": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/",
+  "repoUrl": "https://github.com/luj704209-coder/eurostudy-oaw-navigator"
+}
