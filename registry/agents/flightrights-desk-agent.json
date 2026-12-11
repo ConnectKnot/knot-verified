@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "flightrights-desk-agent",
+  "surface": "agentic_web",
+  "name": "FlightRights Desk",
+  "author": "xianshishiyitouzhu-blip",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/agent-manifest.json",
+  "sourceUrl": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/",
+  "repoUrl": "https://github.com/xianshishiyitouzhu-blip/flight-rights-desk"
+}
