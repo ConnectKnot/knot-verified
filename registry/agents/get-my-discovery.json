@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "get-my-discovery",
+  "surface": "agentic_web",
+  "name": "Get My Discovery",
+  "author": "Banksy Ai",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://agent.28usc1782.com/agent-manifest.json",
+  "sourceUrl": "https://agent.28usc1782.com/"
+}
