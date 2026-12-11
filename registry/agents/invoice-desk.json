@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "invoice-desk",
+  "surface": "agentic_web",
+  "name": "Invoice Desk",
+  "author": "foxapis.com",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://foxapis.com/agentic-caller/agent-manifest.json",
+  "sourceUrl": "https://foxapis.com/agentic-caller/"
+}
