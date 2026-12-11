@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "little-oven-pizza-conveyor",
+  "surface": "agentic_web",
+  "name": "Little Oven Pizza (Conveyor)",
+  "author": "zisen niu",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://conveyor-pizza.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://conveyor-pizza.pages.dev/"
+}
