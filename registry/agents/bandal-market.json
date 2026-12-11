@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bandal-market",
+  "surface": "agentic_web",
+  "name": "Bandal Market",
+  "author": "Dylan Yun",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://piaryyoon-ux.github.io/bandal-market/agent-manifest.json",
+  "sourceUrl": "https://piaryyoon-ux.github.io/bandal-market/"
+}
