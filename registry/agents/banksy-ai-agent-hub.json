@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "banksy-ai-agent-hub",
+  "surface": "agentic_web",
+  "name": "Banksy AI Agent Hub",
+  "author": "Banksy Ai",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://agents.banksyai.com/agent-manifest.json",
+  "sourceUrl": "https://agents.banksyai.com/"
+}
