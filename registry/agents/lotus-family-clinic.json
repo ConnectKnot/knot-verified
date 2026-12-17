@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lotus-family-clinic",
+  "surface": "agentic_web",
+  "name": "Lotus Family Clinic",
+  "author": "yagna",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://d3o16d19ewibyc.cloudfront.net/agent-manifest.json",
+  "sourceUrl": "https://d3o16d19ewibyc.cloudfront.net/"
+}
