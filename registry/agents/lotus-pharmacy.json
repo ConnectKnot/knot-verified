@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lotus-pharmacy",
+  "surface": "agentic_web",
+  "name": "Lotus Pharmacy",
+  "author": "yagna",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://djwthd98lrnlp.cloudfront.net/agent-manifest.json",
+  "sourceUrl": "https://djwthd98lrnlp.cloudfront.net/"
+}
