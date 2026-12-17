@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "health-vietnam",
+  "surface": "mcp",
+  "name": "Health Vietnam",
+  "author": "healthvietnam",
+  "tier": "community",
+  "category": "Health and medical",
+  "kind": "remote",
+  "endpointUrl": "https://healthvietnam.com/mcp",
+  "sourceUrl": "https://healthvietnam.com/.well-known/mcp.json",
+  "repoUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "safeCallAllowlist": ["list_health_topics", "search_medical_guides"]
+}
