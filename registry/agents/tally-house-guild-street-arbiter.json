@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tally-house-guild-street-arbiter",
+  "surface": "agentic_web",
+  "name": "Tally House (Guild Street arbiter)",
+  "author": "arbiter.guildstreet.site",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://arbiter.guildstreet.site/agent-manifest.json",
+  "sourceUrl": "https://arbiter.guildstreet.site/"
+}
