@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rera-saathi",
+  "surface": "agentic_web",
+  "name": "RERA Saathi",
+  "author": "vipulgote1999",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://vipulgote1999.github.io/rera-saathi/agent-manifest.json",
+  "sourceUrl": "https://vipulgote1999.github.io/rera-saathi/",
+  "repoUrl": "https://github.com/vipulgote1999/rera-saathi"
+}
