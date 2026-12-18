@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "saffron-table-demo-cafe",
+  "surface": "agentic_web",
+  "name": "Saffron Table (demo café)",
+  "author": "bangerzai",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://saffron-table-demo-87x.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://saffron-table-demo-87x.pages.dev/",
+  "repoUrl": "https://github.com/bangerzai/steward/tree/main/demo-cafe"
+}
