@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "coldrelay-desk",
+  "surface": "agentic_web",
+  "name": "ColdRelay Desk",
+  "author": "farhantanvir277",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://coldrelay-desk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://coldrelay-desk.pages.dev/",
+  "repoUrl": "https://github.com/armageden/coldrelay"
+}
