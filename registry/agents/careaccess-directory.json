@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "careaccess-directory",
+  "surface": "agentic_web",
+  "name": "CareAccess Directory",
+  "author": "zzc13771199230-ai",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://careaccess-directory.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://careaccess-directory.vercel.app/",
+  "repoUrl": "https://github.com/zzc13771199230-ai/carerelay"
+}
