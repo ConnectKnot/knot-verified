@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "owed",
+  "surface": "agentic_web",
+  "name": "Owed",
+  "author": "Anhad23mahajan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://owed-desk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://owed-desk.pages.dev/"
+}
