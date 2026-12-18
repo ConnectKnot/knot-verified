@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "out-of-how-many",
+  "surface": "agentic_web",
+  "name": "Out of How Many?",
+  "author": "0Smallcat0",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://outofhowmany.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://outofhowmany.pages.dev/",
+  "repoUrl": "https://github.com/0Smallcat0/out-of-how-many"
+}
