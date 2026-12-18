@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "demo-lender-fictional",
+  "surface": "agentic_web",
+  "name": "Demo Lender (Fictional)",
+  "author": "NanaWhan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://demo-lender-oaw.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://demo-lender-oaw.vercel.app/",
+  "repoUrl": "https://github.com/NanaWhan/momo-proof"
+}
