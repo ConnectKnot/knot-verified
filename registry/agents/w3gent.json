@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "w3gent",
+  "surface": "agentic_web",
+  "name": "W3GENT",
+  "author": "W3GENT",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://w3gent.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://w3gent.vercel.app/",
+  "repoUrl": "https://github.com/ShaikSameerAhamad/W3GENT"
+}
