@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "power-corner-demo",
+  "surface": "agentic_web",
+  "name": "Power Corner (demo)",
+  "author": "Michail",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://power-corner.mddatatools.com/agent-manifest.json",
+  "sourceUrl": "https://power-corner.mddatatools.com/",
+  "repoUrl": "https://github.com/kolesnichenko575-boop/power-corner-demo"
+}
