@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "replication-desk",
+  "surface": "agentic_web",
+  "name": "Replication Desk",
+  "author": "Pankaj Kumar",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://replication-desk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://replication-desk.pages.dev/",
+  "repoUrl": "https://github.com/pankajlp/replication-desk"
+}
