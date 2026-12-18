@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lease-law-desk",
+  "surface": "agentic_web",
+  "name": "Lease Law Desk",
+  "author": "lease-law-desk.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lease-law-desk.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://lease-law-desk.pages.dev/"
+}
