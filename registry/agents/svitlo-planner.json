@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "svitlo-planner",
+  "surface": "agentic_web",
+  "name": "Svitlo Planner",
+  "author": "Michail",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/agent-manifest.json",
+  "sourceUrl": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
+  "repoUrl": "https://github.com/kolesnichenko575-boop/svitlo-planner"
+}
