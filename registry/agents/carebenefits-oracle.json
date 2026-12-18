@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "carebenefits-oracle",
+  "surface": "agentic_web",
+  "name": "CareBenefits Oracle",
+  "author": "zzc13771199230-ai",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://carebenefits-oracle.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://carebenefits-oracle.vercel.app/",
+  "repoUrl": "https://github.com/zzc13771199230-ai/carerelay"
+}
