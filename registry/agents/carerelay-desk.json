@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "carerelay-desk",
+  "surface": "agentic_web",
+  "name": "CareRelay Desk",
+  "author": "zzc13771199230-ai",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://carerelay-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://carerelay-desk.vercel.app/",
+  "repoUrl": "https://github.com/zzc13771199230-ai/carerelay"
+}
