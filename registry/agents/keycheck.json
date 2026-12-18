@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "keycheck",
+  "surface": "agentic_web",
+  "name": "KeyCheck",
+  "author": "aidless",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://aidless.github.io/open-agentic-web-keycheck/agent-manifest.json",
+  "sourceUrl": "https://aidless.github.io/open-agentic-web-keycheck/",
+  "repoUrl": "https://github.com/aidless/open-agentic-web-keycheck"
+}
