@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "reading-desk",
+  "surface": "agentic_web",
+  "name": "Reading Desk",
+  "author": "송창기 (changgi)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://changgi.github.io/reading-desk/agent-manifest.json",
+  "sourceUrl": "https://changgi.github.io/reading-desk/",
+  "repoUrl": "https://github.com/changgi/reading-desk"
+}
