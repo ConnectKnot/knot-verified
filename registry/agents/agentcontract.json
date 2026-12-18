@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agentcontract",
+  "surface": "agentic_web",
+  "name": "AgentContract",
+  "author": "agentcontract-judge-79059d8.pages.dev",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://agentcontract-judge-79059d8.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://agentcontract-judge-79059d8.pages.dev/"
+}
