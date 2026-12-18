@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "blindmesh-candidate-vault-hub",
+  "surface": "agentic_web",
+  "name": "BlindMesh Candidate Vault Hub",
+  "author": "Mustafa Yardim & Mert Bozkurt (@cloudafay, @bozkurtmert)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://blindmesh-hub.kaosbey21.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://blindmesh-hub.kaosbey21.workers.dev/",
+  "repoUrl": "https://github.com/cloudafay/blindmesh"
+}
