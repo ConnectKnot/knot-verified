@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "openweb-trust-discovery-hub",
+  "surface": "agentic_web",
+  "name": "OpenWeb Trust & Discovery Hub",
+  "author": "Ruchir Mehta",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/agent-manifest.json",
+  "sourceUrl": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+  "repoUrl": "https://github.com/ruchir-mehta/openweb-trust-hub"
+}
