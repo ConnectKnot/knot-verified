@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "guild-street",
+  "surface": "agentic_web",
+  "name": "Guild Street",
+  "author": "guildstreet.site",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://guildstreet.site/agent-manifest.json",
+  "sourceUrl": "https://guildstreet.site/"
+}
