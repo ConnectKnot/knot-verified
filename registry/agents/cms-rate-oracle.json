@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cms-rate-oracle",
+  "surface": "agentic_web",
+  "name": "CMS Rate Oracle",
+  "author": "Chintha Vamshavardhan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://cms-rate-oracle-oaw.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://cms-rate-oracle-oaw.pages.dev/",
+  "repoUrl": "https://github.com/Vamshavardhan50/medbill-shield-oaw"
+}
