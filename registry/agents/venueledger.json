@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "venueledger",
+  "surface": "agentic_web",
+  "name": "VenueLedger",
+  "author": "eprogressing",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://venueledger-desk.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://venueledger-desk.netlify.app/",
+  "repoUrl": "https://github.com/eprogressing/citeguard"
+}
