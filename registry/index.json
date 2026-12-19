@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T19:47:59.501Z",
+  "generatedAt": "2026-12-05T21:07:30.653Z",
   "targets": [
     {
       "slug": "aegisweave",
@@ -873,6 +873,17 @@
           "lastMonth": 74099
         }
       }
+    },
+    {
+      "slug": "kunavo",
+      "surface": "mcp",
+      "name": "Kunavo",
+      "author": "Kunavo (cooldk)",
+      "category": "AI and media",
+      "kind": "stdio",
+      "packageSpec": "npm:kunavo-mcp@0.1.0",
+      "sourceUrl": "https://github.com/cooldk/kunavo-mcp",
+      "repoUrl": "https://github.com/cooldk/kunavo-mcp"
     },
     {
       "slug": "lantern-lane",

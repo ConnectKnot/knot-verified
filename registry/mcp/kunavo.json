@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kunavo",
+  "surface": "mcp",
+  "name": "Kunavo",
+  "author": "Kunavo (cooldk)",
+  "category": "AI and media",
+  "kind": "stdio",
+  "packageSpec": "npm:kunavo-mcp@0.1.0",
+  "sourceUrl": "https://github.com/cooldk/kunavo-mcp",
+  "repoUrl": "https://github.com/cooldk/kunavo-mcp"
+}
