@@ -13,6 +13,7 @@ import {
 } from "./agentic-bundle";
 import { badgeSvg } from "./badge";
 import { freshness } from "./freshness";
+import { buildHistoryChartSection } from "./history-chart";
 import { markdownToHtml, publicMethodology } from "./markdown";
 import { SITE, type ServerView, type SiteData } from "./types";
 
@@ -80,6 +81,22 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{text-align:left;
 .hb{display:inline-flex;align-items:flex-end;gap:2px;height:16px;vertical-align:middle}
 .hb i{display:block;width:4px;height:8px;border-radius:2px;background:var(--na)}
 .hb i.ok{height:14px;background:var(--ok)}.hb i.deg{height:10px;background:var(--warn)}.hb i.bad{height:6px;background:var(--bad)}
+.history-card{padding:16px 18px}
+.history-top{display:flex;gap:10px 18px;flex-wrap:wrap;justify-content:space-between;align-items:center;font-size:.82rem;margin-bottom:12px}
+.legend{display:inline-flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.74rem;color:var(--muted)}
+.lg{display:inline-flex;align-items:center;gap:4px}
+.swatch{display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--soft)}
+.swatch.ok,.day-bar.ok{background:var(--ok)}.swatch.deg,.day-bar.deg{background:var(--warn)}.swatch.bad,.day-bar.bad{background:var(--bad)}.swatch.na,.day-bar.na{background:var(--na)}.swatch.empty,.day-bar.empty{background:var(--soft);border:1px solid var(--line)}
+.day-strip{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;align-items:stretch;height:32px;margin:4px 0 6px}
+.day-bar{position:relative;border:0;border-radius:3px;padding:0;margin:0;cursor:pointer;min-width:0;transition:opacity .12s ease}
+.day-bar:hover,.day-bar:focus-visible{opacity:.85;z-index:4}
+.day-bar:hover::after,.day-bar:focus-visible::after{content:attr(data-tip);position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 7px);z-index:8;white-space:nowrap;background:var(--fg);color:var(--bg);padding:5px 8px;border-radius:5px;font:500 .72rem 'DM Mono',monospace;pointer-events:none}
+.day-bar.tip-left:hover::after,.day-bar.tip-left:focus-visible::after{left:0;transform:none}
+.day-bar.tip-right:hover::after,.day-bar.tip-right:focus-visible::after{left:auto;right:0;transform:none}
+.day-axis{display:flex;justify-content:space-between;font:500 10px/1.2 'DM Mono',monospace;color:var(--muted);margin-bottom:14px}
+.spark-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:500 11px/1.3 'DM Mono',monospace;color:var(--muted);padding-top:12px;border-top:1px solid hsl(210 22% 17% / .08);margin-bottom:6px}
+.spark-svg{width:100%;height:auto;display:block;overflow:visible}
+.history-foot{margin:10px 0 0;font-size:.8rem}
 .drift-badge{display:inline-block;font:500 .72rem 'DM Mono',monospace;padding:2px 7px;border-radius:4px;border:1px solid var(--line);background:var(--soft);color:var(--fg)}
 .instant-bar{background:var(--soft);border:1px solid var(--line);border-radius:.65rem;padding:12px 14px;margin:12px 0 16px}
 .instant-head{font-size:.8rem;font-weight:600;color:var(--muted);margin:0 0 8px}
@@ -455,6 +472,8 @@ ${p.activeIssues.length ? `<div class="card"><strong>Active wire or policy obser
       : `<p class="muted">${c ? `No wire, policy or contract drift observed across ${p?.runCount ?? Math.max(1, s.l3.sampleSize["30d"])} full runs in the last 30 days.` : "No checks yet."}</p>`
   }`;
 
+  const historySection = buildHistoryChartSection(s, data.rawRuns?.[s.slug], now);
+
   const pageTitle = !c
     ? `${label}: not yet checked | Knot Verified`
     : hide
@@ -487,7 +506,7 @@ ${p.activeIssues.length ? `<div class="card"><strong>Active wire or policy obser
 <h1>${esc(s.name)}</h1><p class="muted">${esc(s.author)} &middot; ${esc(s.kind)}</p>
 ${verdictBlock}
 ${leadSummary}${vantageBar}
-${checksSection}${policySection}${driftSection}${numbers}${security}${alongside}
+${historySection}${checksSection}${policySection}${driftSection}${numbers}${security}${alongside}
 <h2>Badge</h2><p><img src="/verified/badge/${esc(s.slug)}.svg" alt="Knot Verified badge for ${esc(s.name)}"></p><pre><code>${esc(embed)}</code></pre>
 <p>${links}</p>${disputeForm(s)}`,
   };

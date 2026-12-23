@@ -237,6 +237,51 @@ test("llms.txt and the sitemap-free data list mention the raw runs", () => {
   assert.match(text(files(), "llms.txt"), /\.runs\.json/);
 });
 
+test("target detail pages render 30-day status bars and latency sparkline when runs exist", () => {
+  const withRuns: SiteData = {
+    ...sample(),
+    servers: sample().servers.map((s) =>
+      s.slug === "alpha"
+        ? {
+            ...s,
+            history: [
+              { startedAt: "2026-11-02T10:00:00Z", runKind: "full", l0Ok: true, verdict: "alive" },
+              { startedAt: "2026-11-01T12:00:00Z", runKind: "full", l0Ok: true, verdict: "degraded" },
+              { startedAt: "2026-10-31T08:00:00Z", runKind: "l0", l0Ok: false },
+            ],
+          }
+        : s.slug === "delta"
+          ? { ...s, history: [] }
+          : s,
+    ),
+    rawRuns: {
+      alpha: [
+        { startedAt: "2026-11-02T10:00:00Z", runKind: "full", l0Attempts: [true], metrics: { initializeMs: 120 } },
+        { startedAt: "2026-11-01T12:00:00Z", runKind: "full", l0Attempts: [true], metrics: { initializeMs: 240 } },
+        { startedAt: "2026-10-31T08:00:00Z", runKind: "l0", l0Attempts: [false], metrics: { initializeMs: 0 } },
+      ],
+    },
+  };
+  const f = buildSite(withRuns, { methodologyMarkdown: MD, now: NOW });
+  const alpha = text(f, "servers/alpha.html");
+  assert.match(alpha, /30-day run history/);
+  const dayBars = alpha.match(/class="day-bar /g) ?? [];
+  assert.equal(dayBars.length, 30, "expected exactly 30 daily status bars");
+  assert.match(alpha, /class="day-bar ok tip-right"/);
+  assert.match(alpha, /class="day-bar deg tip-right"/);
+  assert.match(alpha, /class="day-bar bad tip-right"/);
+  assert.match(alpha, /data-tip="2026-11-01: 1\/1 up, 1 degraded"/);
+  assert.match(alpha, /data-tip="2026-10-31: 1 run, all down"/);
+  assert.match(alpha, /<svg class="spark-svg"/);
+  assert.match(alpha, /<polyline points="/);
+  assert.match(alpha, /<circle [^>]*><title>2026-11-02 10:00 UTC: 120 ms \(full, up\)<\/title><\/circle>/);
+  assert.match(alpha, /href="\/verified\/servers\/alpha\.runs\.json"/);
+
+  const delta = text(f, "servers/delta.html");
+  assert.match(delta, /No runs recorded in the last 30 days\./);
+  assert.doesNotMatch(delta, /<svg class="spark-svg"/);
+});
+
 test("server meta description and lead facts surface measured uptime, latency, transport, auth, and tool counts without scores or em-dashes", () => {
   const f = files();
   const alpha = text(f, "servers/alpha.html");
