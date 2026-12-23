@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T21:07:30.653Z",
+  "generatedAt": "2026-12-23T09:17:54.585Z",
   "targets": [
     {
       "slug": "aegisweave",
@@ -45,6 +45,19 @@
       "kind": "remote",
       "manifestUrl": "https://montbaga.github.io/agent-customs/agent-manifest.json",
       "sourceUrl": "https://montbaga.github.io/agent-customs/"
+    },
+    {
+      "slug": "agent-phonebook",
+      "surface": "mcp",
+      "name": "Agent Phonebook",
+      "author": "banksyai.com",
+      "registryName": "io.github.banksythequantLab/agent-phonebook",
+      "tier": "checkable",
+      "category": "Directories and search",
+      "kind": "remote",
+      "endpointUrl": "https://directory.banksyai.com/mcp",
+      "sourceUrl": "https://directory.banksyai.com/",
+      "repoUrl": "https://github.com/banksythequantLab/agent-phonebook"
     },
     {
       "slug": "agent-porter",
@@ -461,6 +474,18 @@
       }
     },
     {
+      "slug": "counterparty-check",
+      "surface": "agentic_web",
+      "name": "Counterparty Check",
+      "author": "FoxAPIs",
+      "tier": "agentic-web",
+      "category": "Data and databases",
+      "kind": "remote",
+      "manifestUrl": "https://foxapis.com/agentic/agent-manifest.json",
+      "sourceUrl": "https://foxapis.com/agentic/",
+      "repoUrl": "https://github.com/OsakaSaul/counterparty-check"
+    },
+    {
       "slug": "deadline-desk",
       "surface": "agentic_web",
       "name": "Deadline Desk",
@@ -774,6 +799,22 @@
       "sourceUrl": "https://repaircafe.pages.dev/"
     },
     {
+      "slug": "health-vietnam",
+      "surface": "mcp",
+      "name": "Health Vietnam",
+      "author": "healthvietnam",
+      "tier": "community",
+      "category": "Health and medical",
+      "kind": "remote",
+      "endpointUrl": "https://healthvietnam.com/mcp",
+      "sourceUrl": "https://healthvietnam.com/.well-known/mcp.json",
+      "repoUrl": "https://github.com/healthvietnam/healthvietnam.com",
+      "safeCallAllowlist": [
+        "list_health_topics",
+        "search_medical_guides"
+      ]
+    },
+    {
       "slug": "holovessel",
       "surface": "agentic_web",
       "name": "Holovessel 络宇",
@@ -795,6 +836,17 @@
       "kind": "remote",
       "endpointUrl": "https://huggingface.co/mcp",
       "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/co.huggingface%2Fhf-mcp-server/versions/latest"
+    },
+    {
+      "slug": "invoice-desk",
+      "surface": "agentic_web",
+      "name": "Invoice Desk",
+      "author": "FoxAPIs",
+      "tier": "agentic-web",
+      "category": "Productivity",
+      "kind": "remote",
+      "manifestUrl": "https://foxapis.com/agentic-caller/agent-manifest.json",
+      "sourceUrl": "https://foxapis.com/agentic-caller/"
     },
     {
       "slug": "kasirku-rumah-arny",
@@ -895,6 +947,18 @@
       "kind": "remote",
       "manifestUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/agent-manifest.json",
       "sourceUrl": "https://jottuyhoa2-beep.github.io/night-market-agents/"
+    },
+    {
+      "slug": "lex-ny",
+      "surface": "mcp",
+      "name": "Lex.NY",
+      "author": "banksyai.com",
+      "registryName": "io.github.banksythequantLab/lex-ny",
+      "tier": "checkable",
+      "category": "Docs and knowledge",
+      "kind": "remote",
+      "endpointUrl": "https://lex.banksyai.com/mcp",
+      "sourceUrl": "https://registry.modelcontextprotocol.io/v0/servers/io.github.banksythequantLab%2Flex-ny/versions/latest"
     },
     {
       "slug": "licenseledger",
