@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "altera-news",
+  "surface": "agentic_web",
+  "name": "Altera News",
+  "author": "Alexandre Krispin (alexandre-k)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://news.packetwraith.site/agent-manifest.json",
+  "sourceUrl": "https://news.packetwraith.site/"
+}
