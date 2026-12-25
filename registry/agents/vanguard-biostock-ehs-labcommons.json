@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "vanguard-biostock-ehs-labcommons",
+  "surface": "agentic_web",
+  "name": "Vanguard BioStock & EHS (LabCommons)",
+  "author": "rajathgadagkar",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://labcommons-stockroom.rajathgadagkar.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://labcommons-stockroom.rajathgadagkar.workers.dev/"
+}
