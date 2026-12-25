@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "synthetic-panel",
+  "surface": "agentic_web",
+  "name": "Synthetic Panel",
+  "author": "startupbros-com.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://startupbros-com.github.io/synthetic-panel-agent/agent-manifest.json",
+  "sourceUrl": "https://startupbros-com.github.io/synthetic-panel-agent/"
+}
