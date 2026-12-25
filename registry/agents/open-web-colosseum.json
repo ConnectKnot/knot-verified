@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "open-web-colosseum",
+  "surface": "agentic_web",
+  "name": "Open Web Colosseum",
+  "author": "Cristian Dicen (Raifeeer)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://open-web-colosseum.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://open-web-colosseum.vercel.app/",
+  "repoUrl": "https://github.com/Raifeeer/open-web-colosseum"
+}
