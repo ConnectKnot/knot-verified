@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "repairlink",
+  "surface": "agentic_web",
+  "name": "RepairLink",
+  "author": "PriyaCodeSphere",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://repairlink-o1j7.onrender.com/agent-manifest.json",
+  "sourceUrl": "https://repairlink-o1j7.onrender.com/",
+  "repoUrl": "https://github.com/PriyaCodeSphere/repairlink"
+}
