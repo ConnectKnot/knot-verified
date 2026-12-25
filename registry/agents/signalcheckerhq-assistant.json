@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "signalcheckerhq-assistant",
+  "surface": "agentic_web",
+  "name": "SignalCheckerHQ Assistant",
+  "author": "Ilona Voitenco",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://signalcheckerhq.org/assistant/agent-manifest.json",
+  "sourceUrl": "https://signalcheckerhq.org/assistant/",
+  "repoUrl": "https://github.com/signalcheckerhq/agentic-assistant"
+}
