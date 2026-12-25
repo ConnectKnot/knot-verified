@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lookbook-open-agentic-portrait-studio",
+  "surface": "agentic_web",
+  "name": "Lookbook Open Agentic Portrait Studio",
+  "author": "Lianglong Li",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://uselookbook.com/open-agentic/agent-manifest.json",
+  "sourceUrl": "https://uselookbook.com/open-agentic/"
+}
