@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "strategy-pre-study-desk",
+  "surface": "agentic_web",
+  "name": "Strategy Pre-Study Desk",
+  "author": "robin1987china.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://robin1987china.github.io/strategy-pre-study-desk/agent-manifest.json",
+  "sourceUrl": "https://robin1987china.github.io/strategy-pre-study-desk/"
+}
