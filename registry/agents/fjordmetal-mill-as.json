@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fjordmetal-mill-as",
+  "surface": "agentic_web",
+  "name": "FjordMetal Mill AS",
+  "author": "yourskenny",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fjordmetal-mill.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://fjordmetal-mill.vercel.app/",
+  "repoUrl": "https://github.com/yourskenny/opencbam"
+}
