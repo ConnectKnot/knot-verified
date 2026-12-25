@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harborhub-marine-registry",
+  "surface": "agentic_web",
+  "name": "HarborHub Marine Registry",
+  "author": "kittenlabs-xrm",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://harbor-hub.kittenlabs.dev/agent-manifest.json",
+  "sourceUrl": "https://harbor-hub.kittenlabs.dev/",
+  "repoUrl": "https://github.com/kittenlabsxrm-web/glassbox"
+}
