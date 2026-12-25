@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cutline",
+  "surface": "agentic_web",
+  "name": "Cutline",
+  "author": "TheDoomBoy-jab",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://creator-studio-pi-three.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://creator-studio-pi-three.vercel.app/"
+}
