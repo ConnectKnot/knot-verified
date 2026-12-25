@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harbor-goods-open-stall",
+  "surface": "agentic_web",
+  "name": "Harbor Goods (Open Stall)",
+  "author": "Open Stall",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://harbor.tororank.com/agent-manifest.json",
+  "sourceUrl": "https://harbor.tororank.com/"
+}
