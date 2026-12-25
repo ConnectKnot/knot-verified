@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "veriforge-audit",
+  "surface": "agentic_web",
+  "name": "VeriForge Audit",
+  "author": "AhaWissenschaft",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ahawissenschaft.github.io/audit/agent-manifest.json",
+  "sourceUrl": "https://ahawissenschaft.github.io/audit/",
+  "repoUrl": "https://github.com/AhaWissenschaft/ahawissenschaft.github.io/tree/main/audit"
+}
