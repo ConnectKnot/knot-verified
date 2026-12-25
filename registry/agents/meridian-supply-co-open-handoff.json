@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "meridian-supply-co-open-handoff",
+  "surface": "agentic_web",
+  "name": "Meridian Supply Co. (Open Handoff)",
+  "author": "meridian-kyb.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://meridian-kyb.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://meridian-kyb.pages.dev/"
+}
