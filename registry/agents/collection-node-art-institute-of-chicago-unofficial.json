@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "collection-node-art-institute-of-chicago-unofficial",
+  "surface": "agentic_web",
+  "name": "Collection Node: Art Institute of Chicago (unofficial)",
+  "author": "Aleksandar Dimitrov",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://open-docent-aic.open-docent.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://open-docent-aic.open-docent.workers.dev/"
+}
