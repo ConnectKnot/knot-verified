@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "posko-siaga",
+  "surface": "agentic_web",
+  "name": "Posko Siaga",
+  "author": "BosBa0",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/agent-manifest.json",
+  "sourceUrl": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/"
+}
