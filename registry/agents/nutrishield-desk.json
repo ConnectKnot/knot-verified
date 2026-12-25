@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nutrishield-desk",
+  "surface": "agentic_web",
+  "name": "NutriShield Desk",
+  "author": "khanglvm",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://khanglvm.github.io/nutrishield-desk/agent-manifest.json",
+  "sourceUrl": "https://khanglvm.github.io/nutrishield-desk/",
+  "repoUrl": "https://github.com/khanglvm/nutrishield-desk"
+}
