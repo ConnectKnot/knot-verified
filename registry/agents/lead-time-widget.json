@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lead-time-widget",
+  "surface": "agentic_web",
+  "name": "Lead Time Widget",
+  "author": "promise-lead-time-widget.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://promise-lead-time-widget.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://promise-lead-time-widget.pages.dev/"
+}
