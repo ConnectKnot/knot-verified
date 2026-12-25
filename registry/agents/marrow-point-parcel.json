@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "marrow-point-parcel",
+  "surface": "agentic_web",
+  "name": "Marrow Point Parcel",
+  "author": "Vladimir Radev (VladimirRadev)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://marrow-point-parcel.github.io/agent-manifest.json",
+  "sourceUrl": "https://marrow-point-parcel.github.io/"
+}
