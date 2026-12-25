@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "helios-core-facility-labcommons",
+  "surface": "agentic_web",
+  "name": "Helios Core Facility (LabCommons)",
+  "author": "rajathgadagkar",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://labcommons-facility.rajathgadagkar.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://labcommons-facility.rajathgadagkar.workers.dev/"
+}
