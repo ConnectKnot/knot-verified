@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "old-mill-cacao-pq-agent-trust",
+  "surface": "agentic_web",
+  "name": "Old Mill Cacao (PQ Agent Trust)",
+  "author": "tanDivina",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://pqtrust-oldmill.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pqtrust-oldmill.vercel.app/"
+}
