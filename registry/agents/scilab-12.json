@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "scilab-12",
+  "surface": "agentic_web",
+  "name": "SciLab 12",
+  "author": "Patel Haresh",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/agent-manifest.json",
+  "sourceUrl": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+  "repoUrl": "https://github.com/hareshpatel97242-cmyk/SciLab-12"
+}
