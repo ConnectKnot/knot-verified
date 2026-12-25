@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pantryguard-desk",
+  "surface": "agentic_web",
+  "name": "PantryGuard Desk",
+  "author": "Taffy92",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://taffy92.github.io/pantryguard-desk/agent-manifest.json",
+  "sourceUrl": "https://taffy92.github.io/pantryguard-desk/",
+  "repoUrl": "https://github.com/Taffy92/pantryguard-desk"
+}
