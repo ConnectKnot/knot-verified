@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pide-el-expediente",
+  "surface": "agentic_web",
+  "name": "Pide el expediente",
+  "author": "Antonio González Fernández",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pide-el-expediente.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pide-el-expediente.vercel.app/"
+}
