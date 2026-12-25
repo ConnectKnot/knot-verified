@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "windbell-grand-hotel-blanc",
+  "surface": "agentic_web",
+  "name": "Windbell Grand Hotel (Blanc)",
+  "author": "glennhkm",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://windbell-grand.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://windbell-grand.pages.dev/"
+}
