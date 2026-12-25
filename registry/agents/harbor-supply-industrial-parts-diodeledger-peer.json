@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harbor-supply-industrial-parts-diodeledger-peer",
+  "surface": "agentic_web",
+  "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+  "author": "vieforgedev",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://harbor-supply-peer.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://harbor-supply-peer.pages.dev/",
+  "repoUrl": "https://github.com/vieforgedev/diodeledger"
+}
