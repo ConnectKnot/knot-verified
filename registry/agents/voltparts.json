@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "voltparts",
+  "surface": "agentic_web",
+  "name": "VoltParts",
+  "author": "W3GENT",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://voltparts-agentic.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://voltparts-agentic.vercel.app/"
+}
