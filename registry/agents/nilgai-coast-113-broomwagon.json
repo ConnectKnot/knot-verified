@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nilgai-coast-113-broomwagon",
+  "surface": "agentic_web",
+  "name": "Nilgai Coast 113 (Broomwagon)",
+  "author": "bharathbk8",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://nilgai-coast-113.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://nilgai-coast-113.pages.dev/"
+}
