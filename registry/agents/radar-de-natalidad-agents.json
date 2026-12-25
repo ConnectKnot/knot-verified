@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "radar-de-natalidad-agents",
+  "surface": "agentic_web",
+  "name": "Radar de natalidad agents",
+  "author": "Antonio González Fernández",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://radar-natalidad-agents.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://radar-natalidad-agents.vercel.app/"
+}
