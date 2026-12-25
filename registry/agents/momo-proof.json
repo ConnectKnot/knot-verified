@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "momo-proof",
+  "surface": "agentic_web",
+  "name": "MoMo Proof",
+  "author": "NanaWhan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://momo-proof-oaw.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://momo-proof-oaw.vercel.app/",
+  "repoUrl": "https://github.com/NanaWhan/momo-proof"
+}
