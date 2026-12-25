@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "redwharf-couriers",
+  "surface": "agentic_web",
+  "name": "Redwharf Couriers",
+  "author": "TraFost",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://porden-courier.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://porden-courier.vercel.app/"
+}
