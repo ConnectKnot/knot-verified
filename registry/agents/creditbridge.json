@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "creditbridge",
+  "surface": "agentic_web",
+  "name": "CreditBridge",
+  "author": "Gek1t",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://gek1t.github.io/creditbridge/agent-manifest.json",
+  "sourceUrl": "https://gek1t.github.io/creditbridge/",
+  "repoUrl": "https://github.com/Gek1t/creditbridge"
+}
