@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "statutoryrights-desk",
+  "surface": "agentic_web",
+  "name": "StatutoryRights Desk",
+  "author": "AshunFeiyu",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://statutory-rights-desk.github.io/agent-manifest.json",
+  "sourceUrl": "https://statutory-rights-desk.github.io/",
+  "repoUrl": "https://github.com/AshunFeiyu/claimlens"
+}
