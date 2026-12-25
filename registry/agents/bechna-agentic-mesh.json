@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bechna-agentic-mesh",
+  "surface": "agentic_web",
+  "name": "Bechna Agentic Mesh",
+  "author": "Arnab Mondal (arnabm14)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://bechna-agentic.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://bechna-agentic.pages.dev/",
+  "repoUrl": "https://github.com/arnabm14/bechna-agentic-web"
+}
