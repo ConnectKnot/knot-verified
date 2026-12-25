@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "off-grid-planner",
+  "surface": "agentic_web",
+  "name": "Off-Grid Planner",
+  "author": "Michail",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://offgrid.mddatatools.com/agent-manifest.json",
+  "sourceUrl": "https://offgrid.mddatatools.com/",
+  "repoUrl": "https://github.com/kolesnichenko575-boop/offgrid-planner"
+}
