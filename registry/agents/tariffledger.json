@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tariffledger",
+  "surface": "agentic_web",
+  "name": "TariffLedger",
+  "author": "wu-jiao",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://tariffledger-wujwo.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://tariffledger-wujwo.netlify.app/",
+  "repoUrl": "https://github.com/wu-jiao/heliodesk-oaw"
+}
