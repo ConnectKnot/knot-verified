@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cbam-rules-reference",
+  "surface": "agentic_web",
+  "name": "CBAM Rules Reference",
+  "author": "yourskenny",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://cbam-rules-oracle.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://cbam-rules-oracle.vercel.app/",
+  "repoUrl": "https://github.com/yourskenny/opencbam"
+}
