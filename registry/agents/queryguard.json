@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "queryguard",
+  "surface": "agentic_web",
+  "name": "QueryGuard",
+  "author": "nachont",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://wispy-smoke-159a.nachotorres1996.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://wispy-smoke-159a.nachotorres1996.workers.dev/",
+  "repoUrl": "https://github.com/nachont/queryguard-agentic"
+}
