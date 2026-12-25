@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fairrelay-pareto-arbiter",
+  "surface": "agentic_web",
+  "name": "FairRelay Pareto Arbiter",
+  "author": "BOTPranav-01",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fairrelay-arbiter.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fairrelay-arbiter.pages.dev/",
+  "repoUrl": "https://github.com/BOTPranav-01/fairrelay"
+}
