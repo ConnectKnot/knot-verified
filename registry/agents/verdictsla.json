@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "verdictsla",
+  "surface": "agentic_web",
+  "name": "VerdictSLA",
+  "author": "Abhigyan (@mrabhigyan)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://mrabhigyan.github.io/verdict-sla/agent-manifest.json",
+  "sourceUrl": "https://mrabhigyan.github.io/verdict-sla/",
+  "repoUrl": "https://github.com/mrabhigyan/verdict-sla"
+}
