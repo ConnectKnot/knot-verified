@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "claimlens",
+  "surface": "agentic_web",
+  "name": "ClaimLens",
+  "author": "AshunFeiyu",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://claimlens-web.github.io/agent-manifest.json",
+  "sourceUrl": "https://claimlens-web.github.io/",
+  "repoUrl": "https://github.com/AshunFeiyu/claimlens"
+}
