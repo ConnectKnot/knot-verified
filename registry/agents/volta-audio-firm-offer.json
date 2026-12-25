@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "volta-audio-firm-offer",
+  "surface": "agentic_web",
+  "name": "Volta Audio (Firm Offer)",
+  "author": "kovalov",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://voltaudio-shop.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://voltaudio-shop.pages.dev/",
+  "repoUrl": "https://github.com/kovalov/firm-offer"
+}
