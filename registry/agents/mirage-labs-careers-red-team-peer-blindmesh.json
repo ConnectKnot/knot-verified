@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mirage-labs-careers-red-team-peer-blindmesh",
+  "surface": "agentic_web",
+  "name": "Mirage Labs Careers , Red-Team Peer (BlindMesh)",
+  "author": "Mustafa Yardim & Mert Bozkurt (@cloudafay, @bozkurtmert)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://blindmesh-mirage.kaosbey21.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://blindmesh-mirage.kaosbey21.workers.dev/",
+  "repoUrl": "https://github.com/cloudafay/blindmesh"
+}
