@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "samedaydesk-agentic-conformance-network",
+  "surface": "agentic_web",
+  "name": "SameDayDesk Agentic Conformance Network",
+  "author": "SameDayDesk",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/agent-manifest.json",
+  "sourceUrl": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/"
+}
