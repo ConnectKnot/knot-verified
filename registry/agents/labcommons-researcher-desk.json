@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "labcommons-researcher-desk",
+  "surface": "agentic_web",
+  "name": "LabCommons Researcher Desk",
+  "author": "rajathgadagkar",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://labcommons.rajathgadagkar.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://labcommons.rajathgadagkar.workers.dev/",
+  "repoUrl": "https://github.com/rajathgadagkar/labcommons"
+}
