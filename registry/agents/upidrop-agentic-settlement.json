@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "upidrop-agentic-settlement",
+  "surface": "agentic_web",
+  "name": "UpiDrop Agentic Settlement",
+  "author": "Arnab Mondal (arnabm14)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://upidrop-agentic.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://upidrop-agentic.pages.dev/",
+  "repoUrl": "https://github.com/arnabm14/bechna-agentic-web"
+}
