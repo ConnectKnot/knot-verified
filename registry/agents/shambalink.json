@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "shambalink",
+  "surface": "agentic_web",
+  "name": "ShambaLink",
+  "author": "Eugene",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://shambalink.codewitheugene.top/agent-manifest.json",
+  "sourceUrl": "https://shambalink.codewitheugene.top/",
+  "repoUrl": "https://github.com/CodeWithEugene/ShambaLink"
+}
