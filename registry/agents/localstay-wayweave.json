@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "localstay-wayweave",
+  "surface": "agentic_web",
+  "name": "LocalStay (WayWeave)",
+  "author": "[Mentari Rahman](https://devpost.com/mentari-workation)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://localstay.mentarich.com/agent-manifest.json",
+  "sourceUrl": "https://localstay.mentarich.com/",
+  "repoUrl": "https://github.com/mentari92/wayweave"
+}
