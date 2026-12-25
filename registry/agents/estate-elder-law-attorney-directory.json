@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "estate-elder-law-attorney-directory",
+  "surface": "agentic_web",
+  "name": "Estate & Elder Law Attorney Directory",
+  "author": "Banksy Ai",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://agent.leatherlawoffice.com/agent-manifest.json",
+  "sourceUrl": "https://agent.leatherlawoffice.com/"
+}
