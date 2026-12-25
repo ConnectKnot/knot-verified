@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "broomwagon",
+  "surface": "agentic_web",
+  "name": "Broomwagon",
+  "author": "bharathbk8",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://broomwagon.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://broomwagon.pages.dev/"
+}
