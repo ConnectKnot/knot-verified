@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "blanc",
+  "surface": "agentic_web",
+  "name": "Blanc",
+  "author": "glennhkm",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://blanc-travel.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://blanc-travel.pages.dev/"
+}
