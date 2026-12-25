@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "enque",
+  "surface": "agentic_web",
+  "name": "Enque",
+  "author": "[NickFrost2](https://devpost.com/NickFrost2)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://enque.live/agent-manifest.json",
+  "sourceUrl": "https://enque.live/demo"
+}
