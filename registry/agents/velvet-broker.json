@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "velvet-broker",
+  "surface": "agentic_web",
+  "name": "Velvet Broker",
+  "author": "Cristian Dicen (Raifeeer)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://owc-velvet-broker.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://owc-velvet-broker.vercel.app/"
+}
