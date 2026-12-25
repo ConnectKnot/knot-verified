@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sow-clock",
+  "surface": "agentic_web",
+  "name": "Sow Clock",
+  "author": "Wang Yunbo",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://wbavon.github.io/sow-clock/agent-manifest.json",
+  "sourceUrl": "https://wbavon.github.io/sow-clock/"
+}
