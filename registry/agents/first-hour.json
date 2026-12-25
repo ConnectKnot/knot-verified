@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "first-hour",
+  "surface": "agentic_web",
+  "name": "First Hour",
+  "author": "first-hour-help.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://first-hour-help.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://first-hour-help.pages.dev/"
+}
