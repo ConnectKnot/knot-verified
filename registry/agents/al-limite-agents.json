@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "al-limite-agents",
+  "surface": "agentic_web",
+  "name": "Al límite agents",
+  "author": "Antonio González Fernández",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://al-limite-agent.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://al-limite-agent.vercel.app/"
+}
