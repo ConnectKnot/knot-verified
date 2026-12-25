@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "larkspur-air-blanc",
+  "surface": "agentic_web",
+  "name": "Larkspur Air (Blanc)",
+  "author": "glennhkm",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://larkspur-air.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://larkspur-air.pages.dev/"
+}
