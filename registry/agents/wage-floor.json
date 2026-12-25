@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "wage-floor",
+  "surface": "agentic_web",
+  "name": "Wage Floor",
+  "author": "Delvir LLC",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://wagefloor.delvir.co/agent-manifest.json",
+  "sourceUrl": "https://wagefloor.delvir.co/"
+}
