@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mercy-community-clinic-fairrelay",
+  "surface": "agentic_web",
+  "name": "Mercy Community Clinic (FairRelay)",
+  "author": "BOTPranav-01",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://fairrelay-clinic.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fairrelay-clinic.pages.dev/",
+  "repoUrl": "https://github.com/BOTPranav-01/fairrelay"
+}
