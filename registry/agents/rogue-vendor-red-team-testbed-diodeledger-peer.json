@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rogue-vendor-red-team-testbed-diodeledger-peer",
+  "surface": "agentic_web",
+  "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+  "author": "vieforgedev",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://rogue-vendor-peer.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://rogue-vendor-peer.pages.dev/",
+  "repoUrl": "https://github.com/vieforgedev/diodeledger"
+}
