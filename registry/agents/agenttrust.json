@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agenttrust",
+  "surface": "agentic_web",
+  "name": "AgentTrust",
+  "author": "AckerMode",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://agenttrust-livid.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://agenttrust-livid.vercel.app/",
+  "repoUrl": "https://github.com/AckerMode/AgentTrust"
+}
