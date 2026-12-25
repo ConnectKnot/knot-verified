@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sampling-plan-widget",
+  "surface": "agentic_web",
+  "name": "Sampling Plan Widget",
+  "author": "lotgate-plan-widget.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lotgate-plan-widget.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://lotgate-plan-widget.pages.dev/"
+}
