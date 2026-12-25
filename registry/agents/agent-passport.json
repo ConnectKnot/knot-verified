@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-passport",
+  "surface": "agentic_web",
+  "name": "Agent Passport",
+  "author": "Khairull Anuar Jamlus (@anuar-jamlus)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://agent-passport-ruby.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://agent-passport-ruby.vercel.app/"
+}
