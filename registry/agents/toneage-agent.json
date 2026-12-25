@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "toneage-agent",
+  "surface": "agentic_web",
+  "name": "ToneAge Agent",
+  "author": "MrKeltron",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://mrkeltron.github.io/toneage-agent/agent-manifest.json",
+  "sourceUrl": "https://mrkeltron.github.io/toneage-agent/"
+}
