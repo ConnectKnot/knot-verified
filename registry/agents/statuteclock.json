@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "statuteclock",
+  "surface": "agentic_web",
+  "name": "StatuteClock",
+  "author": "RightsMesh",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://statuteclock-peer.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://statuteclock-peer.vercel.app/"
+}
