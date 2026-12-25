@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "collection-node-cleveland-museum-of-art-unofficial",
+  "surface": "agentic_web",
+  "name": "Collection Node: Cleveland Museum of Art (unofficial)",
+  "author": "Aleksandar Dimitrov",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://open-docent-cma.open-docent.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://open-docent-cma.open-docent.workers.dev/"
+}
