@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pinjam-aman",
+  "surface": "agentic_web",
+  "name": "Pinjam Aman",
+  "author": "Pinjam Aman",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pinjam-aman.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pinjam-aman.vercel.app/"
+}
