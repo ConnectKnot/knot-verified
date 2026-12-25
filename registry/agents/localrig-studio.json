@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "localrig-studio",
+  "surface": "agentic_web",
+  "name": "LocalRig Studio",
+  "author": "Chun-Wei Lin (eiekfw)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://localrig-studio.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://localrig-studio.vercel.app/",
+  "repoUrl": "https://github.com/eiekfw/localrig-studio"
+}
