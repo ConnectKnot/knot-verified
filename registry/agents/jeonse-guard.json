@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "jeonse-guard",
+  "surface": "agentic_web",
+  "name": "Jeonse Guard · 보증금 지킴이",
+  "author": "rocq8811910",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://jeonse-guard.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://jeonse-guard.pages.dev/",
+  "repoUrl": "https://github.com/rocq8811910/jeonse-guard"
+}
