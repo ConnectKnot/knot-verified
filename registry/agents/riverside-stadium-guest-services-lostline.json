@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riverside-stadium-guest-services-lostline",
+  "surface": "agentic_web",
+  "name": "Riverside Stadium Guest Services (Lostline)",
+  "author": "seunghyeon1004",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://riverside-stadium-lost.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://riverside-stadium-lost.vercel.app/"
+}
