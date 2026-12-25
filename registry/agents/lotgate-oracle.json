@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lotgate-oracle",
+  "surface": "agentic_web",
+  "name": "LotGate Oracle",
+  "author": "lotgate-oracle.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lotgate-oracle.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://lotgate-oracle.pages.dev/"
+}
