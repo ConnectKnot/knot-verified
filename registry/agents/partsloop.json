@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "partsloop",
+  "surface": "agentic_web",
+  "name": "PartsLoop",
+  "author": "PriyaCodeSphere",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://partsloop.onrender.com/agent-manifest.json",
+  "sourceUrl": "https://partsloop.onrender.com/",
+  "repoUrl": "https://github.com/PriyaCodeSphere/repairlink"
+}
