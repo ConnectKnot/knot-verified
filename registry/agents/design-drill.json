@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "design-drill",
+  "surface": "agentic_web",
+  "name": "Design Drill",
+  "author": "Suraj Nandan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://design-drill-one.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://design-drill-one.vercel.app/"
+}
