@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "memory-court",
+  "surface": "agentic_web",
+  "name": "Memory Court",
+  "author": "aaaa255",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://aaaa255.github.io/memory-court/agent-manifest.json",
+  "sourceUrl": "https://aaaa255.github.io/memory-court/"
+}
