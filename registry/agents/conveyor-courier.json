@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "conveyor-courier",
+  "surface": "agentic_web",
+  "name": "Conveyor Courier",
+  "author": "zisen niu",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://conveyor-courier.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://conveyor-courier.pages.dev/"
+}
