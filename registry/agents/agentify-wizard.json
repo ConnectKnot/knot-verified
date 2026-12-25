@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agentify-wizard",
+  "surface": "agentic_web",
+  "name": "Agentify Wizard",
+  "author": "Derrick Omwanza",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://agentify-wizard.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://agentify-wizard.vercel.app/",
+  "repoUrl": "https://github.com/janganyaderrick-collabo/agentify-wizard"
+}
