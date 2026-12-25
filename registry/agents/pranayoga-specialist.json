@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pranayoga-specialist",
+  "surface": "agentic_web",
+  "name": "PranaYoga Specialist",
+  "author": "Patel Haresh",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://pranayoga-specialist.ai.studio/agent-manifest.json",
+  "sourceUrl": "https://pranayoga-specialist.ai.studio/"
+}
