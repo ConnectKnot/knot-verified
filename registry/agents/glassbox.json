@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "glassbox",
+  "surface": "agentic_web",
+  "name": "Glassbox",
+  "author": "kittenlabs-xrm",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://glassbox.kittenlabs.dev/agent-manifest.json",
+  "sourceUrl": "https://glassbox.kittenlabs.dev/",
+  "repoUrl": "https://github.com/kittenlabsxrm-web/glassbox"
+}
