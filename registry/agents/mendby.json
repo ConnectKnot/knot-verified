@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mendby",
+  "surface": "agentic_web",
+  "name": "Mendby",
+  "author": "Oleg Naryzhnykh",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://mendby.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://mendby.pages.dev/"
+}
