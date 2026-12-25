@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "marrow-point-savings",
+  "surface": "agentic_web",
+  "name": "Marrow Point Savings",
+  "author": "Vladimir Radev (VladimirRadev)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://marrow-point-savings.github.io/agent-manifest.json",
+  "sourceUrl": "https://marrow-point-savings.github.io/"
+}
