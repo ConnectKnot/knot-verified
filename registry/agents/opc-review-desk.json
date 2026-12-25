@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "opc-review-desk",
+  "surface": "agentic_web",
+  "name": "OPC Review Desk",
+  "author": "yixue7620 (whyiyhw)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://review.whyiyhw.com/agent-manifest.json",
+  "sourceUrl": "https://review.whyiyhw.com/",
+  "repoUrl": "https://github.com/whyiyhw/opc-review-desk"
+}
