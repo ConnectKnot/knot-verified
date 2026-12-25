@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agent-news",
+  "surface": "agentic_web",
+  "name": "Agent News",
+  "author": "Alexandre Krispin (alexandre-k)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://news.packetwraith.site/agent-manifest.json",
+  "sourceUrl": "https://news.packetwraith.site/"
+}
