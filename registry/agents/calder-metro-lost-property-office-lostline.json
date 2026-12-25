@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "calder-metro-lost-property-office-lostline",
+  "surface": "agentic_web",
+  "name": "Calder Metro Lost Property Office (Lostline)",
+  "author": "seunghyeon1004",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://calder-metro-lost.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://calder-metro-lost.vercel.app/"
+}
