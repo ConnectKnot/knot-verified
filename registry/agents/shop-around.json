@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "shop-around",
+  "surface": "agentic_web",
+  "name": "Shop Around",
+  "author": "Open Stall",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://shoparound.tororank.com/agent-manifest.json",
+  "sourceUrl": "https://shoparound.tororank.com/"
+}
