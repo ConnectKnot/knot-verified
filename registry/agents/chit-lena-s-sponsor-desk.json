@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "chit-lena-s-sponsor-desk",
+  "surface": "agentic_web",
+  "name": "Chit · Lena's Sponsor Desk",
+  "author": "Investorquab",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://sponsordesk-eight.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://sponsordesk-eight.vercel.app/",
+  "repoUrl": "https://github.com/Investorquab/chit"
+}
