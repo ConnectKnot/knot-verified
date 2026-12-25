@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "quick-cacao-traders-pq-agent-trust",
+  "surface": "agentic_web",
+  "name": "Quick Cacao Traders (PQ Agent Trust)",
+  "author": "tanDivina",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://pqtrust-quick.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pqtrust-quick.vercel.app/"
+}
