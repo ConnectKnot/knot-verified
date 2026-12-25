@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "flightrights",
+  "surface": "agentic_web",
+  "name": "FlightRights",
+  "author": "Peng Zou (zoupeng-ai)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://zoupeng-ai.github.io/flightrights/agent-manifest.json",
+  "sourceUrl": "https://zoupeng-ai.github.io/flightrights/",
+  "repoUrl": "https://github.com/zoupeng-ai/flightrights"
+}
