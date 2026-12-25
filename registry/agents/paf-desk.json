@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "paf-desk",
+  "surface": "agentic_web",
+  "name": "PAF Desk",
+  "author": "Delvir LLC",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pafdesk.delvir.co/agent-manifest.json",
+  "sourceUrl": "https://pafdesk.delvir.co/"
+}
