@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "credence",
+  "surface": "agentic_web",
+  "name": "Credence",
+  "author": "David Pacheco",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://credence.davidpacheco.me/agent-manifest.json",
+  "sourceUrl": "https://credence.davidpacheco.me/"
+}
