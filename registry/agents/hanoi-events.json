@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hanoi-events",
+  "surface": "agentic_web",
+  "name": "Hanoi Events",
+  "author": "hanoi-events.hanoi-trip-agentic-web.workers.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/"
+}
