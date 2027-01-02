@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fire-safety-desk-civiclaunch",
+  "surface": "agentic_web",
+  "name": "Fire safety desk (CivicLaunch)",
+  "author": "Sohaib Zahid",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://civiclaunch-fire.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://civiclaunch-fire.pages.dev/"
+}
