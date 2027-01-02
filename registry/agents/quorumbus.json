@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "quorumbus",
+  "surface": "agentic_web",
+  "name": "QuorumBus",
+  "author": "markze",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://marsone507-jpg.github.io/quorumbus/agent-manifest.json",
+  "sourceUrl": "https://marsone507-jpg.github.io/quorumbus/",
+  "repoUrl": "https://github.com/marsone507-jpg/quorumbus"
+}
