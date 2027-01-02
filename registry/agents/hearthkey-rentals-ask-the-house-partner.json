@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hearthkey-rentals-ask-the-house-partner",
+  "surface": "agentic_web",
+  "name": "Hearthkey Rentals (Ask the House partner)",
+  "author": "Riyan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://hearthkey-rentals.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://hearthkey-rentals.vercel.app/"
+}
