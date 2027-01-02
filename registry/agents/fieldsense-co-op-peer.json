@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fieldsense-co-op-peer",
+  "surface": "agentic_web",
+  "name": "FieldSense Co-op Peer",
+  "author": "Roshan Rateria (@roshanrateria)",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://fieldsense-mesh-coop.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fieldsense-mesh-coop.pages.dev/"
+}
