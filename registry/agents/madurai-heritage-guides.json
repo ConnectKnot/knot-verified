@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "madurai-heritage-guides",
+  "surface": "agentic_web",
+  "name": "Madurai Heritage Guides",
+  "author": "brseeni",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://brseeni.github.io/madurai-agentic/guides/agent-manifest.json",
+  "sourceUrl": "https://brseeni.github.io/madurai-agentic/guides/"
+}
