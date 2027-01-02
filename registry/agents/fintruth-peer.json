@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fintruth-peer",
+  "surface": "agentic_web",
+  "name": "FinTruth Peer",
+  "author": "HankGuo",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fintruth-peer.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://fintruth-peer.vercel.app/"
+}
