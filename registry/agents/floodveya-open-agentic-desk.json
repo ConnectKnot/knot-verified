@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "floodveya-open-agentic-desk",
+  "surface": "agentic_web",
+  "name": "FloodVeya Open Agentic Desk",
+  "author": "MANU BHARADWAJ B N (Manu577228)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://floodveya-agentic-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://floodveya-agentic-desk.vercel.app/"
+}
