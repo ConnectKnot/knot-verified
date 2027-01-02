@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "open-handoff-kyb-vault-hub",
+  "surface": "agentic_web",
+  "name": "Open Handoff , KYB Vault Hub",
+  "author": "DCecil-coder",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://open-handoff-hub.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://open-handoff-hub.pages.dev/",
+  "repoUrl": "https://github.com/DCecil-coder/open-handoff"
+}
