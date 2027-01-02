@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "spine-tack-crumb",
+  "surface": "agentic_web",
+  "name": "Spine, Tack & Crumb",
+  "author": "spine-tack-crumb-nyc.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://spine-tack-crumb-nyc.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://spine-tack-crumb-nyc.pages.dev/"
+}
