@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "verdict",
+  "surface": "agentic_web",
+  "name": "Verdict",
+  "author": "verdict-closing-1096516352309.us-east4.run.app",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://verdict-closing-1096516352309.us-east4.run.app/agent/agent-manifest.json",
+  "sourceUrl": "https://verdict-closing-1096516352309.us-east4.run.app/agent/"
+}
