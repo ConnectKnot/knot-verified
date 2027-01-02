@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ask-the-house",
+  "surface": "agentic_web",
+  "name": "Ask the House",
+  "author": "Riyan",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ask-the-house.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://ask-the-house.vercel.app/"
+}
