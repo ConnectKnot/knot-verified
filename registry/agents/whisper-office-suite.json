@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "whisper-office-suite",
+  "surface": "agentic_web",
+  "name": "Whisper Office Suite",
+  "author": "patrickkellyyoung-ai",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://patrickkellyyoung-ai.github.io/whisper-office-agentic/agent-manifest.json",
+  "sourceUrl": "https://patrickkellyyoung-ai.github.io/whisper-office-agentic/",
+  "repoUrl": "https://github.com/patrickkellyyoung-ai/whisper-office-agentic"
+}
