@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "landeddesk",
+  "surface": "agentic_web",
+  "name": "LandedDesk",
+  "author": "CcFuture-lhy",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://ccfuture-lhy.github.io/landed-desk/agent-manifest.json",
+  "sourceUrl": "https://ccfuture-lhy.github.io/landed-desk/",
+  "repoUrl": "https://github.com/CcFuture-lhy/landed-desk"
+}
