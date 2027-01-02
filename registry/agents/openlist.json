@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "openlist",
+  "surface": "agentic_web",
+  "name": "OpenList",
+  "author": "dataanalystram",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://openlist.somarajuramprasadie.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://openlist.somarajuramprasadie.workers.dev/"
+}
