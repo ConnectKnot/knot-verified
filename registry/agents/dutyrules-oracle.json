@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "dutyrules-oracle",
+  "surface": "agentic_web",
+  "name": "DutyRules Oracle",
+  "author": "TariffBridge",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://duty-rules-oracle-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://duty-rules-oracle-desk.vercel.app/",
+  "repoUrl": "https://github.com/782996012/duty-rules-oracle"
+}
