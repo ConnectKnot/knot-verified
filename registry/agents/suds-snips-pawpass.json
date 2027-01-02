@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "suds-snips-pawpass",
+  "surface": "agentic_web",
+  "name": "Suds & Snips (PawPass)",
+  "author": "Zubair Ali",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pawpass-groomer-fxgt.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://pawpass-groomer-fxgt.pages.dev/"
+}
