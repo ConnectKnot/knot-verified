@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "refund-desk",
+  "surface": "agentic_web",
+  "name": "Refund Desk",
+  "author": "A-RYAN-1",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://refund-desk.a-ryan-1.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://refund-desk.a-ryan-1.workers.dev/"
+}
