@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "competemesh",
+  "surface": "agentic_web",
+  "name": "CompeteMesh",
+  "author": "yanjiabao123",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://competemesh.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://competemesh.pages.dev/",
+  "repoUrl": "https://github.com/yanjiabao123/open-agentic-web-2027"
+}
