@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "asli-ya-nakli",
+  "surface": "agentic_web",
+  "name": "Asli ya Nakli?",
+  "author": "[mrityunjay1199kumar](https://devpost.com/mrityunjay1199kumar)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://mrityunjay1199.github.io/asli-ya-nakli-web/agent-manifest.json",
+  "sourceUrl": "https://mrityunjay1199.github.io/asli-ya-nakli-web/"
+}
