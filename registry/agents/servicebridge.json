@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "servicebridge",
+  "surface": "agentic_web",
+  "name": "ServiceBridge",
+  "author": "AdamBabinicz",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://servicebridge-zeta.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://servicebridge-zeta.vercel.app/",
+  "repoUrl": "https://github.com/AdamBabinicz/servicebridge"
+}
