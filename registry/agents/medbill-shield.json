@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "medbill-shield",
+  "surface": "agentic_web",
+  "name": "MedBill Shield",
+  "author": "Chintha Vamshavardhan",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://medbill-shield-oaw.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://medbill-shield-oaw.pages.dev/",
+  "repoUrl": "https://github.com/Vamshavardhan50/medbill-shield-oaw"
+}
