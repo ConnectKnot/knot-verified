@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "siaga",
+  "surface": "agentic_web",
+  "name": "SIAGA",
+  "author": "BosBa0",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://cheynax.github.io/siaga-agentic-web/siaga/agent-manifest.json",
+  "sourceUrl": "https://cheynax.github.io/siaga-agentic-web/siaga/"
+}
