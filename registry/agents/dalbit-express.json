@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "dalbit-express",
+  "surface": "agentic_web",
+  "name": "Dalbit Express",
+  "author": "Dylan Yun",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://piaryyoon-ux.github.io/dalbit-express/agent-manifest.json",
+  "sourceUrl": "https://piaryyoon-ux.github.io/dalbit-express/"
+}
