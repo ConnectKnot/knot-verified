@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "promise-math",
+  "surface": "agentic_web",
+  "name": "Promise Math",
+  "author": "promise-math.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://promise-math.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://promise-math.pages.dev/"
+}
