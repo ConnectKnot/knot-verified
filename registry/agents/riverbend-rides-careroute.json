@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riverbend-rides-careroute",
+  "surface": "agentic_web",
+  "name": "Riverbend Rides (CareRoute)",
+  "author": "riverbend-rides.vercel.app",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://riverbend-rides.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://riverbend-rides.vercel.app/"
+}
