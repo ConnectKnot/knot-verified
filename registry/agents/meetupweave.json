@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "meetupweave",
+  "surface": "agentic_web",
+  "name": "MeetupWeave",
+  "author": "pythonzjw",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://pythonzjw.github.io/meetup-weave/agent-manifest.json",
+  "sourceUrl": "https://pythonzjw.github.io/meetup-weave/",
+  "repoUrl": "https://github.com/pythonzjw/meetup-weave"
+}
