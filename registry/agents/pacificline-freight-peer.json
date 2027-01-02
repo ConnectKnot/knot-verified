@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pacificline-freight-peer",
+  "surface": "agentic_web",
+  "name": "PacificLine Freight Peer",
+  "author": "Kerrylala",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://landedgate-freight.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://landedgate-freight.pages.dev/"
+}
