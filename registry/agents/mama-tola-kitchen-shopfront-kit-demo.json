@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mama-tola-kitchen-shopfront-kit-demo",
+  "surface": "agentic_web",
+  "name": "Mama Tola Kitchen (Shopfront Kit demo)",
+  "author": "memphiznero",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://shopfront-caterer.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://shopfront-caterer.netlify.app/"
+}
