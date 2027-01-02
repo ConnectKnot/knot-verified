@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "adaeze-beauty-studio-shopfront-kit-demo",
+  "surface": "agentic_web",
+  "name": "Adaeze Beauty Studio (Shopfront Kit demo)",
+  "author": "memphiznero",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://shopfront-salon.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://shopfront-salon.netlify.app/"
+}
