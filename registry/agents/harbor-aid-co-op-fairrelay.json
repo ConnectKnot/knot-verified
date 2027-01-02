@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harbor-aid-co-op-fairrelay",
+  "surface": "agentic_web",
+  "name": "Harbor Aid Co-op (FairRelay)",
+  "author": "BOTPranav-01",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://fairrelay-coop.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fairrelay-coop.pages.dev/",
+  "repoUrl": "https://github.com/BOTPranav-01/fairrelay"
+}
