@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "verdehaul-green-freight-compliance-symbiomesh-peer",
+  "surface": "agentic_web",
+  "name": "VerdeHaul Green Freight & Compliance (SymbioMesh Peer)",
+  "author": "Alexis Paolo (@alexispaolo)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://symbiomesh-freight.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://symbiomesh-freight.vercel.app/",
+  "repoUrl": "https://github.com/alexispaolo/symbiomesh"
+}
