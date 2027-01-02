@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "paper-stock-finder",
+  "surface": "agentic_web",
+  "name": "Paper Stock Finder",
+  "author": "paper-stock-finder.pages.dev",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://paper-stock-finder.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://paper-stock-finder.pages.dev/"
+}
