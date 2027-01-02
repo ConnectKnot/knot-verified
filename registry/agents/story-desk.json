@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "story-desk",
+  "surface": "agentic_web",
+  "name": "Story Desk",
+  "author": "startupbros.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://startupbros.github.io/agentic-web-caller-check/agent-manifest.json",
+  "sourceUrl": "https://startupbros.github.io/agentic-web-caller-check/"
+}
