@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cottonwood-foods-same-truck-sample-shop",
+  "surface": "agentic_web",
+  "name": "Cottonwood Foods (Same Truck, sample shop)",
+  "author": "ishal1410",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://cottonwood-foods.prairie-shops.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://cottonwood-foods.prairie-shops.workers.dev/"
+}
