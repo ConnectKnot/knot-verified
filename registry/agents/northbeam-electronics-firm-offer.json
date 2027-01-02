@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "northbeam-electronics-firm-offer",
+  "surface": "agentic_web",
+  "name": "Northbeam Electronics (Firm Offer)",
+  "author": "kovalov",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://northbeam-electronics.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://northbeam-electronics.pages.dev/",
+  "repoUrl": "https://github.com/kovalov/firm-offer"
+}
