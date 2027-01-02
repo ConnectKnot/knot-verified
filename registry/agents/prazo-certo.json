@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "prazo-certo",
+  "surface": "agentic_web",
+  "name": "Prazo Certo",
+  "author": "Design Master Solutions",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://prazo-certo.designmaster.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://prazo-certo.designmaster.workers.dev/"
+}
