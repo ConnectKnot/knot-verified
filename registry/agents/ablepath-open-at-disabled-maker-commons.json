@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ablepath-open-at-disabled-maker-commons",
+  "surface": "agentic_web",
+  "name": "AblePath , Open-AT Disabled-Maker Commons",
+  "author": "Abdulaiman",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://ablepath-commons.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ablepath-commons.pages.dev/",
+  "repoUrl": "https://github.com/Abdulaiman/ablepath"
+}
