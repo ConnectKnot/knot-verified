@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rejoined",
+  "surface": "agentic_web",
+  "name": "Rejoined",
+  "author": "Marc-Dvci",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://rejoined.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://rejoined.pages.dev/"
+}
