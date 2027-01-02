@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "andespack-industrial-plant-byproduct-ledger-symbiomesh",
+  "surface": "agentic_web",
+  "name": "AndesPack Industrial Plant , Byproduct Ledger (SymbioMesh)",
+  "author": "Alexis Paolo (@alexispaolo)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://symbiomesh-plant.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://symbiomesh-plant.vercel.app/",
+  "repoUrl": "https://github.com/alexispaolo/symbiomesh"
+}
