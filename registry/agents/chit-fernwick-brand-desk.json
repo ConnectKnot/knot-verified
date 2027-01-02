@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "chit-fernwick-brand-desk",
+  "surface": "agentic_web",
+  "name": "Chit · Fernwick brand desk",
+  "author": "Investorquab",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://fernwick-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://fernwick-desk.vercel.app/"
+}
