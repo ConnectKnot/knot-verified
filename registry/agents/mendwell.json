@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mendwell",
+  "surface": "agentic_web",
+  "name": "Mendwell",
+  "author": "W3GENT",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://mendwell-agentic.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://mendwell-agentic.vercel.app/"
+}
