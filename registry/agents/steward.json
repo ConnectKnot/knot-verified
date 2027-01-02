@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "steward",
+  "surface": "agentic_web",
+  "name": "Steward",
+  "author": "bangerzai",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://steward-home.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://steward-home.pages.dev/",
+  "repoUrl": "https://github.com/bangerzai/steward"
+}
