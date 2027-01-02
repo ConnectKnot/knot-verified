@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "specdrift-desk",
+  "surface": "agentic_web",
+  "name": "SpecDrift Desk",
+  "author": "letschatua-source",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://letschatua-source.github.io/specdrift-desk/agent-manifest.json",
+  "sourceUrl": "https://letschatua-source.github.io/specdrift-desk/",
+  "repoUrl": "https://github.com/letschatua-source/specdrift-desk"
+}
