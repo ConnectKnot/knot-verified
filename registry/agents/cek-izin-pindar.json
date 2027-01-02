@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "cek-izin-pindar",
+  "surface": "agentic_web",
+  "name": "Cek Izin Pindar",
+  "author": "Pinjam Aman",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://cek-izin-pindar.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://cek-izin-pindar.vercel.app/"
+}
