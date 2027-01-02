@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "eighty-hours-open-ledger",
+  "surface": "agentic_web",
+  "name": "Eighty Hours: Open Ledger",
+  "author": "varad-oss",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://ohl-hours-wallet.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ohl-hours-wallet.pages.dev/"
+}
