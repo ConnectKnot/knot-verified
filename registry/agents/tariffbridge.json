@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tariffbridge",
+  "surface": "agentic_web",
+  "name": "TariffBridge",
+  "author": "TariffBridge",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://tariffbridge-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://tariffbridge-desk.vercel.app/",
+  "repoUrl": "https://github.com/782996012/tariffbridge"
+}
