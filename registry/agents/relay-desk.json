@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "relay-desk",
+  "surface": "agentic_web",
+  "name": "Relay Desk",
+  "author": "Ahmed ElGamala",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://relay-desk.sayfcloud.com/agent-manifest.json",
+  "sourceUrl": "https://relay-desk.sayfcloud.com/",
+  "repoUrl": "https://github.com/ahmedelgamala/relay-desk"
+}
