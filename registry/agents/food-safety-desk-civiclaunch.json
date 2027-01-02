@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "food-safety-desk-civiclaunch",
+  "surface": "agentic_web",
+  "name": "Food safety desk (CivicLaunch)",
+  "author": "Sohaib Zahid",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://civiclaunch-health.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://civiclaunch-health.pages.dev/"
+}
