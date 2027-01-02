@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "the-olan-alum-int-assistant",
+  "surface": "agentic_web",
+  "name": "The Olan Alum-int Assistant",
+  "author": "Derrick Omwanza",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://theolan-agentified.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://theolan-agentified.vercel.app/",
+  "repoUrl": "https://github.com/janganyaderrick-collabo/theolan-agentified"
+}
