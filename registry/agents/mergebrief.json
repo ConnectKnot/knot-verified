@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mergebrief",
+  "surface": "agentic_web",
+  "name": "MergeBrief",
+  "author": "Vraj Prajapati",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://mergebrief.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://mergebrief.vercel.app/",
+  "repoUrl": "https://github.com/Rosander0/mergebrief"
+}
