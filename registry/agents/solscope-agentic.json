@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "solscope-agentic",
+  "surface": "agentic_web",
+  "name": "SolScope Agentic",
+  "author": "Yan Yuri (@luemeng520-ops)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://luemeng520-ops.github.io/solscope-agentic/agent-manifest.json",
+  "sourceUrl": "https://luemeng520-ops.github.io/solscope-agentic/",
+  "repoUrl": "https://github.com/luemeng520-ops/solscope-agentic"
+}
