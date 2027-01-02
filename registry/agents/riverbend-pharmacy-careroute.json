@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riverbend-pharmacy-careroute",
+  "surface": "agentic_web",
+  "name": "Riverbend Pharmacy (CareRoute)",
+  "author": "riverbend-pharmacy.vercel.app",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://riverbend-pharmacy.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://riverbend-pharmacy.vercel.app/"
+}
