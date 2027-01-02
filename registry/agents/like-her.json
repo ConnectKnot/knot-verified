@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "like-her",
+  "surface": "agentic_web",
+  "name": "Like Her",
+  "author": "Touko Ursin",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://hk-cognizant-agenticweb.fly.dev/lh/agent-manifest.json",
+  "sourceUrl": "https://hk-cognizant-agenticweb.fly.dev/lh/"
+}
