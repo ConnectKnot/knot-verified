@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fieldcraft-optical-bench",
+  "surface": "agentic_web",
+  "name": "Fieldcraft Optical Bench",
+  "author": "Keyrook Labs",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://fieldcraft-optical.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fieldcraft-optical.pages.dev/"
+}
