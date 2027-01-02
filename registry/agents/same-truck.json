@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "same-truck",
+  "surface": "agentic_web",
+  "name": "Same Truck",
+  "author": "ishal1410",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://same-truck.prairie-shops.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://same-truck.prairie-shops.workers.dev/",
+  "repoUrl": "https://github.com/ishal1410/same-truck"
+}
