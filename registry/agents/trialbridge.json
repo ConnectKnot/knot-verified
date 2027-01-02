@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "trialbridge",
+  "surface": "agentic_web",
+  "name": "TrialBridge",
+  "author": "nglsdave22",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://jacksterling22.github.io/trialbridge/agent-manifest.json",
+  "sourceUrl": "https://jacksterling22.github.io/trialbridge/"
+}
