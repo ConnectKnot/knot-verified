@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "next-of-kin",
+  "surface": "agentic_web",
+  "name": "Next of Kin",
+  "author": "Om Gupta",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://next-of-kin-india.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://next-of-kin-india.netlify.app/"
+}
