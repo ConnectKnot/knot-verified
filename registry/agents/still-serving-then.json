@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "still-serving-then",
+  "surface": "agentic_web",
+  "name": "Still Serving (&then)",
+  "author": "still-serving-nyc.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://still-serving-nyc.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://still-serving-nyc.pages.dev/"
+}
