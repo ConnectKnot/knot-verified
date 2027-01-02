@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riverbend-health-clinic-careroute",
+  "surface": "agentic_web",
+  "name": "Riverbend Health Clinic (CareRoute)",
+  "author": "riverbend-clinic.vercel.app",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://riverbend-clinic.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://riverbend-clinic.vercel.app/"
+}
