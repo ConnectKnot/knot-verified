@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "stackguard",
+  "surface": "agentic_web",
+  "name": "StackGuard",
+  "author": "benitz",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://stackguard.usesitemirror.com/agent-manifest.json",
+  "sourceUrl": "https://stackguard.usesitemirror.com/",
+  "repoUrl": "https://github.com/noy23777/open-agentic-commerce-web"
+}
