@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "taniplan",
+  "surface": "agentic_web",
+  "name": "TaniPlan",
+  "author": "AlifRetro19",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://taniplan.loc.cc/agent-manifest.json",
+  "sourceUrl": "https://taniplan.loc.cc/",
+  "repoUrl": "https://github.com/AlifRetro19/taniplan-agentic-web"
+}
