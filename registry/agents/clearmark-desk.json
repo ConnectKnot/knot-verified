@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clearmark-desk",
+  "surface": "agentic_web",
+  "name": "ClearMark Desk",
+  "author": "Lucassesd",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://lucassesd.github.io/clearmark-desk/agent-manifest.json",
+  "sourceUrl": "https://lucassesd.github.io/clearmark-desk/",
+  "repoUrl": "https://github.com/Lucassesd/clearmark-desk"
+}
