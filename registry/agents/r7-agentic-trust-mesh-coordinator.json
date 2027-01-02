@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "r7-agentic-trust-mesh-coordinator",
+  "surface": "agentic_web",
+  "name": "R7 Agentic Trust Mesh (Coordinator)",
+  "author": "R7lab",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://r7ai.xyz/agentic/agent-manifest.json",
+  "sourceUrl": "https://r7ai.xyz/agentic/",
+  "repoUrl": "https://github.com/R7lab/r7-agentic-web"
+}
