@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "demo-bank-one-owed",
+  "surface": "agentic_web",
+  "name": "Demo Bank One (Owed)",
+  "author": "Anhad23mahajan",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://owed-bank-one.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://owed-bank-one.pages.dev/"
+}
