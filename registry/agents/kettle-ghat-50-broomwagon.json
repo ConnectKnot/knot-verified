@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kettle-ghat-50-broomwagon",
+  "surface": "agentic_web",
+  "name": "Kettle Ghat 50 (Broomwagon)",
+  "author": "bharathbk8",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://kettle-ghat-50.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://kettle-ghat-50.pages.dev/"
+}
