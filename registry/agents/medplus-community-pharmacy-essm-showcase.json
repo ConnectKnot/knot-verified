@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "medplus-community-pharmacy-essm-showcase",
+  "surface": "agentic_web",
+  "name": "MedPlus Community Pharmacy (ESSM Showcase)",
+  "author": "ESSM Agentify Studio",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pharmacy.agentic.essm.cloud/agent-manifest.json",
+  "sourceUrl": "https://pharmacy.agentic.essm.cloud/"
+}
