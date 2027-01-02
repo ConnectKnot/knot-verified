@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tally-plate",
+  "surface": "agentic_web",
+  "name": "Tally Plate",
+  "author": "ujwalsv",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://d1bza2f3po9ywo.cloudfront.net/agent-manifest.json",
+  "sourceUrl": "https://d1bza2f3po9ywo.cloudfront.net/",
+  "repoUrl": "https://github.com/usv240/tally-plate"
+}
