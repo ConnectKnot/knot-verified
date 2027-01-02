@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "noctua-opengtm-mesh",
+  "surface": "agentic_web",
+  "name": "NOCTUA OpenGTM Mesh",
+  "author": "kkhomej33",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/agent-manifest.json",
+  "sourceUrl": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/",
+  "repoUrl": "https://github.com/kkhomej33-netizen/noctua-agentic-mesh"
+}
