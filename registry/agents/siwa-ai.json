@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "siwa-ai",
+  "surface": "agentic_web",
+  "name": "Siwa AI",
+  "author": "Eric Siwabessy",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://siwa-efcs-passport.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://siwa-efcs-passport.pages.dev/"
+}
