@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rights-desk-nigeria",
+  "surface": "agentic_web",
+  "name": "Rights Desk Nigeria",
+  "author": "Emmanuel Nwanguma",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://emart29.github.io/rights-desk/agent-manifest.json",
+  "sourceUrl": "https://emart29.github.io/rights-desk/",
+  "repoUrl": "https://github.com/Emart29/rights-desk"
+}
