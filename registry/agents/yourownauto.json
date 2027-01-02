@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "yourownauto",
+  "surface": "agentic_web",
+  "name": "YourOwnAuto",
+  "author": "WeOwnVision",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://youownauto.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://youownauto.vercel.app/",
+  "repoUrl": "https://github.com/WeOwnVision/YouOwnAuto"
+}
