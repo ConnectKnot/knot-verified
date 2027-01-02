@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "labellens-desk",
+  "surface": "agentic_web",
+  "name": "LabelLens Desk",
+  "author": "nhatghost",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://nhatghost.github.io/labellens-desk/agent-manifest.json",
+  "sourceUrl": "https://nhatghost.github.io/labellens-desk/",
+  "repoUrl": "https://github.com/nhatghost/labellens-desk"
+}
