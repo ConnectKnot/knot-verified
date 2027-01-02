@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riskrca",
+  "surface": "agentic_web",
+  "name": "RiskRCA",
+  "author": "bobaoxu2001",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://riskrca-open.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://riskrca-open.vercel.app/"
+}
