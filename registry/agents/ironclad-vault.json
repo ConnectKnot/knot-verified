@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ironclad-vault",
+  "surface": "agentic_web",
+  "name": "Ironclad Vault",
+  "author": "Cristian Dicen (Raifeeer)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://owc-ironclad-vault.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://owc-ironclad-vault.vercel.app/"
+}
