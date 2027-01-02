@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hanoi-stays",
+  "surface": "agentic_web",
+  "name": "Hanoi Stays",
+  "author": "hanoi-stays.hanoi-trip-agentic-web.workers.dev",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/"
+}
