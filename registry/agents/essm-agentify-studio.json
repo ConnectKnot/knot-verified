@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "essm-agentify-studio",
+  "surface": "agentic_web",
+  "name": "ESSM Agentify Studio",
+  "author": "ESSM Agentify Studio",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://agentify.essm.cloud/agent-manifest.json",
+  "sourceUrl": "https://agentify.essm.cloud/",
+  "repoUrl": "https://github.com/nebotaismael/essm-agentify-cloudflare-kit"
+}
