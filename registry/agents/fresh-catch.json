@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fresh-catch",
+  "surface": "agentic_web",
+  "name": "Fresh Catch",
+  "author": "lee2017-bit.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lee2017-bit.github.io/Fresh-catch/agent-manifest.json",
+  "sourceUrl": "https://lee2017-bit.github.io/Fresh-catch/"
+}
