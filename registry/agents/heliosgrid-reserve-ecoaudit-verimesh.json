@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "heliosgrid-reserve-ecoaudit-verimesh",
+  "surface": "agentic_web",
+  "name": "HeliosGrid Reserve & EcoAudit (VeriMesh)",
+  "author": "AndrewYGHUB",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://andrewyghub.github.io/verimesh-agentic-web/helios/agent-manifest.json",
+  "sourceUrl": "https://andrewyghub.github.io/verimesh-agentic-web/helios/",
+  "repoUrl": "https://github.com/AndrewYGHUB/verimesh-agentic-web"
+}
