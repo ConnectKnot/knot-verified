@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "dramadesk",
+  "surface": "agentic_web",
+  "name": "DramaDesk",
+  "author": "seed949",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://seed949.github.io/dramadesk/agent-manifest.json",
+  "sourceUrl": "https://seed949.github.io/dramadesk/",
+  "repoUrl": "https://github.com/seed949/dramadesk"
+}
