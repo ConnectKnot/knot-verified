@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tape",
+  "surface": "agentic_web",
+  "name": "TAPE",
+  "author": "olaph",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://itsolaph.github.io/tape/agent-manifest.json",
+  "sourceUrl": "https://itsolaph.github.io/tape/",
+  "repoUrl": "https://github.com/itsolaph/tape"
+}
