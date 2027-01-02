@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "solarsense-desk",
+  "surface": "agentic_web",
+  "name": "SolarSense Desk",
+  "author": "Taffy92",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://taffy92.github.io/solarsense-desk/agent-manifest.json",
+  "sourceUrl": "https://taffy92.github.io/solarsense-desk/",
+  "repoUrl": "https://github.com/Taffy92/solarsense-desk"
+}
