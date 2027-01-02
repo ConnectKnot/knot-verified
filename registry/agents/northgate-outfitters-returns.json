@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "northgate-outfitters-returns",
+  "surface": "agentic_web",
+  "name": "Northgate Outfitters Returns",
+  "author": "A-RYAN-1",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://northgate-returns.a-ryan-1.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://northgate-returns.a-ryan-1.workers.dev/"
+}
