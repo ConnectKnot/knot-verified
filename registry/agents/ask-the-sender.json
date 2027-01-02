@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ask-the-sender",
+  "surface": "agentic_web",
+  "name": "Ask the Sender",
+  "author": "Vladimir Radev (VladimirRadev)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ask-the-sender.github.io/agent-manifest.json",
+  "sourceUrl": "https://ask-the-sender.github.io/",
+  "repoUrl": "https://github.com/VladimirRadev/ask-the-sender"
+}
