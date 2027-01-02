@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "a-hundred-like-you",
+  "surface": "agentic_web",
+  "name": "A Hundred Like You",
+  "author": "A Hundred Like You",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://a-hundred.like-you.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://a-hundred.like-you.workers.dev/"
+}
