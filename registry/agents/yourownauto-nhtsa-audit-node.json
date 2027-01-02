@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "yourownauto-nhtsa-audit-node",
+  "surface": "agentic_web",
+  "name": "YourOwnAuto NHTSA Audit Node",
+  "author": "WeOwnVision",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://youownauto-audit.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://youownauto-audit.vercel.app/",
+  "repoUrl": "https://github.com/WeOwnVision/YouOwnAuto"
+}
