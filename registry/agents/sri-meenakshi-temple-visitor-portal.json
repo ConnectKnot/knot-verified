@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sri-meenakshi-temple-visitor-portal",
+  "surface": "agentic_web",
+  "name": "Sri Meenakshi Temple Visitor Portal",
+  "author": "brseeni",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://brseeni.github.io/madurai-agentic/temple/agent-manifest.json",
+  "sourceUrl": "https://brseeni.github.io/madurai-agentic/temple/"
+}
