@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "corner-gadget-firm-offer",
+  "surface": "agentic_web",
+  "name": "Corner Gadget (Firm Offer)",
+  "author": "kovalov",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://cornergadget-shop.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://cornergadget-shop.pages.dev/"
+}
