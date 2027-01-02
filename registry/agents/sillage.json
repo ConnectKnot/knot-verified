@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sillage",
+  "surface": "agentic_web",
+  "name": "Sillage",
+  "author": "Abdul Hadi",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://sillage-fragrance-finder.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://sillage-fragrance-finder.netlify.app/"
+}
