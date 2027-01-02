@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "louver",
+  "surface": "agentic_web",
+  "name": "Louver",
+  "author": "David Pacheco",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://louver.davidpacheco.me/agent-manifest.json",
+  "sourceUrl": "https://louver.davidpacheco.me/"
+}
