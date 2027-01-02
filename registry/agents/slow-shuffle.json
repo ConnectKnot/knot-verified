@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "slow-shuffle",
+  "surface": "agentic_web",
+  "name": "Slow Shuffle",
+  "author": "slow-shuffle-nyc.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://slow-shuffle-nyc.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://slow-shuffle-nyc.pages.dev/"
+}
