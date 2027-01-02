@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "additiveatlas",
+  "surface": "agentic_web",
+  "name": "AdditiveAtlas",
+  "author": "Taffy92",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://taffy92.github.io/additive-atlas/agent-manifest.json",
+  "sourceUrl": "https://taffy92.github.io/additive-atlas/",
+  "repoUrl": "https://github.com/Taffy92/additive-atlas"
+}
