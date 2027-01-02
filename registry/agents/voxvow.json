@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "voxvow",
+  "surface": "agentic_web",
+  "name": "VoxVow",
+  "author": "Siddhant Kumar",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://voxvow.github.io/agent-manifest.json",
+  "sourceUrl": "https://voxvow.github.io/"
+}
