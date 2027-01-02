@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sql-guard-agentic-hub",
+  "surface": "agentic_web",
+  "name": "SQL-Guard Agentic Hub",
+  "author": "Uson Kuvatbekov",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/agent-manifest.json",
+  "sourceUrl": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/"
+}
