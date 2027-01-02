@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "faint-signal",
+  "surface": "agentic_web",
+  "name": "Faint Signal",
+  "author": "Rohit Purkait",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://faint-signal.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://faint-signal.vercel.app/"
+}
