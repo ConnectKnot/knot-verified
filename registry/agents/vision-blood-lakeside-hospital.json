@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "vision-blood-lakeside-hospital",
+  "surface": "agentic_web",
+  "name": "Vision Blood (Lakeside Hospital)",
+  "author": "VinayG759",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://vision-blood-lakeside.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://vision-blood-lakeside.vercel.app/",
+  "repoUrl": "https://github.com/VinayG759/Vision-Blood"
+}
