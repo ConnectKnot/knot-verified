@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "plum-hollow-grocery-same-truck-sample-shop",
+  "surface": "agentic_web",
+  "name": "Plum Hollow Grocery (Same Truck, sample shop)",
+  "author": "ishal1410",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://plum-hollow.prairie-shops.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://plum-hollow.prairie-shops.workers.dev/"
+}
