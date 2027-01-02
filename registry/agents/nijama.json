@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nijama",
+  "surface": "agentic_web",
+  "name": "Nijama? (நிஜமா?)",
+  "author": "mskumar-87",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://nijama.tnjobs.site/agent-manifest.json",
+  "sourceUrl": "https://nijama.tnjobs.site/"
+}
