@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "landedgate-corridor-rules-oracle",
+  "surface": "agentic_web",
+  "name": "LandedGate Corridor Rules Oracle",
+  "author": "Kerrylala",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://landedgate-corridor.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://landedgate-corridor.pages.dev/"
+}
