@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ninety-minutes-then",
+  "surface": "agentic_web",
+  "name": "Ninety Minutes (&then)",
+  "author": "ninety-minutes-nyc.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ninety-minutes-nyc.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ninety-minutes-nyc.pages.dev/"
+}
