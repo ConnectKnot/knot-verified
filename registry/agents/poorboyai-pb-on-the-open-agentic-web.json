@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "poorboyai-pb-on-the-open-agentic-web",
+  "surface": "agentic_web",
+  "name": "PoorBoyAI , PB on the Open Agentic Web",
+  "author": "Rowdy Rawdon",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://poorboyai.com/agents/agent-manifest.json",
+  "sourceUrl": "https://poorboyai.com/agents/"
+}
