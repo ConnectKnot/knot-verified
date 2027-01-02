@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tariffpulse",
+  "surface": "agentic_web",
+  "name": "TariffPulse",
+  "author": "CcFuture-lhy",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ccfuture-lhy.github.io/tariff-pulse/agent-manifest.json",
+  "sourceUrl": "https://ccfuture-lhy.github.io/tariff-pulse/",
+  "repoUrl": "https://github.com/CcFuture-lhy/tariff-pulse"
+}
