@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fieldsense-mesh-hub",
+  "surface": "agentic_web",
+  "name": "FieldSense Mesh Hub",
+  "author": "Roshan Rateria (@roshanrateria)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fieldsense-mesh-hub.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fieldsense-mesh-hub.pages.dev/"
+}
