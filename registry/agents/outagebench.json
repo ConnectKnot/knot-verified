@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "outagebench",
+  "surface": "agentic_web",
+  "name": "OutageBench",
+  "author": "Chuxingxing701",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://outage-bench.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://outage-bench.pages.dev/",
+  "repoUrl": "https://github.com/Chuxingxing701/outage-bench"
+}
