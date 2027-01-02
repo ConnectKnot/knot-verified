@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "northbridge-institute-of-technology-transfer-desk",
+  "surface": "agentic_web",
+  "name": "Northbridge Institute of Technology Transfer Desk",
+  "author": "Gek1t",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://northbridge-registrar.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://northbridge-registrar.vercel.app/",
+  "repoUrl": "https://github.com/Gek1t/creditbridge"
+}
