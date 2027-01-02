@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mailauth-atlas",
+  "surface": "agentic_web",
+  "name": "MailAuth Atlas",
+  "author": "xianshishiyitouzhu-blip",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/agent-manifest.json",
+  "sourceUrl": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/"
+}
