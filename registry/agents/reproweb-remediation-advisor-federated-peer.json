@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "reproweb-remediation-advisor-federated-peer",
+  "surface": "agentic_web",
+  "name": "ReproWeb Remediation Advisor (Federated Peer)",
+  "author": "Jungkyu Yang (@jungkyuYang)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://reproweb-agent.vercel.app/peers/remediation-advisor/agent-manifest.json",
+  "sourceUrl": "https://reproweb-agent.vercel.app/peers/remediation-advisor/agent-manifest.json",
+  "repoUrl": "https://github.com/jungkyuYang/reproweb-agent"
+}
