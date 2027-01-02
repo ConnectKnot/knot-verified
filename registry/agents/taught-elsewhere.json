@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "taught-elsewhere",
+  "surface": "agentic_web",
+  "name": "Taught Elsewhere",
+  "author": "Marc-Dvci",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://taught-elsewhere.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://taught-elsewhere.pages.dev/"
+}
