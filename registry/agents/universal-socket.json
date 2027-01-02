@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "universal-socket",
+  "surface": "agentic_web",
+  "name": "Universal Socket (萬用插座)",
+  "author": "2738777-ai",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://2738777-ai.github.io/agentic-trust-hub/agent-manifest.json",
+  "sourceUrl": "https://2738777-ai.github.io/agentic-trust-hub/"
+}
