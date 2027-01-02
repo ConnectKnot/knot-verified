@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "heliodesk",
+  "surface": "agentic_web",
+  "name": "HelioDesk",
+  "author": "wu-jiao",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://heliodesk-wujwo.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://heliodesk-wujwo.netlify.app/",
+  "repoUrl": "https://github.com/wu-jiao/heliodesk-oaw"
+}
