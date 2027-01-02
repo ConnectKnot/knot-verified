@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rulecard",
+  "surface": "agentic_web",
+  "name": "Rulecard",
+  "author": "zzunkie",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://rulecard-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://rulecard-desk.vercel.app/",
+  "repoUrl": "https://github.com/zzunkie/rulecard"
+}
