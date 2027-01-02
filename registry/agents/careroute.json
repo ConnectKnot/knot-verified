@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "careroute",
+  "surface": "agentic_web",
+  "name": "CareRoute",
+  "author": "carerouteproject-cmyk",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://careroute-tau.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://careroute-tau.vercel.app/",
+  "repoUrl": "https://github.com/carerouteproject-cmyk/carerouteproject"
+}
