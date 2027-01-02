@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fourbis-relay",
+  "surface": "agentic_web",
+  "name": "FourBis Relay",
+  "author": "FourBis",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fourbis.github.io/4bis.relay-showcase/agent/agent-manifest.json",
+  "sourceUrl": "https://fourbis.github.io/4bis.relay-showcase/agent/"
+}
