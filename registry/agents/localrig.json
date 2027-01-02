@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "localrig",
+  "surface": "agentic_web",
+  "name": "LocalRig",
+  "author": "su1less",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://su1less.github.io/localrig-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://su1less.github.io/localrig-agentic-web/",
+  "repoUrl": "https://github.com/su1less/localrig-agentic-web"
+}
