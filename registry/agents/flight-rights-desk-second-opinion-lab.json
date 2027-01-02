@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "flight-rights-desk-second-opinion-lab",
+  "surface": "agentic_web",
+  "name": "Flight Rights Desk + Second Opinion Lab",
+  "author": "Seungmin Lee",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://leesm9840.github.io/flight-rights-desk/agent-manifest.json",
+  "sourceUrl": "https://leesm9840.github.io/flight-rights-desk/",
+  "repoUrl": "https://github.com/leesm9840/flight-rights-desk"
+}
