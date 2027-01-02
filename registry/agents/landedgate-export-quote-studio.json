@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "landedgate-export-quote-studio",
+  "surface": "agentic_web",
+  "name": "LandedGate Export Quote Studio",
+  "author": "Kerrylala",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://landedgate.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://landedgate.pages.dev/",
+  "repoUrl": "https://github.com/Kerrylala/landedgate"
+}
