@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tripmesh",
+  "surface": "agentic_web",
+  "name": "TripMesh",
+  "author": "dividendforensics",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://dividendforensics.github.io/tripmesh-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://dividendforensics.github.io/tripmesh-agentic-web/",
+  "repoUrl": "https://github.com/dividendforensics/tripmesh-agentic-web"
+}
