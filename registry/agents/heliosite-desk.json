@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "heliosite-desk",
+  "surface": "agentic_web",
+  "name": "HelioSite Desk",
+  "author": "mhc313",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://mhc313.github.io/heliosite-desk/agent-manifest.json",
+  "sourceUrl": "https://mhc313.github.io/heliosite-desk/",
+  "repoUrl": "https://github.com/mhc313/heliosite-desk"
+}
