@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "zelvoraq-ai-front-door",
+  "surface": "agentic_web",
+  "name": "ZELVORAQ AI Front Door",
+  "author": "Khansa Kanwal",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://agent.zelvoraq.com/agent-manifest.json",
+  "sourceUrl": "https://agent.zelvoraq.com/"
+}
