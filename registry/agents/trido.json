@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "trido",
+  "surface": "agentic_web",
+  "name": "Trido",
+  "author": "Ardelyo",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://trido.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://trido.vercel.app/"
+}
