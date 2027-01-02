@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "the-understudy-then",
+  "surface": "agentic_web",
+  "name": "The Understudy (&then)",
+  "author": "the-understudy-nyc.pages.dev",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://the-understudy-nyc.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://the-understudy-nyc.pages.dev/"
+}
