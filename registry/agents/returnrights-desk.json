@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "returnrights-desk",
+  "surface": "agentic_web",
+  "name": "ReturnRights Desk",
+  "author": "Yevhen Tereshchenko (@zheniaterehanew-ui)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://zheniaterehanew-ui.github.io/returnrights-desk/agent-manifest.json",
+  "sourceUrl": "https://zheniaterehanew-ui.github.io/returnrights-desk/",
+  "repoUrl": "https://github.com/zheniaterehanew-ui/returnrights-desk"
+}
