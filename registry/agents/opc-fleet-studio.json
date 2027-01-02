@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "opc-fleet-studio",
+  "surface": "agentic_web",
+  "name": "OPC Fleet Studio",
+  "author": "yixue7620 (whyiyhw)",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://fleet.whyiyhw.com/agent-manifest.json",
+  "sourceUrl": "https://fleet.whyiyhw.com/",
+  "repoUrl": "https://github.com/whyiyhw/agentic-web-proto"
+}
