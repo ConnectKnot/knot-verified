@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "openrfq-supplier-a",
+  "surface": "agentic_web",
+  "name": "OpenRFQ Supplier A",
+  "author": "Komal Vardhan Lolugu",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://lab-sa.komalvardhan.com/agent-manifest.json",
+  "sourceUrl": "https://lab-sa.komalvardhan.com/"
+}
