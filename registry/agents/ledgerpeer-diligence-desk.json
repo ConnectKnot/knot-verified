@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ledgerpeer-diligence-desk",
+  "surface": "agentic_web",
+  "name": "LedgerPeer Diligence Desk",
+  "author": "HankGuo",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ledgerpeer-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://ledgerpeer-desk.vercel.app/"
+}
