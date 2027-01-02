@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hanoi-footsteps",
+  "surface": "agentic_web",
+  "name": "Hanoi Footsteps",
+  "author": "hanoi-footsteps.hanoi-trip-agentic-web.workers.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/"
+}
