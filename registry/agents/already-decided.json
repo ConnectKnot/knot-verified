@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "already-decided",
+  "surface": "agentic_web",
+  "name": "Already Decided",
+  "author": "Murat Bahce",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://muratbhh222-hub.github.io/already-decided/agent-manifest.json",
+  "sourceUrl": "https://muratbhh222-hub.github.io/already-decided/"
+}
