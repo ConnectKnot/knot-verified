@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "scopeshield",
+  "surface": "agentic_web",
+  "name": "ScopeShield",
+  "author": "Arbaz Khan (@arbazk07)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://arbazk07.github.io/scopeshield-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://arbazk07.github.io/scopeshield-agentic-web/",
+  "repoUrl": "https://github.com/arbazk07/scopeshield-agentic-web"
+}
