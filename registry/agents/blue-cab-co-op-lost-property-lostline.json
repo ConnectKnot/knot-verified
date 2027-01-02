@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "blue-cab-co-op-lost-property-lostline",
+  "surface": "agentic_web",
+  "name": "Blue Cab Co-op Lost Property (Lostline)",
+  "author": "seunghyeon1004",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://bluecab-lost.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://bluecab-lost.vercel.app/"
+}
