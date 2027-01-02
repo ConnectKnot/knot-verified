@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pack-or-not",
+  "surface": "agentic_web",
+  "name": "Pack or Not",
+  "author": "avayaanya",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://packornot.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://packornot.vercel.app/",
+  "repoUrl": "https://github.com/anyapages/packornot"
+}
