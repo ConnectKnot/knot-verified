@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sokorelay-procurement-desk",
+  "surface": "agentic_web",
+  "name": "SokoRelay Procurement Desk",
+  "author": "Prince Nzamuwe (princenzmw)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://sokorelay.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://sokorelay.pages.dev/",
+  "repoUrl": "https://github.com/princenzmw/sokorelay"
+}
