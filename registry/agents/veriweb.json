@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "veriweb",
+  "surface": "agentic_web",
+  "name": "VeriWeb",
+  "author": "M1Vj",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://m1vj.github.io/agentic-proof-web/agent-manifest.json",
+  "sourceUrl": "https://m1vj.github.io/agentic-proof-web/"
+}
