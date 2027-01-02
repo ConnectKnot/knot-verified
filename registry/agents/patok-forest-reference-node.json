@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "patok-forest-reference-node",
+  "surface": "agentic_web",
+  "name": "Patok Forest Reference Node",
+  "author": "Faiz Abdurrachman",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://patok-forest.faizzz.web.id/agent-manifest.json",
+  "sourceUrl": "https://patok-forest.faizzz.web.id/"
+}
