@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mandate-desk",
+  "surface": "agentic_web",
+  "name": "Mandate Desk",
+  "author": "JM-03",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://jm-03.github.io/mandate-desk/agent-manifest.json",
+  "sourceUrl": "https://jm-03.github.io/mandate-desk/"
+}
