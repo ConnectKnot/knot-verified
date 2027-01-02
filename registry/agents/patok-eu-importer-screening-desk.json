@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "patok-eu-importer-screening-desk",
+  "surface": "agentic_web",
+  "name": "Patok (EU Importer Screening Desk)",
+  "author": "Faiz Abdurrachman",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://patok.faizzz.web.id/agent-manifest.json",
+  "sourceUrl": "https://patok.faizzz.web.id/",
+  "repoUrl": "https://github.com/Faiz-abdurrachman/patok-agentic-web"
+}
