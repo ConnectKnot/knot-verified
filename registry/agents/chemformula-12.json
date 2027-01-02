@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "chemformula-12",
+  "surface": "agentic_web",
+  "name": "ChemFormula 12",
+  "author": "Patel Haresh",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://chemformula-12-368646961693.asia-southeast1.run.app/agent-manifest.json",
+  "sourceUrl": "https://chemformula-12-368646961693.asia-southeast1.run.app/"
+}
