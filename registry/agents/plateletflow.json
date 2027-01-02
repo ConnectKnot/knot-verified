@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "plateletflow",
+  "surface": "agentic_web",
+  "name": "PlateletFlow",
+  "author": "Maduri Ashritha",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://plateletflow-central.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://plateletflow-central.vercel.app/"
+}
