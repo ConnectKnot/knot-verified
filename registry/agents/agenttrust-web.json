@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agenttrust-web",
+  "surface": "agentic_web",
+  "name": "AgentTrust Web",
+  "author": "kentsmallt",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://kentsmallt.github.io/agenttrust-web/agent-manifest.json",
+  "sourceUrl": "https://kentsmallt.github.io/agenttrust-web/"
+}
