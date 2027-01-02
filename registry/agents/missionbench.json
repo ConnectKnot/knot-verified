@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "missionbench",
+  "surface": "agentic_web",
+  "name": "MissionBench",
+  "author": "Ethan Sawyer (ethansawyerpgh-collab)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ethansawyerpgh-collab.github.io/missionbench/agent-manifest.json",
+  "sourceUrl": "https://ethansawyerpgh-collab.github.io/missionbench/",
+  "repoUrl": "https://github.com/ethansawyerpgh-collab/missionbench"
+}
