@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "wayfarer-oasis",
+  "surface": "agentic_web",
+  "name": "Wayfarer Oasis",
+  "author": "wayfareroasis.org",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://wayfareroasis.org/agent-manifest.json",
+  "sourceUrl": "https://wayfareroasis.org/"
+}
