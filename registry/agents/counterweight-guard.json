@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "counterweight-guard",
+  "surface": "agentic_web",
+  "name": "Counterweight Guard",
+  "author": "K. Dockery (@zeux-v0-1)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://counterweight.borednotbored.com/agent-manifest.json",
+  "sourceUrl": "https://counterweight.borednotbored.com/",
+  "repoUrl": "https://github.com/Zulandratronics/counterweight-agentic"
+}
