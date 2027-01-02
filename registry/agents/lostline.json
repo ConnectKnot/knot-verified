@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "lostline",
+  "surface": "agentic_web",
+  "name": "Lostline",
+  "author": "seunghyeon1004",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lostline.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://lostline.vercel.app/"
+}
