@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "merchantproof",
+  "surface": "agentic_web",
+  "name": "MerchantProof",
+  "author": "Harsha Vardhan Kotu",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://harshavardhankotu.github.io/merchant-proof/agent-manifest.json",
+  "sourceUrl": "https://harshavardhankotu.github.io/merchant-proof/",
+  "repoUrl": "https://github.com/harshavardhankotu/merchant-proof"
+}
