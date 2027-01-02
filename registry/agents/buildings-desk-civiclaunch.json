@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "buildings-desk-civiclaunch",
+  "surface": "agentic_web",
+  "name": "Buildings desk (CivicLaunch)",
+  "author": "Sohaib Zahid",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://civiclaunch-buildings.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://civiclaunch-buildings.pages.dev/"
+}
