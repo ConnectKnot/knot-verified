@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "circlab-valorizer-hub-symbiomesh-peer",
+  "surface": "agentic_web",
+  "name": "CircLab Valorizer Hub (SymbioMesh Peer)",
+  "author": "Alexis Paolo (@alexispaolo)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://symbiomesh-valorizer.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://symbiomesh-valorizer.vercel.app/",
+  "repoUrl": "https://github.com/alexispaolo/symbiomesh"
+}
