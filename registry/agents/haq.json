@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "haq",
+  "surface": "agentic_web",
+  "name": "Haq",
+  "author": "Vedika Arora",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://haq-rights.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://haq-rights.netlify.app/"
+}
