@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "routeweave",
+  "surface": "agentic_web",
+  "name": "RouteWeave",
+  "author": "zaccwang",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://routeweave-zac.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://routeweave-zac.pages.dev/",
+  "repoUrl": "https://github.com/zaccwang/runweave"
+}
