@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ruleforge-web",
+  "surface": "agentic_web",
+  "name": "RuleForge Web",
+  "author": "VaqueWei",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://vaquewei.github.io/ruleforge-web/agent-manifest.json",
+  "sourceUrl": "https://vaquewei.github.io/ruleforge-web/",
+  "repoUrl": "https://github.com/VaqueWei/ruleforge-web"
+}
