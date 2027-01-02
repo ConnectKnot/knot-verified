@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "portdesk",
+  "surface": "agentic_web",
+  "name": "PortDesk",
+  "author": "Keyrook Labs",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://keyrook-labs.github.io/portdesk/agent-manifest.json",
+  "sourceUrl": "https://keyrook-labs.github.io/portdesk/",
+  "repoUrl": "https://github.com/Keyrook-Labs/portdesk"
+}
