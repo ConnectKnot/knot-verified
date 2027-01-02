@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "visadesk-wayweave",
+  "surface": "agentic_web",
+  "name": "VisaDesk (WayWeave)",
+  "author": "[Mentari Rahman](https://devpost.com/mentari-workation)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://visadesk.mentarich.com/agent-manifest.json",
+  "sourceUrl": "https://visadesk.mentarich.com/",
+  "repoUrl": "https://github.com/mentari92/wayweave"
+}
