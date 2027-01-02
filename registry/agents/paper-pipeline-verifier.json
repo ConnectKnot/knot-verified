@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "paper-pipeline-verifier",
+  "surface": "agentic_web",
+  "name": "Paper & Pipeline Verifier",
+  "author": "seyongk",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://agentic-paper-verifier.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://agentic-paper-verifier.pages.dev/"
+}
