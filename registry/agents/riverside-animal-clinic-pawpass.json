@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "riverside-animal-clinic-pawpass",
+  "surface": "agentic_web",
+  "name": "Riverside Animal Clinic (PawPass)",
+  "author": "Zubair Ali",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pawpass-clinic-wlcs.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://pawpass-clinic-wlcs.pages.dev/"
+}
