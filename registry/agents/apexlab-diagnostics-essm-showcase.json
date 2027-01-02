@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "apexlab-diagnostics-essm-showcase",
+  "surface": "agentic_web",
+  "name": "ApexLab Diagnostics (ESSM Showcase)",
+  "author": "ESSM Agentify Studio",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://lab.agentic.essm.cloud/agent-manifest.json",
+  "sourceUrl": "https://lab.agentic.essm.cloud/"
+}
