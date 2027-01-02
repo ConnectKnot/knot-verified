@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "opencbam-studio",
+  "surface": "agentic_web",
+  "name": "OpenCBAM Studio",
+  "author": "yourskenny",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://opencbam-studio.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://opencbam-studio.vercel.app/",
+  "repoUrl": "https://github.com/yourskenny/opencbam"
+}
