@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rigforge-open",
+  "surface": "agentic_web",
+  "name": "RigForge Open",
+  "author": "Zuhal Karadavut (sicimzuhal)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://zuhalsicimkaradavut.com/rigforge-open/agent-manifest.json",
+  "sourceUrl": "https://zuhalsicimkaradavut.com/rigforge-open/",
+  "repoUrl": "https://github.com/zuhalsicim/rigforge-open"
+}
