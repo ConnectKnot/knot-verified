@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hitokoto",
+  "surface": "agentic_web",
+  "name": "Hitokoto",
+  "author": "Funya Dev",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://promptbiblejp.github.io/hitokoto/agent-manifest.json",
+  "sourceUrl": "https://promptbiblejp.github.io/hitokoto/"
+}
