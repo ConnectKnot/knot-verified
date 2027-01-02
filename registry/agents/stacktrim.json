@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "stacktrim",
+  "surface": "agentic_web",
+  "name": "StackTrim",
+  "author": "ttth001",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ttth001.github.io/stacktrim/agent-manifest.json",
+  "sourceUrl": "https://ttth001.github.io/stacktrim/",
+  "repoUrl": "https://github.com/ttth001/stacktrim"
+}
