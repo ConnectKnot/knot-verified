@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fieldsense-outbreak-peer",
+  "surface": "agentic_web",
+  "name": "FieldSense Outbreak Peer",
+  "author": "Roshan Rateria (@roshanrateria)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fieldsense-mesh-outbreak.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fieldsense-mesh-outbreak.pages.dev/"
+}
