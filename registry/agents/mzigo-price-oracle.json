@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mzigo-price-oracle",
+  "surface": "agentic_web",
+  "name": "Mzigo Price Oracle",
+  "author": "Prince Nzamuwe (princenzmw)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://mzigo-oracle.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://mzigo-oracle.pages.dev/",
+  "repoUrl": "https://github.com/princenzmw/sokorelay"
+}
