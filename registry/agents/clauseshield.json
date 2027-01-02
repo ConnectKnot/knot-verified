@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clauseshield",
+  "surface": "agentic_web",
+  "name": "ClauseShield",
+  "author": "ClauseShield",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://hxhfuudd-ship-it.github.io/clauseshield/agent-manifest.json",
+  "sourceUrl": "https://hxhfuudd-ship-it.github.io/clauseshield/",
+  "repoUrl": "https://github.com/hxhfuudd-ship-it/clauseshield"
+}
