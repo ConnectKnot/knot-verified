@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "oja-corner",
+  "surface": "agentic_web",
+  "name": "Oja Corner",
+  "author": "theguynextd0r",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://oja-corner-demo.theguynextdoor0210.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://oja-corner-demo.theguynextdoor0210.workers.dev/"
+}
