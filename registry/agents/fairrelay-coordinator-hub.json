@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fairrelay-coordinator-hub",
+  "surface": "agentic_web",
+  "name": "FairRelay Coordinator Hub",
+  "author": "BOTPranav-01",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://fairrelay-hub.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://fairrelay-hub.pages.dev/",
+  "repoUrl": "https://github.com/BOTPranav-01/fairrelay"
+}
