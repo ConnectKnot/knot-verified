@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "benchmark-lens",
+  "surface": "agentic_web",
+  "name": "Benchmark Lens",
+  "author": "momo mo",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://benchmark-lens-app.vercel.app/agents/agent-manifest.json",
+  "sourceUrl": "https://benchmark-lens-app.vercel.app/"
+}
