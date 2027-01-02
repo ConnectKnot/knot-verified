@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "vibepreflight-agentic-security-studio",
+  "surface": "agentic_web",
+  "name": "VibePreflight Agentic Security Studio",
+  "author": "dvqn-neyugn",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://dvqn-neyugn.github.io/vibepreflight-agentic/agent-manifest.json",
+  "sourceUrl": "https://dvqn-neyugn.github.io/vibepreflight-agentic/"
+}
