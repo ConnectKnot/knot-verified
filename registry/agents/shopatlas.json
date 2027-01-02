@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "shopatlas",
+  "surface": "agentic_web",
+  "name": "ShopAtlas",
+  "author": "benitz",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://shopatlas.usesitemirror.com/agent-manifest.json",
+  "sourceUrl": "https://shopatlas.usesitemirror.com/",
+  "repoUrl": "https://github.com/noy23777/open-agentic-commerce-web"
+}
