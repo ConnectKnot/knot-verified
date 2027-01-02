@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "patok-co-op-private-vault",
+  "surface": "agentic_web",
+  "name": "Patok Co-op Private Vault",
+  "author": "Faiz Abdurrachman",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://patok-coop.faizzz.web.id/agent-manifest.json",
+  "sourceUrl": "https://patok-coop.faizzz.web.id/"
+}
