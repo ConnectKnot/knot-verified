@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fair-drop",
+  "surface": "agentic_web",
+  "name": "Fair Drop",
+  "author": "ZeroBots",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fairdrop.zerobots.network/agent-manifest.json",
+  "sourceUrl": "https://fairdrop.zerobots.network/"
+}
