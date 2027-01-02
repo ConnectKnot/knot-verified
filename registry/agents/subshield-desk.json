@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "subshield-desk",
+  "surface": "agentic_web",
+  "name": "SubShield Desk",
+  "author": "LIREN1011",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://liren1011.github.io/subshield-desk/agent-manifest.json",
+  "sourceUrl": "https://liren1011.github.io/subshield-desk/",
+  "repoUrl": "https://github.com/LIREN1011/subshield-desk"
+}
