@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "mi-cole-en-2030",
+  "surface": "agentic_web",
+  "name": "Mi cole en 2030",
+  "author": "Antonio González Fernández",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://mi-cole-2030.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://mi-cole-2030.vercel.app/"
+}
