@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "wren-ash",
+  "surface": "agentic_web",
+  "name": "Wren & Ash",
+  "author": "TraFost",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://porden-merchant.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://porden-merchant.vercel.app/"
+}
