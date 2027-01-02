@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "registry-reader",
+  "surface": "agentic_web",
+  "name": "Registry Reader",
+  "author": "registry-reader.pages.dev",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://registry-reader.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://registry-reader.pages.dev/"
+}
