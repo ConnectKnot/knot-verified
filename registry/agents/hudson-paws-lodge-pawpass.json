@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "hudson-paws-lodge-pawpass",
+  "surface": "agentic_web",
+  "name": "Hudson Paws Lodge (PawPass)",
+  "author": "Zubair Ali",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pawpass-lodge-clns.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://pawpass-lodge-clns.pages.dev/"
+}
