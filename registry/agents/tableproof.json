@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tableproof",
+  "surface": "agentic_web",
+  "name": "TableProof",
+  "author": "viveking21.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://viveking21.github.io/tableproof/agent-manifest.json",
+  "sourceUrl": "https://viveking21.github.io/tableproof/"
+}
