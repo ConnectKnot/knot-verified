@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "alderfield-airport-blanc",
+  "surface": "agentic_web",
+  "name": "Alderfield Airport (Blanc)",
+  "author": "glennhkm",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://alderfield-airport.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://alderfield-airport.pages.dev/"
+}
