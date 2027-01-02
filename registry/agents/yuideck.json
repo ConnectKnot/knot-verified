@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "yuideck",
+  "surface": "agentic_web",
+  "name": "YuiDeck",
+  "author": "Chryui",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://cherry7593.github.io/YuiDeck/agent-manifest.json",
+  "sourceUrl": "https://cherry7593.github.io/YuiDeck/",
+  "repoUrl": "https://github.com/Cherry7593/YuiDeck"
+}
