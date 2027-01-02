@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "chit-hopwell-agency",
+  "surface": "agentic_web",
+  "name": "Chit · Hopwell agency",
+  "author": "Investorquab",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://hopwell-agency.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://hopwell-agency.vercel.app/"
+}
