@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "beacongrid",
+  "surface": "agentic_web",
+  "name": "BeaconGrid",
+  "author": "Keyrook Labs",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://keyrook-labs.github.io/beacongrid/agent-manifest.json",
+  "sourceUrl": "https://keyrook-labs.github.io/beacongrid/",
+  "repoUrl": "https://github.com/Keyrook-Labs/beacongrid"
+}
