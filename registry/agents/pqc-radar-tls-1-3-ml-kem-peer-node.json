@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pqc-radar-tls-1-3-ml-kem-peer-node",
+  "surface": "agentic_web",
+  "name": "PQC-Radar TLS 1.3 ML-KEM Peer Node",
+  "author": "R7lab",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://pqc.r7ai.xyz/agentic/agent-manifest.json",
+  "sourceUrl": "https://pqc.r7ai.xyz/agentic/",
+  "repoUrl": "https://github.com/R7lab/r7-agentic-web"
+}
