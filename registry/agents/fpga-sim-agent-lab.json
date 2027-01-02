@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fpga-sim-agent-lab",
+  "surface": "agentic_web",
+  "name": "FPGA SIM Agent lab",
+  "author": "Taras Tkachenko",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://fpga-sim.scriptorium.cc/agent-manifest.json",
+  "sourceUrl": "https://fpga-sim.scriptorium.cc/lab.html"
+}
