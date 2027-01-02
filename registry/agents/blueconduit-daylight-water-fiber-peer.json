@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "blueconduit-daylight-water-fiber-peer",
+  "surface": "agentic_web",
+  "name": "BlueConduit (Daylight Water & Fiber Peer)",
+  "author": "Xuliu Tang (@e2289450629)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://blueconduit-water.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://blueconduit-water.pages.dev/",
+  "repoUrl": "https://github.com/e2289450629/daylight"
+}
