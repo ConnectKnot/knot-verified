@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "greenbox-works-localsupply-mesh-peer",
+  "surface": "agentic_web",
+  "name": "GreenBox Works (LocalSupply Mesh Peer)",
+  "author": "[Jun Wu (@solxnp)](https://devpost.com/solxnp)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/agent-manifest.json",
+  "sourceUrl": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/"
+}
