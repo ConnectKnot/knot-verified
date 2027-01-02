@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "citeguard-desk",
+  "surface": "agentic_web",
+  "name": "CiteGuard Desk",
+  "author": "eprogressing",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://citeguard-desk.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://citeguard-desk.netlify.app/",
+  "repoUrl": "https://github.com/eprogressing/citeguard"
+}
