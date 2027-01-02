@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "coastal-asal-supply-depot",
+  "surface": "agentic_web",
+  "name": "Coastal & ASAL Supply Depot",
+  "author": "Prince Nzamuwe (princenzmw)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://coastal-depot.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://coastal-depot.pages.dev/",
+  "repoUrl": "https://github.com/princenzmw/sokorelay"
+}
