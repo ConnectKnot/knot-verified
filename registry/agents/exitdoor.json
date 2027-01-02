@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "exitdoor",
+  "surface": "agentic_web",
+  "name": "ExitDoor",
+  "author": "romanfjose",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://romanfjose.github.io/exitdoor/agent-manifest.json",
+  "sourceUrl": "https://romanfjose.github.io/exitdoor/",
+  "repoUrl": "https://github.com/romanfjose/exitdoor"
+}
