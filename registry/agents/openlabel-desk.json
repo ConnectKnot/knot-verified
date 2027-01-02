@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "openlabel-desk",
+  "surface": "agentic_web",
+  "name": "OpenLabel Desk",
+  "author": "Muhammad Wildan Habibie (@wildanhabibie)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://wildanhabibie.github.io/openlabel-desk/agent-manifest.json",
+  "sourceUrl": "https://wildanhabibie.github.io/openlabel-desk/",
+  "repoUrl": "https://github.com/wildanhabibie/openlabel-desk"
+}
