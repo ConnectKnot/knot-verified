@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "zoning-desk-civiclaunch",
+  "surface": "agentic_web",
+  "name": "Zoning desk (CivicLaunch)",
+  "author": "Sohaib Zahid",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://civiclaunch-zoning.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://civiclaunch-zoning.pages.dev/"
+}
