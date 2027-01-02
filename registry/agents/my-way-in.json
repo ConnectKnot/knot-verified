@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "my-way-in",
+  "surface": "agentic_web",
+  "name": "My Way In (मेरा रास्ता)",
+  "author": "Nishkarsh Gupta",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://my-way-in.onrender.com/agent-manifest.json",
+  "sourceUrl": "https://my-way-in.onrender.com/"
+}
