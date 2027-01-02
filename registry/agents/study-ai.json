@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "study-ai",
+  "surface": "agentic_web",
+  "name": "Study AI",
+  "author": "Patel Jigar",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://study-ai-3195.ai.studio/agent-manifest.json",
+  "sourceUrl": "https://study-ai-3195.ai.studio/"
+}
