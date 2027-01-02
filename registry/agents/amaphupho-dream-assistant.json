@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "amaphupho-dream-assistant",
+  "surface": "agentic_web",
+  "name": "amaphupho dream assistant",
+  "author": "Enzo Snyman",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://agentic.amaphupho.co.za/agentic/agent-manifest.json",
+  "sourceUrl": "https://agentic.amaphupho.co.za/"
+}
