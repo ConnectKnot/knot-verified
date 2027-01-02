@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "contractlens",
+  "surface": "agentic_web",
+  "name": "ContractLens",
+  "author": "Peng Zou (zoupeng-ai)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://zoupeng-ai.github.io/contractlens/agent-manifest.json",
+  "sourceUrl": "https://zoupeng-ai.github.io/contractlens/",
+  "repoUrl": "https://github.com/zoupeng-ai/contractlens"
+}
