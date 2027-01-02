@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "bountymesh",
+  "surface": "agentic_web",
+  "name": "BountyMesh",
+  "author": "saafacac222",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://saafacac222-dotcom.github.io/bountymesh-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://saafacac222-dotcom.github.io/bountymesh-agentic-web/",
+  "repoUrl": "https://github.com/saafacac222-dotcom/bountymesh-agentic-web"
+}
