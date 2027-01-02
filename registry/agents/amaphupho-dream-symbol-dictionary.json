@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "amaphupho-dream-symbol-dictionary",
+  "surface": "agentic_web",
+  "name": "amaphupho dream symbol dictionary",
+  "author": "Enzo Snyman",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://agentic-dictionary.amaphupho.co.za/agent-manifest.json",
+  "sourceUrl": "https://agentic-dictionary.amaphupho.co.za/"
+}
