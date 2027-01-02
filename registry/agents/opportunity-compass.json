@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "opportunity-compass",
+  "surface": "agentic_web",
+  "name": "Opportunity Compass",
+  "author": "SaraSopr",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://opportunity-compass.github.io/agent-manifest.json",
+  "sourceUrl": "https://opportunity-compass.github.io/"
+}
