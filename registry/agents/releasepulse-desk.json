@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "releasepulse-desk",
+  "surface": "agentic_web",
+  "name": "ReleasePulse Desk",
+  "author": "panzerTG",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://panzertg.github.io/release-pulse-desk/agent-manifest.json",
+  "sourceUrl": "https://panzertg.github.io/release-pulse-desk/",
+  "repoUrl": "https://github.com/panzerTG/release-pulse-desk"
+}
