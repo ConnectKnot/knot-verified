@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clearrail-payments-open-handoff",
+  "surface": "agentic_web",
+  "name": "ClearRail Payments (Open Handoff)",
+  "author": "clearrail-kyb.pages.dev",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://clearrail-kyb.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://clearrail-kyb.pages.dev/"
+}
