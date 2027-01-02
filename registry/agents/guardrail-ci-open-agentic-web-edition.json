@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "guardrail-ci-open-agentic-web-edition",
+  "surface": "agentic_web",
+  "name": "GuardRail CI (Open Agentic Web Edition)",
+  "author": "Huy Le Hoang",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/"
+}
