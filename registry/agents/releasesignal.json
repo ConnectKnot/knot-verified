@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "releasesignal",
+  "surface": "agentic_web",
+  "name": "ReleaseSignal",
+  "author": "Dave Lee",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://releasesignal.ysangy.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://releasesignal.ysangy.workers.dev/"
+}
