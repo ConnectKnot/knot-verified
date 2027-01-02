@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "fixworks",
+  "surface": "agentic_web",
+  "name": "FixWorks",
+  "author": "PriyaCodeSphere",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://fixworks.onrender.com/agent-manifest.json",
+  "sourceUrl": "https://fixworks.onrender.com/",
+  "repoUrl": "https://github.com/PriyaCodeSphere/repairlink"
+}
