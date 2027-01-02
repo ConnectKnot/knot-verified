@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "redline-grid-daylight-energy-peer",
+  "surface": "agentic_web",
+  "name": "Redline Grid (Daylight Energy Peer)",
+  "author": "Xuliu Tang (@e2289450629)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://redline-grid.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://redline-grid.pages.dev/",
+  "repoUrl": "https://github.com/e2289450629/daylight"
+}
