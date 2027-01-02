@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "the-evidence-desk-of-a-hundred-like-you",
+  "surface": "agentic_web",
+  "name": "The evidence desk of A Hundred Like You",
+  "author": "A Hundred Like You",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://evidence.like-you.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://evidence.like-you.workers.dev/"
+}
