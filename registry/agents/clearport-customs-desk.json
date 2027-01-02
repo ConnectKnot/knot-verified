@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clearport-customs-desk",
+  "surface": "agentic_web",
+  "name": "ClearPort Customs Desk",
+  "author": "Ibrahim Bamieh (@bimbem)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://clearport-customs-desk.pinnaclefi-app.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://clearport-customs-desk.pinnaclefi-app.workers.dev/",
+  "repoUrl": "https://github.com/bimbem/clearport-agentic-customs"
+}
