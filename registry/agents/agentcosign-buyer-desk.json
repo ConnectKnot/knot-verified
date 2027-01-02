@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "agentcosign-buyer-desk",
+  "surface": "agentic_web",
+  "name": "AgentCosign: Buyer Desk",
+  "author": "Brad Ju",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://agentcosign-buyer.first-call.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://agentcosign-buyer.first-call.workers.dev/"
+}
