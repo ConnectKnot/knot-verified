@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "localsupply-mesh-oaw-devtools",
+  "surface": "agentic_web",
+  "name": "LocalSupply Mesh + OAW-DevTools",
+  "author": "[Jun Wu (@solxnp)](https://devpost.com/solxnp)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://solxnp.github.io/localsupply-mesh/agent-manifest.json",
+  "sourceUrl": "https://solxnp.github.io/localsupply-mesh/",
+  "repoUrl": "https://github.com/solxnp/localsupply-mesh"
+}
