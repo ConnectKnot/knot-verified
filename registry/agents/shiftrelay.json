@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "shiftrelay",
+  "surface": "agentic_web",
+  "name": "ShiftRelay",
+  "author": "mohamed-sayedoda",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://mohamed-oda245.github.io/shiftrelay/agent-manifest.json",
+  "sourceUrl": "https://mohamed-oda245.github.io/shiftrelay/"
+}
