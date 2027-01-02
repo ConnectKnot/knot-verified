@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "caremesh-community-clinic",
+  "surface": "agentic_web",
+  "name": "CareMesh Community Clinic",
+  "author": "suraj-yadav906",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://caremesh-clinic-dusky.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://caremesh-clinic-dusky.vercel.app/",
+  "repoUrl": "https://github.com/suraj-yadav906/caremesh-agentic-web"
+}
