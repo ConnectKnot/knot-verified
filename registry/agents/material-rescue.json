@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "material-rescue",
+  "surface": "agentic_web",
+  "name": "Material Rescue",
+  "author": "chanhduc321-cmd",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://material-rescue-production.up.railway.app/agent-manifest.json",
+  "sourceUrl": "https://material-rescue-production.up.railway.app/",
+  "repoUrl": "https://github.com/chanhduc321-cmd/material-rescue"
+}
