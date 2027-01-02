@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "nordgrid-green-compute-exchange-verimesh",
+  "surface": "agentic_web",
+  "name": "NordGrid Green Compute Exchange (VeriMesh)",
+  "author": "AndrewYGHUB",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/agent-manifest.json",
+  "sourceUrl": "https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/",
+  "repoUrl": "https://github.com/AndrewYGHUB/verimesh-agentic-web"
+}
