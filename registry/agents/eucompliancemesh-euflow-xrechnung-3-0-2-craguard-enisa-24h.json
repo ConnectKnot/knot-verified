@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "eucompliancemesh-euflow-xrechnung-3-0-2-craguard-enisa-24h",
+  "surface": "agentic_web",
+  "name": "EUComplianceMesh (EUFlow XRechnung 3.0.2 × CRAGuard ENISA 24h)",
+  "author": "NGrey9",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/agent-manifest.json",
+  "sourceUrl": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/"
+}
