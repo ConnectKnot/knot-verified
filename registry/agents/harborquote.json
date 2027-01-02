@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "harborquote",
+  "surface": "agentic_web",
+  "name": "HarborQuote",
+  "author": "Keyrook Labs",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://harborquote-peer.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://harborquote-peer.pages.dev/"
+}
