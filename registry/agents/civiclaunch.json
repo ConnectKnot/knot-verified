@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "civiclaunch",
+  "surface": "agentic_web",
+  "name": "CivicLaunch",
+  "author": "Sohaib Zahid",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://civiclaunch.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://civiclaunch.pages.dev/"
+}
