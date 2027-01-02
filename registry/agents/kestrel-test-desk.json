@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "kestrel-test-desk",
+  "surface": "agentic_web",
+  "name": "Kestrel Test Desk",
+  "author": "nihadmemmedli.github.io",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://nihadmemmedli.github.io/kestrel-test-desk/agent-manifest.json",
+  "sourceUrl": "https://nihadmemmedli.github.io/kestrel-test-desk/"
+}
