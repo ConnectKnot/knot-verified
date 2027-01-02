@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "reproweb-agent",
+  "surface": "agentic_web",
+  "name": "ReproWeb Agent",
+  "author": "Jungkyu Yang (@jungkyuYang)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://reproweb-agent.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://reproweb-agent.vercel.app/",
+  "repoUrl": "https://github.com/jungkyuYang/reproweb-agent"
+}
