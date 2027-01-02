@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "sew-fine-tailoring-shopfront-kit-demo",
+  "surface": "agentic_web",
+  "name": "Sew Fine Tailoring (Shopfront Kit demo)",
+  "author": "memphiznero",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://shopfront-tailor.netlify.app/agent-manifest.json",
+  "sourceUrl": "https://shopfront-tailor.netlify.app/"
+}
