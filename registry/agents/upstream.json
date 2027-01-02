@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "upstream",
+  "surface": "agentic_web",
+  "name": "Upstream",
+  "author": "brandom-sabatini",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://brandosabatini.github.io/upstream-agent/agent-manifest.json",
+  "sourceUrl": "https://brandosabatini.github.io/upstream-agent/",
+  "repoUrl": "https://github.com/brandosabatini/upstream-agent"
+}
