@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "a1-neet-mastery-cbt",
+  "surface": "agentic_web",
+  "name": "A1 NEET Mastery CBT",
+  "author": "Patel Haresh",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://a1-neet-mastery-cbt.ai.studio/agent-manifest.json",
+  "sourceUrl": "https://a1-neet-mastery-cbt.ai.studio/"
+}
