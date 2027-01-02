@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "banksy-ai-image-maker",
+  "surface": "agentic_web",
+  "name": "Banksy AI Image Maker",
+  "author": "Banksy Ai",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://img.banksyai.com/agent-manifest.json",
+  "sourceUrl": "https://img.banksyai.com/"
+}
