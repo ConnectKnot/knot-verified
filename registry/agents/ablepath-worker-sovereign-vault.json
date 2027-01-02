@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "ablepath-worker-sovereign-vault",
+  "surface": "agentic_web",
+  "name": "AblePath , Worker Sovereign Vault",
+  "author": "Abdulaiman",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://ablepath-vault.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://ablepath-vault.pages.dev/",
+  "repoUrl": "https://github.com/Abdulaiman/ablepath"
+}
