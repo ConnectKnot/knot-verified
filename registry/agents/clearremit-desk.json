@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "clearremit-desk",
+  "surface": "agentic_web",
+  "name": "ClearRemit Desk",
+  "author": "mnbvcxzz1375",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://mnbvcxzz1375.github.io/clearremit-desk/agent-manifest.json",
+  "sourceUrl": "https://mnbvcxzz1375.github.io/clearremit-desk/",
+  "repoUrl": "https://github.com/mnbvcxzz1375/clearremit-desk"
+}
