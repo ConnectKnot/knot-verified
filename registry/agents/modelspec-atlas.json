@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "modelspec-atlas",
+  "surface": "agentic_web",
+  "name": "ModelSpec Atlas",
+  "author": "Chun-Wei Lin (eiekfw)",
+  "tier": "agentic-web",
+  "category": "Developer tools",
+  "kind": "remote",
+  "manifestUrl": "https://modelspec-atlas.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://modelspec-atlas.vercel.app/",
+  "repoUrl": "https://github.com/eiekfw/localrig-studio"
+}
