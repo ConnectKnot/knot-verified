@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tariffbeacon-rules-authority-clearport-peer",
+  "surface": "agentic_web",
+  "name": "TariffBeacon Rules Authority (ClearPort Peer)",
+  "author": "Ibrahim Bamieh (@bimbem)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev/",
+  "repoUrl": "https://github.com/bimbem/clearport-agentic-customs"
+}
