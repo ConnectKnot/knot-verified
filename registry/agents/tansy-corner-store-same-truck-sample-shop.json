@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "tansy-corner-store-same-truck-sample-shop",
+  "surface": "agentic_web",
+  "name": "Tansy Corner Store (Same Truck, sample shop)",
+  "author": "ishal1410",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://tansy-corner.prairie-shops.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://tansy-corner.prairie-shops.workers.dev/"
+}
