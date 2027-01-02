@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "grantpilot-desk",
+  "surface": "agentic_web",
+  "name": "GrantPilot Desk",
+  "author": "moorod",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://moorod.github.io/grantpilot-desk/agent-manifest.json",
+  "sourceUrl": "https://moorod.github.io/grantpilot-desk/",
+  "repoUrl": "https://github.com/moorod/grantpilot-desk"
+}
