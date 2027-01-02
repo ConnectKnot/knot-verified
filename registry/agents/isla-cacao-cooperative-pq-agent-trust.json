@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "isla-cacao-cooperative-pq-agent-trust",
+  "surface": "agentic_web",
+  "name": "Isla Cacao Cooperative (PQ Agent Trust)",
+  "author": "tanDivina",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://pqtrust-isla.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pqtrust-isla.vercel.app/"
+}
