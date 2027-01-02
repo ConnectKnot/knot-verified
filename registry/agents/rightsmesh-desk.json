@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rightsmesh-desk",
+  "surface": "agentic_web",
+  "name": "RightsMesh Desk",
+  "author": "RightsMesh",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://rightsmesh-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://rightsmesh-desk.vercel.app/"
+}
