@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "verimesh-procurement-desk",
+  "surface": "agentic_web",
+  "name": "VeriMesh Procurement Desk",
+  "author": "AndrewYGHUB",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://andrewyghub.github.io/verimesh-agentic-web/agent-manifest.json",
+  "sourceUrl": "https://andrewyghub.github.io/verimesh-agentic-web/",
+  "repoUrl": "https://github.com/AndrewYGHUB/verimesh-agentic-web"
+}
