@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "somali-opportunity-network",
+  "surface": "agentic_web",
+  "name": "Somali Opportunity Network",
+  "author": "somali-opportunity-network.pages.dev",
+  "tier": "agentic-web",
+  "category": "Commerce and travel",
+  "kind": "remote",
+  "manifestUrl": "https://somali-opportunity-network.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://somali-opportunity-network.pages.dev/"
+}
