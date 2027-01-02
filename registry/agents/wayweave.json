@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "wayweave",
+  "surface": "agentic_web",
+  "name": "WayWeave",
+  "author": "[Mentari Rahman](https://devpost.com/mentari-workation)",
+  "tier": "agentic-web",
+  "category": "Civic and safety",
+  "kind": "remote",
+  "manifestUrl": "https://wayweave.mentarich.com/agent-manifest.json",
+  "sourceUrl": "https://wayweave.mentarich.com/",
+  "repoUrl": "https://github.com/mentari92/wayweave"
+}
