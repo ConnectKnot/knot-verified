@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "firm-offer",
+  "surface": "agentic_web",
+  "name": "Firm Offer",
+  "author": "kovalov",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://firm-offer.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://firm-offer.pages.dev/",
+  "repoUrl": "https://github.com/kovalov/firm-offer"
+}
