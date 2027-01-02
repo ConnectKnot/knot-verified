@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "neuramance-verify",
+  "surface": "agentic_web",
+  "name": "Neuramance Verify",
+  "author": "Neuramance",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://verify.neuramance.com/agent-manifest.json",
+  "sourceUrl": "https://verify.neuramance.com/"
+}
