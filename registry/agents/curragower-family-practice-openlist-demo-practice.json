@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "curragower-family-practice-openlist-demo-practice",
+  "surface": "agentic_web",
+  "name": "Curragower Family Practice (OpenList demo practice)",
+  "author": "dataanalystram",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://openlist-curragower.somarajuramprasadie.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://openlist-curragower.somarajuramprasadie.workers.dev/"
+}
