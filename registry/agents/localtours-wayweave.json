@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "localtours-wayweave",
+  "surface": "agentic_web",
+  "name": "LocalTours (WayWeave)",
+  "author": "[Mentari Rahman](https://devpost.com/mentari-workation)",
+  "tier": "agentic-web",
+  "category": "Trust and security",
+  "kind": "remote",
+  "manifestUrl": "https://localtours.mentarich.com/agent-manifest.json",
+  "sourceUrl": "https://localtours.mentarich.com/",
+  "repoUrl": "https://github.com/mentari92/wayweave"
+}
