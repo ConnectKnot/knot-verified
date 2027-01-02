@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "biolab-12",
+  "surface": "agentic_web",
+  "name": "BioLab 12",
+  "author": "Patel Haresh",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://biolab-12.ai.studio/agent-manifest.json",
+  "sourceUrl": "https://biolab-12.ai.studio/"
+}
