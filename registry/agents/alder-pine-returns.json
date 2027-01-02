@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "alder-pine-returns",
+  "surface": "agentic_web",
+  "name": "Alder & Pine Returns",
+  "author": "A-RYAN-1",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://alder-pine-returns.a-ryan-1.workers.dev/agent-manifest.json",
+  "sourceUrl": "https://alder-pine-returns.a-ryan-1.workers.dev/"
+}
