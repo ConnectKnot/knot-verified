@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "rift-valley-grain-livestock-co-op",
+  "surface": "agentic_web",
+  "name": "Rift Valley Grain & Livestock Co-op",
+  "author": "Prince Nzamuwe (princenzmw)",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://rift-coop.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://rift-coop.pages.dev/",
+  "repoUrl": "https://github.com/princenzmw/sokorelay"
+}
