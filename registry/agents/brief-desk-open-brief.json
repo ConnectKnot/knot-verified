@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "brief-desk-open-brief",
+  "surface": "agentic_web",
+  "name": "Brief Desk (Open Brief)",
+  "author": "Khansa Kanwal",
+  "tier": "agentic-web",
+  "category": "Finance and operations",
+  "kind": "remote",
+  "manifestUrl": "https://openbrief-desk.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://openbrief-desk.vercel.app/",
+  "repoUrl": "https://github.com/khansakanwal/open-brief"
+}
