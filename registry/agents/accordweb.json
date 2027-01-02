@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "accordweb",
+  "surface": "agentic_web",
+  "name": "AccordWeb",
+  "author": "@ayodejierioluwa",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://ayodejierioluwa.github.io/accordweb/agent-manifest.json",
+  "sourceUrl": "https://ayodejierioluwa.github.io/accordweb/",
+  "repoUrl": "https://github.com/ayodejierioluwa/accordweb"
+}
