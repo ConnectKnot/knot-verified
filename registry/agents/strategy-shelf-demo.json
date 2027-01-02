@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "strategy-shelf-demo",
+  "surface": "agentic_web",
+  "name": "Strategy shelf (demo)",
+  "author": "strategy-shelf.pages.dev",
+  "tier": "agentic-web",
+  "category": "Knowledge and research",
+  "kind": "remote",
+  "manifestUrl": "https://strategy-shelf.pages.dev/agent-manifest.json",
+  "sourceUrl": "https://strategy-shelf.pages.dev/"
+}
