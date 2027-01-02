@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/target.schema.json",
+  "slug": "pattern-atlas",
+  "surface": "agentic_web",
+  "name": "Pattern Atlas",
+  "author": "TheDoomBoy-jab",
+  "tier": "agentic-web",
+  "category": "Directories and search",
+  "kind": "remote",
+  "manifestUrl": "https://pattern-atlas-omega.vercel.app/agent-manifest.json",
+  "sourceUrl": "https://pattern-atlas-omega.vercel.app/"
+}
